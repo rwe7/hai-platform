@@ -1,0 +1,7 @@
+{
+    "id": "activities",
+    "name": "Activities",
+    "description": "Displays a list of activities.",
+    "keywords": ["activities"],
+    "version": "1.0"
+}
