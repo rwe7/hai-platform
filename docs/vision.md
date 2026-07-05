@@ -1,5 +1,7 @@
 # Vision
 
+> Project guide: [PROJECT.md](../PROJECT.md)
+
 ## Purpose
 
 The platform enables recurring communities to organize events and helps

@@ -2,55 +2,20 @@
 
 *A community platform built around recurring events, trust and long-term relationships.*
 
-> **Status:** 🚧 Early Development — Building the first real-world pilot together with HAI.
+> **Status:** Early development — building the first real-world pilot with HAI.
 
-## Vision
-
-Community Platform helps communities organize recurring events while
-building lasting relationships between participants.
-
-It starts with HAI (Human Awareness Institute) as its first design
-partner, but is designed for many different kinds of communities, such
-as:
-
-- Biodanza
-- Meditation groups
-- Men's and women's circles
-- Cuddle communities
-- Personal development workshops
-- Retreat organizers
-- Local communities
-
-The goal is not only to organize events, but to support communities
-before, during and after those events.
+**New here?** Read **[PROJECT.md](PROJECT.md)** (humans and AI agents).  
+**AI agent?** Read **[AGENTS.md](AGENTS.md)** next, then **[docs/README.md](docs/README.md)**.
 
 ---
 
-## Why?
+## Overview
 
-Most event management systems focus primarily on registrations.
+Community Platform helps recurring event communities organize events and
+build lasting relationships between participants. It starts with HAI as
+the first design partner and is designed for many community types.
 
-Community Platform focuses on people.
-
-Participants should be able to:
-
-- discover relevant events
-- register easily
-- maintain a single reusable profile
-- stay connected after an event
-- control the visibility of their personal information
-
-Organizers should be able to:
-
-- manage registrations
-- communicate with participants
-- organize accommodation
-- manage payments
-- export data to existing systems
-- gradually migrate from legacy solutions
-
-The long-term goal is to strengthen relationships that emerge through
-shared experiences.
+Full vision: [docs/vision.md](docs/vision.md) · Project guide: [PROJECT.md](PROJECT.md)
 
 ---
 
@@ -67,85 +32,126 @@ shared experiences.
 
 ## Development Approach
 
-Community Platform is developed using an AI-assisted software
-engineering workflow.
+AI-assisted workflow: **ChatGPT** for design and specs, **Workspace AI
+Agent** (Cursor recommended) for implementation. HumHub is the application
+framework; custom code lives in `modules/`.
 
-The project combines the strengths of different AI tools:
-
-- **ChatGPT** for product vision, domain modelling, architecture,
-  specifications and design decisions.
-- **Kiro** for implementation, refactoring, prototyping and code
-  generation.
-- **HumHub** as the underlying application framework.
-
-This allows ideas to move rapidly from discussions into executable
-software while maintaining a consistent domain model and comprehensive
-documentation.
+Details: [PROJECT.md](PROJECT.md) · [docs/development-workflow.md](docs/development-workflow.md)
 
 ---
 
-## Project
+## Developer Setup
 
-Community Platform is currently a personal initiative.
+Target time: **under 15 minutes** on Windows with XAMPP.
 
-Development is driven by real-world use cases together with existing
-communities, starting with HAI (Human Awareness Institute).
+### Prerequisites
 
-The project grows incrementally, with a strong focus on delivering
-working software early and continuously improving it through feedback.
+Install and add to `PATH`:
 
----
+| Tool | Version | Notes |
+|------|---------|-------|
+| [Git](https://git-scm.com/) | any recent | clone repositories |
+| [PHP](https://windows.php.net/) | **8.2+** | included in XAMPP |
+| [Composer](https://getcomposer.org/) | 2.x | PHP dependencies |
+| [XAMPP](https://www.apachefriends.org/) | PHP 8.2+ | Apache + MySQL |
 
-## Current Status
+Start **Apache** and **MySQL** in the XAMPP Control Panel.
 
-The project is currently in the domain modelling and specification
-phase.
+### Quick start
 
-The first implementation focuses on a minimal but usable Version 1 that
-supports real HAI workshops.
+```powershell
+git clone https://github.com/rwe7/hai-platform.git
+cd hai-platform
+.\scripts\setup-dev.ps1
+```
 
----
+The script will:
 
-## Version 1
+1. Clone **HumHub v1.18.3** into `humhub/` (gitignored — not part of this repo)
+2. Run `composer install`
+3. Write `humhub/.env` (database + custom module paths)
+4. Clone **devtools** into `modules/devtools/` if missing
+5. Print the Apache checklist and validate the setup
 
-The first release focuses on:
+Custom modules in `modules/` (e.g. `activities`) are loaded automatically.
 
-- Event Details
-- Participant Profiles
-- Registration Workflow
-- Organizer Registration Management
-- Agreements
-- Participation Requirements
-- Delivery Framework for legacy systems
+### Apache (one-time, ~5 min)
 
-Features such as recommendations, messaging, community discovery and
-advanced integrations are intentionally postponed to later releases.
+The setup script prints the exact VirtualHost block. Summary:
 
----
+1. Enable `Include conf/extra/httpd-vhosts.conf` in `httpd.conf`
+2. Add a VirtualHost for `hai-platform.local` pointing at `<repo>/humhub`
+3. Add to `C:\Windows\System32\drivers\etc\hosts`:
+   ```
+   127.0.0.1  hai-platform.local
+   ```
+4. Restart Apache
 
-## Technology
+Open **http://hai-platform.local** — you should see the HumHub login page.
 
-The current implementation is based on HumHub and extends it with
-domain-specific modules.
+### Database
 
-Whenever possible, existing HumHub functionality is reused and extended
-instead of replaced.
+The default database name is `hai_platform`.
+
+- **Existing team database:** import a dump, then run `.\scripts\setup-dev.ps1`.
+  The script reconnects without re-installing or recreating the schema.
+- **First-time setup:** create an empty database, then open the HumHub web
+  installer at http://hai-platform.local:
+  ```sql
+  CREATE DATABASE hai_platform CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+  ```
+
+Override credentials if needed:
+
+```powershell
+.\scripts\setup-dev.ps1 -DbUser root -DbPassword "your-password"
+```
+
+### Useful script options
+
+```powershell
+.\scripts\setup-dev.ps1 -FreshHumHub          # re-clone HumHub
+.\scripts\setup-dev.ps1 -SkipDevtools         # skip devtools clone
+.\scripts\setup-dev.ps1 -SkipValidation       # setup only, no checks
+```
+
+### Project layout
+
+```
+hai-platform/
+├── PROJECT.md      # primary guide (start here)
+├── AGENTS.md       # AI agent rules
+├── docs/           # specifications, architecture, ADRs
+├── modules/        # custom HumHub modules (tracked in git)
+├── scripts/        # setup and helper scripts
+├── humhub/         # HumHub core (gitignored, created by setup script)
+└── tools/          # reserved for future tooling
+```
+
+### Troubleshooting
+
+| Problem | Fix |
+|---------|-----|
+| `Cannot serve directory …/humhub/` | Run `.\scripts\setup-dev.ps1` — HumHub is missing |
+| Site unreachable | Check Apache is running, hosts file, and VirtualHost |
+| Database connection error | Start MySQL in XAMPP; verify `-DbUser`/`-DbPassword` |
+| Module not visible | Enable it under Administration → Modules |
+
+See also:
+
+- [PROJECT.md](PROJECT.md) — project guide
+- [AGENTS.md](AGENTS.md) — AI agent rules
+- [docs/README.md](docs/README.md) — documentation map
+- [docs/development.md](docs/development.md) — coding conventions
 
 ---
 
 ## Documentation
 
-Project documentation can be found in the `docs` directory.
+Full map: **[docs/README.md](docs/README.md)** · Entry point: **[PROJECT.md](PROJECT.md)**
 
-The documentation includes:
-
-- Vision
-- Principles
-- Glossary
-- Architecture
-- Domain Model
-- Functional Specifications
-- Release Planning
+Includes vision, architecture, domain model, functional specifications,
+release planning, ADRs, and AI-assisted development guides.
 
 ---
 

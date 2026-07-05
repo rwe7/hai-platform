@@ -1,0 +1,35 @@
+# Architecture Decision Records
+
+Lightweight records of significant technical and process decisions.
+
+## Format
+
+Each ADR is a single markdown file:
+
+```markdown
+# ADR-NNNN Title
+
+Status: Accepted | Proposed | Superseded
+Date: YYYY-MM-DD
+
+## Context
+What problem or constraint led to this decision?
+
+## Decision
+What was decided?
+
+## Consequences
+What follows — positive, negative, and neutral?
+```
+
+Keep ADRs short. Link to detailed docs instead of duplicating them.
+
+## Index
+
+| ADR | Title |
+|-----|-------|
+| [0001](0001-external-humhub-dependency.md) | External HumHub dependency |
+| [0002](0002-ai-assisted-development-workflow.md) | AI-assisted development workflow |
+| [0003](0003-module-first-architecture.md) | Module-first architecture |
+
+New ADRs use the next sequential number. Update this index when adding one.

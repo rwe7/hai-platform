@@ -1,5 +1,7 @@
 # Architecture
 
+> Project summary: [PROJECT.md](../PROJECT.md) · Decisions: [adr/](adr/)
+
 ## Goals
 
 The architecture shall support the long-term evolution of the platform
@@ -42,6 +44,8 @@ possible.
 
 ## HumHub Integration
 
+> ADR: [0001 External HumHub dependency](adr/0001-external-humhub-dependency.md)
+
 HumHub is both the application framework and the foundation for generic
 platform concepts.
 
@@ -65,6 +69,8 @@ The goal is to benefit from the HumHub ecosystem while keeping the
 business domain clean and extensible.
 
 ## Modules
+
+> ADR: [0003 Module-first architecture](adr/0003-module-first-architecture.md)
 
 Business functionality is implemented as independent HumHub modules.
 

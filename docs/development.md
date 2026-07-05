@@ -1,5 +1,7 @@
 # Development Rules
 
+> Agents: [AGENTS.md](../AGENTS.md) · Workflow: [development-workflow.md](development-workflow.md)
+
 ## Framework
 
 - Never modify HumHub core code.
@@ -8,9 +10,24 @@
 
 ## AI Workflow
 
-- ChatGPT designs.
-- Kiro implements.
-- ChatGPT reviews.
+The project uses two complementary AI roles:
+
+- **ChatGPT** — product vision, domain modelling, architecture,
+  specifications, design reviews, and decision support.
+- **Workspace AI Agent** — implementation, repository analysis, testing,
+  and local development tasks.
+
+Typical flow:
+
+1. ChatGPT designs.
+2. Workspace AI Agent implements.
+3. ChatGPT reviews.
+
+See [workspace-ai-agent.md](workspace-ai-agent.md) for responsibilities,
+rules, and tooling notes. Cursor is the currently recommended Workspace
+AI Agent. Process ADR: [adr/0002-ai-assisted-development-workflow.md](adr/0002-ai-assisted-development-workflow.md).
+
+Significant implementation decisions require an ADR in [docs/adr/](adr/).
 
 ## Git
 
