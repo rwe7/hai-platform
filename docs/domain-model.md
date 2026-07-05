@@ -1,61 +1,128 @@
 # Domain Model
 
-## Activity
+## Purpose
 
-A planned event people can participate in.
+This document defines the core business concepts of the platform.
 
-Examples
+It intentionally describes the domain independently of implementation
+details such as databases, APIs or HumHub modules.
 
-- Workshop
-- Sharing Circle
-- Local Meeting
-- Retreat
-- Festival
-- Team Meeting
-- Online Event
-
----
+The domain model evolves continuously as the understanding of the domain
+improves.
 
 ## Person
 
-A registered human being.
+A human being using the platform.
 
-A person may have many roles.
+A person has exactly one identity across all event series and
+communities.
 
----
+A person may participate in events, organize events and build
+relationships with other people.
+
+## Organizer
+
+An organizer is a role of a person.
+
+An organizer manages one or more Event Series or Events.
+
+## Event Series
+
+An Event Series represents a recurring type of event.
+
+Examples include:
+
+- HAI Local
+- HAI Workshop Level 1
+- Weekly Biodanza
+- Men's Circle
+- Zen Retreat
+
+An Event Series defines characteristics shared by all of its Events.
+
+Typical examples include:
+
+- organizers
+- participation requirements
+- agreements
+- policies
+- communication
+
+## Event
+
+An Event is a concrete occurrence within an Event Series.
+
+Examples include:
+
+- HAI Local Frankfurt – September 2026
+- Biodanza Frankfurt – 2026-09-08
+
+Participants register for Events.
 
 ## Registration
 
-Connects a person with an activity.
+A Registration represents a person's intention or commitment to
+participate in an Event.
 
-Possible states
+A Registration contains all information required to organize the
+participant's attendance.
 
-- interested
-- registered
-- waiting list
-- cancelled
-- attended
+Examples include:
 
----
+- accommodation preferences
+- dietary preferences
+- arrival information
+- special requests
+
+## Requirement
+
+A Requirement defines a prerequisite for participation.
+
+Examples include:
+
+- previously attended workshops
+- required qualifications
+- organizer approval
+
+## Agreement
+
+An Agreement is a statement that must explicitly be accepted before a
+Registration can be completed.
+
+Examples include:
+
+- participation agreement
+- code of conduct
+- privacy agreement
+
+## Policy
+
+A Policy defines how an Event Series or Event behaves.
+
+Examples include:
+
+- registration policy
+- cancellation policy
+- communication policy
+- relationship policy
+
+Policies may be inherited from an Event Series by its Events.
 
 ## Community
 
-A long-lived group of people.
+A Community emerges through recurring participation in one or more Event
+Series.
 
-Examples
+Communities are an emergent property of the platform rather than an
+entity that users explicitly join.
 
-- HAI Germany
-- HAI Frankfurt
-- HAI Cologne
+## Open Questions
 
----
+The following concepts require further exploration:
 
-## Role
-
-Examples
-
-- Participant
-- Facilitator
-- Assistant
-- Organizer
-- Support Team
+- Organization
+- Event Template
+- Relationship Policy
+- Accommodation
+- Recommendation
+- Conversation
