@@ -27,12 +27,31 @@ easier to organize and easier to continue beyond a single event.
 
 ## Mission
 
+### Community building
+
 Build a platform that helps recurring event communities thrive.
+
+### Support organizers
 
 Support organizers in filling their events with the right participants.
 
+### Support participants
+
 Support participants in discovering meaningful events, building trusted
 relationships and staying connected over time.
+
+Support participants in planning and registration for events.
+
+### Collective Learning
+
+Every Event creates knowledge.
+
+Community Platform helps communities preserve, summarize and share that
+knowledge across organizers, teams and future Events.
+
+AI assists organizers by identifying recurring themes, highlighting
+improvements and transforming individual feedback into actionable
+insights.
 
 ## Success
 
