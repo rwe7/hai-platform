@@ -46,6 +46,19 @@ For AI agents, follow the reading order in [AGENTS.md](../AGENTS.md).
 
 ---
 
+## Interactive Scenario Prototype
+
+UX validation **before** production implementation. Documentation only until
+Prototype v0.2 is approved for build.
+
+| Document | Purpose |
+|----------|---------|
+| [prototype/README.md](prototype/README.md) | Goals, demo philosophy, facilitator mode |
+| [prototype/architecture.md](prototype/architecture.md) | Scenario repository, layers, facilitator toolbar |
+| [prototype/scenarios.md](prototype/scenarios.md) | Role-based scenarios and mock data |
+
+---
+
 ## Functional specifications
 
 Specs live in `docs/specs/<domain>/`. Each describes **what** the system

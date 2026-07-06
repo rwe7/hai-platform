@@ -153,6 +153,8 @@ community networking, in-product AI assistants, accommodation automation.
 Full scope and success criteria: [docs/releases/v1.md](docs/releases/v1.md)  
 Functional specs: [docs/specs/](docs/specs/) (indexed in [docs/README.md](docs/README.md))
 
+**Before production:** validate UX with the [Interactive Scenario Prototype](docs/prototype/README.md) (Prototype v0.2).
+
 ---
 
 ## Quality goals

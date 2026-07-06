@@ -163,6 +163,7 @@ The current milestones are:
 - ✅ Domain Model
 - ✅ Architecture
 - 🔄 Version 1 Specifications
+- ⏳ Interactive Scenario Prototype (v0.2)
 - ⏳ Clickable Prototype
 - ⏳ First Pilot Workshop
 - ⏳ Version 1 Release
