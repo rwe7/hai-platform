@@ -1442,6 +1442,11 @@ textarea.proto-input {
     color: #1e2f28;
 }
 
+.proto-about-placeholder {
+    color: #8a5a22;
+    font-size: 0.88rem;
+}
+
 .proto-site-footer {
     margin-top: 1.5rem;
     padding: 1rem 1.15rem 1.75rem;

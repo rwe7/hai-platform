@@ -7,6 +7,13 @@ Thank you for taking the time to explore this prototype.
 Your feedback will directly influence the future development of the
 Community Platform.
 
+Your honest feedback is far more valuable than positive feedback.
+
+If something feels confusing, unnecessary, inconsistent or incomplete,
+we would genuinely like to know.
+
+Critical feedback helps improve the product much more than polite praise.
+
 ---
 
 ## What is this?
@@ -68,6 +75,8 @@ Please tell us:
 - Did the workshop feel like one consistent experience?
 - Which parts felt especially valuable?
 
+We are not looking for praise. We are looking for honest observations.
+
 ---
 
 ## Different perspectives
@@ -87,6 +96,35 @@ Every perspective is valuable.
 
 ---
 
+## Feedback form
+
+Please share your feedback using the form below.
+That way all responses can be collected consistently.
+
+**[ Feedback Form ]**  
+https://docs.google.com/forms/d/e/1FAIpQLSdz__5-5tt8Tp661ThX9vWWK5KJkkFK9lKAAlzmxWrZ0egqgg/viewform
+
+Technically interested contributors may optionally use
+[GitHub Discussions](https://github.com/rwe7/hai-platform/discussions).
+The feedback form remains the recommended way for everyone else.
+
+---
+
+## Questions?
+
+If anything is unclear or you experience technical problems while using
+the prototype, please feel free to contact me directly.
+
+**Ralph Werchner**
+
+Phone:  
+**+49 177 4881 481**
+
+For feedback about the prototype itself, please use the feedback form so
+that all responses can be collected consistently.
+
+---
+
 ## Imagine this platform already existed and was available for your next HAI workshop.
 
 Would you choose to use it?
@@ -95,32 +133,18 @@ Why?
 
 Why not?
 
-Please answer honestly. Critical feedback is much more valuable than
-polite praise.
+This is intentionally the final question.
 
-We are not primarily looking for feature ideas or solutions.
+It is more important than individual feature suggestions because it asks
+whether the overall product is genuinely valuable.
 
-We first want to understand:
+Please answer as openly and honestly as possible.
 
-- whether the product feels valuable,
-- whether people would like to return to it,
-- whether it naturally fits into the HAI workshop experience,
-- and whether they would voluntarily choose it for future workshops.
+We are primarily interested in whether the platform feels useful,
+understandable and worth returning to.
 
-Suggestions for improvements are very welcome. The primary purpose of
-this validation, however, is to understand whether the overall product
-concept is convincing.
+If you have ideas for improvements, we would of course be delighted to
+hear them.
 
-Thank you again for your time and for sharing your experience with us.
-
----
-
-## Contact
-
-**Prototype:** https://rwe7.github.io/hai-platform/
-
-**Share feedback:**  
-https://github.com/rwe7/hai-platform/issues  
-(Open a new issue and choose a short title such as “Prototype feedback”.)
-
-**Project:** Community Platform — experience prototype for HAI workshops
+Thank you very much for your time, your curiosity and your honest
+feedback.
