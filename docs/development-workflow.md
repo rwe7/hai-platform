@@ -59,6 +59,28 @@ Focus on:
 - maintainability
 - alignment with the specification
 
+### Prototype Product & UX Review
+
+For major **Interactive Scenario Prototype** iterations, also run a
+**Product & UX Review** using
+[reviews/product-ux-review-template.md](reviews/product-ux-review-template.md).
+
+That review **must** include a **UX Regression Review**
+([process/ux-regression-review.md](process/ux-regression-review.md)):
+
+- which journey became stronger,
+- which might have become weaker,
+- whether each phase’s primary purpose was preserved,
+- whether the story improved by sacrificing an individual experience,
+- the regression checklist (Discover, Register, Event Home, On-site, Afterwards, …).
+
+An iteration is not complete until the UX Regression Review is done.
+
+Significant product decisions that emerge from reviews or prototype
+iterations should be recorded as
+[Product Decision Records](pdr/README.md) so rationale is not lost in chat
+history.
+
 ---
 
 ## 6. Commit

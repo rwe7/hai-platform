@@ -1,2 +1,11 @@
 humhub/
 modules/devtools/
+
+# Local tooling / generated review packages
+**/node_modules/
+tools/screenshots/node_modules/
+tools/playwright/
+tools/chatgpt-handoff-*/
+tools/chatgpt-handoff-*.zip
+*.zip
+!modules/**/*.zip

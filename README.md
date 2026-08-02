@@ -19,6 +19,29 @@ Full vision: [docs/vision.md](docs/vision.md) · Project guide: [PROJECT.md](PRO
 
 ---
 
+## Interactive prototype (user validation)
+
+A **static** concept prototype is published for observation sessions.
+Participants need only a browser — no PHP or local setup.
+
+| | |
+|--|--|
+| **Public URL** | https://rwe7.github.io/hai-platform/ |
+| **Validation kit** | [docs/user-validation/](docs/user-validation/) |
+| **Deploy docs** | [docs/deployment/github-pages.md](docs/deployment/github-pages.md) |
+| **Release** | [docs/releases/v1.0-user-validation.md](docs/releases/v1.0-user-validation.md) |
+
+Publish updates: regenerate `static/` then `git push` (GitHub Actions → Pages).
+
+```powershell
+node tools/static-export/export-prototype.cjs
+git add static
+git commit -m "Update static prototype"
+git push origin main
+```
+
+---
+
 ## Design Principles
 
 - Mobile First
@@ -121,11 +144,12 @@ Override credentials if needed:
 hai-platform/
 ├── PROJECT.md      # primary guide (start here)
 ├── AGENTS.md       # AI agent rules
-├── docs/           # specifications, architecture, ADRs
+├── docs/           # specifications, architecture, ADRs, validation kit
 ├── modules/        # custom HumHub modules (tracked in git)
+├── static/         # GitHub Pages site (exported prototype)
 ├── scripts/        # setup and helper scripts
 ├── humhub/         # HumHub core (gitignored, created by setup script)
-└── tools/          # reserved for future tooling
+└── tools/          # export scripts, screenshots, handoffs
 ```
 
 ### Troubleshooting

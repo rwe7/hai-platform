@@ -21,9 +21,12 @@ For AI agents, follow the reading order in [AGENTS.md](../AGENTS.md).
 | Document | Purpose |
 |----------|---------|
 | [development-workflow.md](development-workflow.md) | Design → implement → verify → review → commit |
+| [pdr/](pdr/) | **Product Decision Records** — product philosophy and why |
+| [process/ux-regression-review.md](process/ux-regression-review.md) | **UX Regression Review** (mandatory for major prototype iterations) |
+| [reviews/](reviews/) | Product & UX Reviews · [review template](reviews/product-ux-review-template.md) |
 | [workspace-ai-agent.md](workspace-ai-agent.md) | Workspace AI Agent vs ChatGPT roles |
 | [development.md](development.md) | Coding rules and HumHub module conventions |
-| [adr/](adr/) | Architecture Decision Records |
+| [adr/](adr/) | Architecture Decision Records (technical / process) |
 
 ---
 
@@ -48,14 +51,27 @@ For AI agents, follow the reading order in [AGENTS.md](../AGENTS.md).
 
 ## Interactive Scenario Prototype
 
-UX validation **before** production implementation. Documentation only until
-Prototype v0.2 is approved for build.
+Runnable UX validation module (`modules/prototype/`) used for demos and
+usability sessions **before** full production implementation.
 
 | Document | Purpose |
 |----------|---------|
-| [prototype/README.md](prototype/README.md) | Goals, demo philosophy, facilitator mode |
+| [prototype/README.md](prototype/README.md) | Section index, goals, demo philosophy |
+| [prototype/PROTOTYPE.md](prototype/PROTOTYPE.md) | Community Platform Prototype overview |
+| [prototype/DEMO-GUIDE.md](prototype/DEMO-GUIDE.md) | Facilitator demo walkthrough *(skeleton)* |
+| [prototype/EXECUTIVE-SUMMARY.md](prototype/EXECUTIVE-SUMMARY.md) | Stakeholder summary *(skeleton)* |
 | [prototype/architecture.md](prototype/architecture.md) | Scenario repository, layers, facilitator toolbar |
 | [prototype/scenarios.md](prototype/scenarios.md) | Role-based scenarios and mock data |
+| [prototype/registration-workflow.md](prototype/registration-workflow.md) | Participant registration screen flow |
+| [prototype/adaptive-event.md](prototype/adaptive-event.md) | Adaptive Event · relationship + lifecycle |
+| [prototype/event-lifecycle.md](prototype/event-lifecycle.md) | Workshop lifecycle phases |
+| [prototype/adaptive-event-storyboard.md](prototype/adaptive-event-storyboard.md) | Demo storyboard |
+| [prototype/event-home.md](prototype/event-home.md) | Event Home notes (→ adaptive Event) |
+| [releases/v1.0-user-validation.md](releases/v1.0-user-validation.md) | **v1.0 user validation release** |
+| [user-validation/](user-validation/) | Observation session kit (participant / moderator) |
+| [deployment/github-pages.md](deployment/github-pages.md) | Static GitHub Pages deploy |
+| [process/user-validation-workflow.md](process/user-validation-workflow.md) | Observe → learn → improve cycle |
+| [reviews/](reviews/) | Product & UX Reviews (include UX Regression Review) |
 
 ---
 
@@ -76,6 +92,14 @@ should do, not implementation details.
 | Payments | [001-payment-lifecycle](specs/payments/001-payment-lifecycle.md) |
 | Integration | [001-delivery-framework](specs/integration/001-delivery-framework.md) |
 | Discovery | [001-event-discovery](specs/discovery/001-event-discovery.md) *(post-v1)* |
+
+---
+
+## Reviews
+
+| Document | Purpose |
+|----------|---------|
+| [reviews/prototype-v0.3-product-review.md](reviews/prototype-v0.3-product-review.md) | Product/UX review of Prototype v0.3 (vision communication) |
 
 ---
 

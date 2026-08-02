@@ -1,6 +1,9 @@
 # Architecture Decision Records
 
-Lightweight records of significant technical and process decisions.
+Lightweight records of significant **technical and process** decisions.
+
+For **product** philosophy and design decisions, see
+[Product Decision Records](../pdr/README.md).
 
 ## Format
 
@@ -31,5 +34,7 @@ Keep ADRs short. Link to detailed docs instead of duplicating them.
 | [0001](0001-external-humhub-dependency.md) | External HumHub dependency |
 | [0002](0002-ai-assisted-development-workflow.md) | AI-assisted development workflow |
 | [0003](0003-module-first-architecture.md) | Module-first architecture |
+| [0004](0004-prototype-module-layout.md) | Prototype module layout |
+| [0005](0005-event-details-visual-baseline.md) | Event Details visual baseline |
 
 New ADRs use the next sequential number. Update this index when adding one.

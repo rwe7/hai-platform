@@ -1,0 +1,7 @@
+{
+    "id": "prototype",
+    "name": "Interactive Scenario Prototype",
+    "description": "UX validation prototype with scenario-backed mock data.",
+    "keywords": ["prototype", "scenario", "event"],
+    "version": "0.1.0"
+}
