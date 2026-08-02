@@ -1,10 +1,10 @@
 # Deploy the static Community Platform prototype to GitHub Pages.
-# Trigger: push to main that changes static/ (or this workflow).
+# Trigger: push to master that changes static/ (or this workflow).
 name: Deploy prototype to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - 'static/**'
       - '.github/workflows/deploy-pages.yml'

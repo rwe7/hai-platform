@@ -47,7 +47,7 @@ git add static .github/workflows/deploy-pages.yml docs
 git commit -m "Publish static prototype for user validation"
 
 # 3. Push — Pages deploys automatically
-git push origin main
+git push origin master
 ```
 
 Only `git push` is required for redeploy once the workflow exists and
