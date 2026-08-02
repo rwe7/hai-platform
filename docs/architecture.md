@@ -7,6 +7,8 @@
 The architecture shall support the long-term evolution of the platform
 while keeping the business domain clean, modular and easy to extend.
 
+
+
 The platform starts with HAI as its first design partner but is designed
 to support many recurring event communities.
 
@@ -108,6 +110,8 @@ Testing includes:
 - Playwright end-to-end tests
 - Mobile testing on real devices
 
+
+
 ## Mobile First
 
 Participants primarily use the platform on mobile devices.
@@ -116,8 +120,6 @@ Every feature should therefore be designed and tested for mobile use
 before desktop-specific improvements are considered.
 
 Desktop remains important for organizers performing administ
-
-
 
 ## System of Record
 
