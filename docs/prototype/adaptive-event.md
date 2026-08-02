@@ -13,8 +13,9 @@ Related: [PDR-0002 Adaptive Event](../pdr/0002-adaptive-event.md) ·
 [001-event-details](../specs/events/001-event-details.md) ·
 [domain-model.md](../domain-model.md)
 
-**Status:** Architecture + runnable demos (Prototype v0.5).  
-**PDR:** [PDR-0007 Recognize, don't relearn](../pdr/0007-recognize-dont-relearn.md) ·
+**Status:** Architecture + runnable demos (Prototype v1.1).  
+**PDR:** [PDR-0009 Event remembers participation](../pdr/0009-event-remembers-participation.md) ·
+[PDR-0007 Recognize, don't relearn](../pdr/0007-recognize-dont-relearn.md) ·
 [PDR-0006 One Event Page](../pdr/0006-one-event-page.md) ·
 [PDR-0002](../pdr/0002-adaptive-event.md).
 
@@ -193,12 +194,17 @@ Order stays fixed for recognition:
 |---------|---------|
 | **Organizers** | Who runs the workshop |
 | **Description** | What to expect |
-| **Requirements** | Who it is for |
-| **Date & location** | When / where — plus participant arrival / pickup when registered |
-| **Accommodation** | Options — plus personal allocation when published |
+| **Requirements** | Who it is for — plus agreements / open items when registered |
+| **Date & location** | When / where — plus travel choices when registered |
+| **Accommodation** | Options — plus room / roommate / confirmation when registered |
+| **Meals** | Kitchen offer — plus meal preference when registered |
 | **Downloads** | Maps and packing — plus update notes when revised |
-| **Price** | Transparent pricing |
+| **Price** | Transparent pricing — plus selected options / payment when registered |
 | **Registration** | Register CTA (visitor) or status (participant) |
+
+Personal summaries use a subordinate **Your participation** card inside
+the same section ([PDR-0009](../pdr/0009-event-remembers-participation.md)).
+They never replace the shared workshop content.
 
 Optional: **What’s New** (collapsed overview). Organizer lens may add
 **Organize** tools without renaming the skeleton above.

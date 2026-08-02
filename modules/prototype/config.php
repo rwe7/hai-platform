@@ -7,6 +7,9 @@ return [
     'urlManagerRules' => [
         'prototype' => 'prototype/home/index',
         'prototype/home' => 'prototype/home/index',
+        'prototype/about' => 'prototype/home/about',
+        'prototype/home/about' => 'prototype/home/about',
+        'prototype/home/information-pdf' => 'prototype/home/information-pdf',
         'prototype/home/pending' => 'prototype/home/pending',
         'prototype/walkthrough' => 'prototype/journey/index',
         'prototype/walkthrough/<step:[\w\-]+>' => 'prototype/journey/step',

@@ -71,6 +71,7 @@ rationale.
 | [0006](0006-one-event-page.md) | One Event Page | Accepted |
 | [0007](0007-recognize-dont-relearn.md) | Recognize, don't relearn | Accepted |
 | [0008](0008-focus-not-page-changes.md) | Focus, not page changes | Accepted |
+| [0009](0009-event-remembers-participation.md) | The Event remembers personal participation | Accepted |
 
 New PDRs use the next sequential number. Update this index when adding one.
 

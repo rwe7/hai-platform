@@ -7,6 +7,6 @@ namespace humhub\modules\prototype;
  */
 final class PrototypeVersion
 {
-    public const LABEL = 'Prototype v1.0 · User Validation';
+    public const LABEL = 'Prototype v1.2 · Ready for User Validation';
 }
 

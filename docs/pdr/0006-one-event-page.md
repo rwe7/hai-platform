@@ -31,7 +31,8 @@ identity: hero, title, date, location, description, organizers,
 requirements, pricing, practical information, layout, and typography.
 
 Crossing registration **enriches** the page (status, What’s New, personal
-sections, organizer tools). It does not replace the application.
+participation summaries inside sections — see PDR-0009 — organizer tools).
+It does not replace the application.
 
 Internally: **Event Page + Context Renderer** — not separate Discover /
 Event Home / Organizer products.
@@ -59,4 +60,5 @@ Event Home / Organizer products.
 - [pdr/0002-adaptive-event.md](0002-adaptive-event.md)
 - [pdr/0003-event-lifecycle.md](0003-event-lifecycle.md)
 - [pdr/0004-respect-the-users-attention.md](0004-respect-the-users-attention.md)
+- [pdr/0009-event-remembers-participation.md](0009-event-remembers-participation.md)
 - [prototype/adaptive-event.md](../prototype/adaptive-event.md)

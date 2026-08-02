@@ -55,5 +55,13 @@ $adaptUrl = Url::to([
             </span>
             <span class="proto-home__card-cta">Open Adaptive Event</span>
         </a>
+
+        <?php
+        $aboutUrl = Url::to(['/prototype/home/about']);
+        ?>
+        <p class="proto-home__about">
+            <a href="<?= Html::encode($aboutUrl) ?>">About this prototype</a>
+            <span>· purpose, feedback &amp; what is not built yet</span>
+        </p>
     </main>
 </div>

@@ -8,6 +8,7 @@ use humhub\modules\prototype\Module;
 use humhub\modules\prototype\PrototypeVersion;
 use humhub\modules\prototype\scenarios\ScenarioCatalog;
 use Yii;
+use yii\helpers\Url;
 use yii\web\NotFoundHttpException;
 
 /**
@@ -31,6 +32,39 @@ class HomeController extends Controller
 
         return $this->render('index', [
             'versionLabel' => PrototypeVersion::LABEL,
+        ]);
+    }
+
+    /**
+     * Prototype information for reviewers (user validation).
+     */
+    public function actionAbout()
+    {
+        $this->setPageTitle('About this prototype');
+
+        return $this->render('about', [
+            'versionLabel' => PrototypeVersion::LABEL,
+            'pdfUrl' => Url::to(['/prototype/home/information-pdf']),
+        ]);
+    }
+
+    /**
+     * Serve the reviewer PDF from the repository docs folder.
+     */
+    public function actionInformationPdf()
+    {
+        $path = dirname(Yii::getAlias('@prototype'), 2)
+            . DIRECTORY_SEPARATOR . 'docs'
+            . DIRECTORY_SEPARATOR . 'user-validation'
+            . DIRECTORY_SEPARATOR . 'prototype-information.pdf';
+
+        if (!is_file($path)) {
+            throw new NotFoundHttpException('Prototype information PDF is not available yet.');
+        }
+
+        return Yii::$app->response->sendFile($path, 'prototype-information.pdf', [
+            'mimeType' => 'application/pdf',
+            'inline' => true,
         ]);
     }
 

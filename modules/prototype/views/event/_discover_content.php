@@ -1,6 +1,7 @@
 <?php
 
 use humhub\modules\prototype\domain\EventDetails;
+use humhub\modules\prototype\event\EventPageEnrichments;
 use humhub\modules\prototype\event\EventPageFocus;
 use yii\helpers\Html;
 
@@ -19,6 +20,8 @@ use yii\helpers\Html;
  * @var string $context  visitor|participant|organizer|public
  * @var array{title: string, detail: string}|null $relationshipStatus
  * @var array<string, list<array{label: string, text: string, updated?: bool}>>|null $enrichments
+ * @var array<string, list<array{when: string, text: string}>>|null $changes
+ * @var array<string, array{title?: string, primary?: string, intro?: string, rows?: list<array{label: string, text: string, tone?: string}>}>|null $participation
  * @var list<array{label: string, stat: string, note: string}>|null $organizerAreas
  * @var bool|null $showRegisterSection
  * @var bool|null $showFooterCta
@@ -29,6 +32,12 @@ $heroRegister = $heroRegister ?? false;
 $context = $context ?? 'public';
 $relationshipStatus = $relationshipStatus ?? null;
 $enrichments = is_array($enrichments ?? null) ? $enrichments : [];
+$participation = is_array($participation ?? null) ? $participation : [];
+$changes = is_array($changes ?? null) ? $changes : (
+    ($context === 'participant' && $enrichments !== [])
+        ? EventPageEnrichments::changes()
+        : []
+);
 $organizerAreas = is_array($organizerAreas ?? null) ? $organizerAreas : [];
 $focus = is_array($focus ?? null) ? $focus : EventPageFocus::discover();
 $focusId = (string) ($focus['id'] ?? EventPageFocus::DISCOVER);
@@ -90,6 +99,18 @@ $e = static function (array $enrichments, string $key): array {
     return is_array($items) ? $items : [];
 };
 
+$mine = static function (array $participation, string $key): ?array {
+    $summary = $participation[$key] ?? null;
+
+    return is_array($summary) ? $summary : null;
+};
+
+$chg = static function (array $changes, string $key): array {
+    $items = $changes[$key] ?? [];
+
+    return is_array($items) ? $items : [];
+};
+
 $sectionClass = static function (string $id) use ($highlighted, $collapsed): string {
     $classes = ['proto-section'];
     if (in_array($id, $highlighted, true)) {
@@ -104,14 +125,12 @@ $sectionClass = static function (string $id) use ($highlighted, $collapsed): str
 
 $isCollapsed = static fn(string $id): bool => in_array($id, $collapsed, true);
 
-$markerFor = static function (string $id) use ($markers, $enrichments, $e): ?string {
+$markerFor = static function (string $id) use ($markers, $changes, $chg): ?string {
     if (isset($markers[$id]) && is_string($markers[$id])) {
         return $markers[$id];
     }
-    foreach ($e($enrichments, $id) as $item) {
-        if (!empty($item['updated'])) {
-            return 'updated';
-        }
+    if ($chg($changes, $id) !== []) {
+        return 'updated';
     }
 
     return null;
@@ -123,10 +142,19 @@ $displayStatus = $focusStatus ?? $relationshipStatus;
 $next = is_array($focus['nextSession'] ?? null) ? $focus['nextSession'] : null;
 $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFTERWARDS], true)
     || ($focusId === EventPageFocus::PREPARE && (
-        $e($enrichments, 'date-location') !== []
-        || $e($enrichments, 'accommodation') !== []
-        || $e($enrichments, 'downloads') !== []
+        $chg($changes, 'date-location') !== []
+        || $chg($changes, 'downloads') !== []
+        || $chg($changes, 'meals') !== []
+        || $mine($participation, 'price') !== null
+        || $mine($participation, 'meals') !== null
+        || $mine($participation, 'requirements') !== null
+        || $mine($participation, 'accommodation') !== null
+        || $mine($participation, 'date-location') !== null
     ));
+
+$generalLabel = static function (): void {
+    echo '<p class="proto-section__general-label">About this workshop</p>';
+};
 ?>
 <section class="proto-hero proto-hero--focus-<?= Html::encode($focusId) ?>" aria-label="Event overview" data-focus="<?= Html::encode($focusId) ?>">
     <div class="proto-hero__media" aria-hidden="true"></div>
@@ -247,31 +275,57 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
                     <p>Open the section — the full information lives there.</p>
                 </div>
                 <ul class="proto-focus-jump">
-                    <?php if ($e($enrichments, 'date-location') !== []): ?>
+                    <?php if ($mine($participation, 'requirements') !== null): ?>
+                        <li>
+                            <a href="#proto-requirements">Requirements</a>
+                            <span>Your status</span>
+                        </li>
+                    <?php endif; ?>
+                    <?php if ($mine($participation, 'date-location') !== null || $chg($changes, 'date-location') !== []): ?>
                         <li>
                             <a href="#proto-date-location">
-                                <span class="proto-ws-dot" aria-hidden="true">●</span>
+                                <?php if ($chg($changes, 'date-location') !== []): ?>
+                                    <span class="proto-ws-dot" aria-hidden="true">●</span>
+                                <?php endif; ?>
                                 Date &amp; location
                             </a>
-                            <span>Station pickup and arrival</span>
+                            <span><?= $chg($changes, 'date-location') !== []
+                                ? 'Pickup time changed'
+                                : 'Your arrangements' ?></span>
                         </li>
                     <?php endif; ?>
-                    <?php if ($e($enrichments, 'accommodation') !== []): ?>
+                    <?php if ($mine($participation, 'accommodation') !== null): ?>
                         <li>
-                            <a href="#proto-accommodation">
-                                <span class="proto-ws-dot" aria-hidden="true">●</span>
-                                Accommodation
-                            </a>
-                            <span>Your room allocation</span>
+                            <a href="#proto-accommodation">Accommodation</a>
+                            <span>Room assigned yesterday</span>
                         </li>
                     <?php endif; ?>
-                    <?php if ($e($enrichments, 'downloads') !== []): ?>
+                    <?php if ($mine($participation, 'meals') !== null || $chg($changes, 'meals') !== []): ?>
+                        <li>
+                            <a href="#proto-meals">
+                                <?php if ($chg($changes, 'meals') !== []): ?>
+                                    <span class="proto-ws-dot" aria-hidden="true">●</span>
+                                <?php endif; ?>
+                                Meals
+                            </a>
+                            <span><?= $chg($changes, 'meals') !== []
+                                ? 'Dinner time changed'
+                                : 'Your preference' ?></span>
+                        </li>
+                    <?php endif; ?>
+                    <?php if ($mine($participation, 'price') !== null): ?>
+                        <li>
+                            <a href="#proto-price">Price</a>
+                            <span>Payment confirmed today</span>
+                        </li>
+                    <?php endif; ?>
+                    <?php if ($chg($changes, 'downloads') !== []): ?>
                         <li>
                             <a href="#proto-downloads">
                                 <span class="proto-ws-dot" aria-hidden="true">●</span>
                                 Downloads
                             </a>
-                            <span>Packing list revised</span>
+                            <span>Packing list changed</span>
                         </li>
                     <?php endif; ?>
                 </ul>
@@ -311,24 +365,33 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
         <?php endif; ?>
     </section>
 
-    <?php if ($event->requirements !== []): ?>
+    <?php if ($event->requirements !== [] || $mine($participation, 'requirements') !== null): ?>
         <section class="<?= Html::encode($sectionClass('requirements')) ?>" id="proto-requirements" aria-labelledby="requirements-heading">
             <?php
-            $reqInner = function () use ($event, $requirementStatus): void {
-                echo '<ul class="proto-req-list">';
-                foreach ($event->requirements as $requirement) {
-                    if (!is_array($requirement)) {
-                        continue;
-                    }
-                    $status = $requirementStatus($requirement['fulfilled'] ?? null);
-                    echo '<li class="proto-req ' . Html::encode($status['class']) . '">';
-                    echo '<span class="proto-req__mark" aria-hidden="true">' . Html::encode($status['symbol']) . '</span>';
-                    echo '<div class="proto-req__body"><div class="proto-req__title-row">';
-                    echo '<strong>' . Html::encode((string) ($requirement['title'] ?? '')) . '</strong>';
-                    echo '<span class="proto-req__status">' . Html::encode($status['label']) . '</span></div>';
-                    echo '<p>' . Html::encode((string) ($requirement['description'] ?? '')) . '</p></div></li>';
+            $reqInner = function () use ($event, $requirementStatus, $participation, $mine, $view, $generalLabel): void {
+                $personal = $mine($participation, 'requirements');
+                echo $view->render('_participation_summary', [
+                    'summary' => $personal,
+                ]);
+                if ($personal !== null && $event->requirements !== []) {
+                    $generalLabel();
                 }
-                echo '</ul>';
+                if ($event->requirements !== []) {
+                    echo '<ul class="proto-req-list">';
+                    foreach ($event->requirements as $requirement) {
+                        if (!is_array($requirement)) {
+                            continue;
+                        }
+                        $status = $requirementStatus($requirement['fulfilled'] ?? null);
+                        echo '<li class="proto-req ' . Html::encode($status['class']) . '">';
+                        echo '<span class="proto-req__mark" aria-hidden="true">' . Html::encode($status['symbol']) . '</span>';
+                        echo '<div class="proto-req__body"><div class="proto-req__title-row">';
+                        echo '<strong>' . Html::encode((string) ($requirement['title'] ?? '')) . '</strong>';
+                        echo '<span class="proto-req__status">' . Html::encode($status['label']) . '</span></div>';
+                        echo '<p>' . Html::encode((string) ($requirement['description'] ?? '')) . '</p></div></li>';
+                    }
+                    echo '</ul>';
+                }
             };
             ?>
             <?php if ($isCollapsed('requirements')): ?>
@@ -354,7 +417,14 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
     <section class="<?= Html::encode($sectionClass('date-location')) ?>" id="proto-date-location" aria-labelledby="when-where-heading">
         <?php
         $dateMarker = $markerFor('date-location');
-        $dateInner = function () use ($event, $enrichments, $e, $view): void {
+        $dateInner = function () use ($event, $participation, $mine, $changes, $chg, $view, $generalLabel): void {
+            $personal = $mine($participation, 'date-location');
+            echo $view->render('_participation_summary', [
+                'summary' => $personal,
+            ]);
+            if ($personal !== null) {
+                $generalLabel();
+            }
             echo '<dl class="proto-defs proto-defs--stacked">';
             echo '<div><dt>Starts</dt><dd>' . Html::encode($event->startsAt) . '</dd></div>';
             echo '<div><dt>Ends</dt><dd>' . Html::encode($event->endsAt) . '</dd></div>';
@@ -370,9 +440,11 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
             if (!empty($event->participation['waitingList'])) {
                 echo '<p class="proto-note">' . Html::encode($event->participation['waitingList']) . '</p>';
             }
-            echo $view->render('_enrichment_list', [
-                'items' => $e($enrichments, 'date-location'),
-                'heading' => 'For participants',
+            echo '<div class="proto-defs proto-defs--stacked proto-defs--annotated">';
+            echo '<div><dt>Station pickup</dt><dd>Friday 16:30–17:30 at the main station exit.</dd></div>';
+            echo '</div>';
+            echo $view->render('_change_note', [
+                'changes' => $chg($changes, 'date-location'),
             ]);
         };
         ?>
@@ -397,11 +469,18 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
         <?php endif; ?>
     </section>
 
-    <?php if ($event->accommodation !== null || $e($enrichments, 'accommodation') !== []): ?>
+    <?php if ($event->accommodation !== null || $chg($changes, 'accommodation') !== [] || $mine($participation, 'accommodation') !== null): ?>
         <section class="<?= Html::encode($sectionClass('accommodation')) ?>" id="proto-accommodation" aria-labelledby="accommodation-heading">
             <?php
             $accMarker = $markerFor('accommodation');
-            $accInner = function () use ($event, $enrichments, $e, $view): void {
+            $accInner = function () use ($event, $participation, $mine, $changes, $chg, $view, $generalLabel): void {
+                $personal = $mine($participation, 'accommodation');
+                echo $view->render('_participation_summary', [
+                    'summary' => $personal,
+                ]);
+                if ($personal !== null && $event->accommodation !== null) {
+                    $generalLabel();
+                }
                 if ($event->accommodation !== null) {
                     echo '<ul class="proto-stack">';
                     foreach ($event->accommodation['options'] as $option) {
@@ -416,9 +495,8 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
                     echo '<div><dt>Assignment process</dt><dd>' . Html::encode($event->accommodation['assignmentProcess']) . '</dd></div>';
                     echo '</dl>';
                 }
-                echo $view->render('_enrichment_list', [
-                    'items' => $e($enrichments, 'accommodation'),
-                    'heading' => 'Your allocation',
+                echo $view->render('_change_note', [
+                    'changes' => $chg($changes, 'accommodation'),
                 ]);
             };
             ?>
@@ -445,9 +523,50 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
         </section>
     <?php endif; ?>
 
+    <section class="<?= Html::encode($sectionClass('meals')) ?>" id="proto-meals" aria-labelledby="meals-heading">
+        <?php
+        $mealsInner = function () use ($participation, $mine, $changes, $chg, $view, $generalLabel): void {
+            $personal = $mine($participation, 'meals');
+            echo $view->render('_participation_summary', [
+                'summary' => $personal,
+            ]);
+            if ($personal !== null) {
+                $generalLabel();
+            }
+            echo '<dl class="proto-defs proto-defs--stacked">';
+            echo '<div><dt>Kitchen</dt><dd>Vegetarian kitchen on site; dietary needs collected at registration.</dd></div>';
+            echo '<div><dt>Meals included</dt><dd>Friday dinner through Sunday lunch (typical Level 1 weekend).</dd></div>';
+            echo '<div><dt>Dinner</dt><dd>Vegetarian dinner begins at 18:30.</dd></div>';
+            echo '</dl>';
+            echo $view->render('_change_note', [
+                'changes' => $chg($changes, 'meals'),
+            ]);
+        };
+        ?>
+        <?php if ($isCollapsed('meals')): ?>
+            <details class="proto-section-collapse">
+                <summary><h2 id="meals-heading">Meals</h2></summary>
+                <?php $mealsInner(); ?>
+            </details>
+        <?php else: ?>
+            <div class="proto-section__head">
+                <h2 id="meals-heading">Meals</h2>
+                <p>What the kitchen offers for this workshop.</p>
+            </div>
+            <?php $mealsInner(); ?>
+        <?php endif; ?>
+    </section>
+
     <section class="<?= Html::encode($sectionClass('price')) ?>" id="proto-price" aria-labelledby="pricing-heading">
         <?php
-        $priceInner = function () use ($event, $startingPriceLabel): void {
+        $priceInner = function () use ($event, $startingPriceLabel, $participation, $mine, $view, $generalLabel): void {
+            $personal = $mine($participation, 'price');
+            echo $view->render('_participation_summary', [
+                'summary' => $personal,
+            ]);
+            if ($personal !== null) {
+                $generalLabel();
+            }
             echo '<div class="proto-price-total" aria-label="Typical total">';
             echo '<span class="proto-price-total__label">Typical total</span>';
             echo '<strong class="proto-price-total__amount">' . Html::encode($startingPriceLabel) . '</strong>';
@@ -485,23 +604,32 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
     <section class="<?= Html::encode($sectionClass('downloads')) ?>" id="proto-downloads" aria-labelledby="downloads-heading">
         <?php
         $dlMarker = $markerFor('downloads');
-        $dlInner = function () use ($event, $enrichments, $e, $downloadIcon, $isVisitorContext, $showFocusAgreements, $view): void {
+        $dlInner = function () use ($event, $changes, $chg, $downloadIcon, $isVisitorContext, $showFocusAgreements, $view): void {
             if ($event->downloads !== []) {
                 echo '<ul class="proto-downloads">';
                 foreach ($event->downloads as $download) {
                     $icon = (string) ($download['icon'] ?? 'pdf');
-                    echo '<li><a class="proto-download" href="' . Html::encode($download['href']) . '">';
+                    $title = (string) ($download['title'] ?? '');
+                    $isPacking = stripos($title, 'packing') !== false;
+                    echo '<li class="proto-download-wrap">';
+                    echo '<a class="proto-download" href="' . Html::encode($download['href']) . '">';
                     echo '<span class="proto-download__icon proto-download__icon--' . Html::encode($icon) . '" aria-hidden="true">';
                     echo Html::encode($downloadIcon($icon)) . '</span><span class="proto-download__meta">';
-                    echo '<span class="proto-download__title">' . Html::encode($download['title']) . '</span>';
-                    echo '<span class="proto-download__type">' . Html::encode($download['type']) . '</span></span></a></li>';
+                    echo '<span class="proto-download__title">' . Html::encode($title) . '</span>';
+                    echo '<span class="proto-download__type">' . Html::encode($download['type']) . '</span></span></a>';
+                    if ($isPacking) {
+                        echo $view->render('_change_note', [
+                            'changes' => $chg($changes, 'downloads'),
+                        ]);
+                    }
+                    echo '</li>';
                 }
                 echo '</ul>';
+            } elseif ($chg($changes, 'downloads') !== []) {
+                echo $view->render('_change_note', [
+                    'changes' => $chg($changes, 'downloads'),
+                ]);
             }
-            echo $view->render('_enrichment_list', [
-                'items' => $e($enrichments, 'downloads'),
-                'heading' => 'Updates',
-            ]);
             if ($event->agreements !== [] && $isVisitorContext && $showFocusAgreements) {
                 echo '<h3 class="proto-subheading">Agreements</h3><ul class="proto-stack">';
                 foreach ($event->agreements as $agreement) {
@@ -633,9 +761,16 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
         <p class="proto-region-label">Actions</p>
         <section class="<?= Html::encode($sectionClass('registration')) ?> proto-section--register" id="proto-register" aria-labelledby="register-heading">
             <?php
-            $regInner = function () use ($isVisitorContext, $registerUrl, $enrichments, $e, $context, $focusId, $view): void {
+            $regInner = function () use ($isVisitorContext, $registerUrl, $enrichments, $e, $participation, $mine, $context, $focusId, $view): void {
                 if ($isVisitorContext) {
                     echo '<a class="proto-btn proto-btn--primary proto-btn--block" href="' . Html::encode($registerUrl) . '">Register</a>';
+                    return;
+                }
+                $personal = $mine($participation, 'registration');
+                if ($personal !== null) {
+                    echo $view->render('_participation_summary', [
+                        'summary' => $personal,
+                    ]);
                     return;
                 }
                 $items = $e($enrichments, 'registration');
@@ -649,7 +784,7 @@ $hasFocusPanel = in_array($focusId, [EventPageFocus::ONSITE, EventPageFocus::AFT
                 }
                 echo $view->render('_enrichment_list', [
                     'items' => $items,
-                    'heading' => 'Your registration',
+                    'heading' => 'Your status',
                 ]);
             };
             ?>

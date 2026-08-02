@@ -1,14 +1,16 @@
-# User validation kit — Prototype v1.0
+# User validation kit — Prototype v1.2
 
 Everything needed to run observation sessions on the **static** prototype.
 
 **Participant URL:** https://rwe7.github.io/hai-platform/  
-**Product build:** Prototype v1.0 · User Validation  
+**About this prototype:** https://rwe7.github.io/hai-platform/about.html  
+**Product build:** Prototype v1.2 · Ready for User Validation  
 
 ## Contents
 
 | File | Audience |
 |------|----------|
+| [prototype-information.md](prototype-information.md) · [PDF](prototype-information.pdf) | Reviewers — purpose, scope, reflection questions |
 | [participant-guide.md](participant-guide.md) | People testing (≤1 page, unbiased) |
 | [moderator-guide.md](moderator-guide.md) | Facilitator |
 | [interview-guide.md](interview-guide.md) | Post-session questions |

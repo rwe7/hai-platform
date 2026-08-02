@@ -29,11 +29,21 @@ lifecycle:
 Registration changes the **relationship**. It must not change the user’s
 **mental map**.
 
-Enrich sections in place (status, ● updates, personal details). Do not
-replace Discover with a different Event Home information architecture.
+Enrich sections in place. Do not replace Discover with a different Event
+Home information architecture.
+
+Inside a personalized section, recognition follows a stable sequence:
+
+1. **My information** — personal progress under the heading  
+2. **Workshop information** — shared Event content  
+3. **Event changes** — `Updated · …` only when the workshop itself changed  
+
+Personal progress uses different words (Assigned, Confirmed, Accepted).
+That keeps the mental map stable while making “what happened to me?”
+distinct from “what changed on the Event?” (PDR-0004).
 
 Examples of stable names: Organizers, Requirements, Date & Location,
-Accommodation, Downloads, Price, Registration.
+Accommodation, Meals, Downloads, Price, Registration.
 
 ## Alternatives considered
 
@@ -42,14 +52,17 @@ Accommodation, Downloads, Price, Registration.
 | Separate “prep dashboard” after register | Forces relearning; fails older infrequent users |
 | Rename sections for participants (Travel vs Date & Location) | Breaks spatial memory |
 | Collapse familiar sections by default | Hides landmarks people rely on to orient |
+| Mixing personal state and updates in one “enrichment” block | Forces users to decode competing meanings |
 
 ## Consequences
 
 - Event Page + context enrichments (PDR-0006) must keep Discover’s section
   skeleton visible.
-- Attention markers (PDR-0004) annotate within stable sections.
+- Attention markers (PDR-0004) annotate within stable sections — not as
+  a competing section language.
 - UX Regression Reviews must ask: “Would someone who visited six months
-  ago still know where everything is?”
+  ago still know where everything is?” and “Can they tell workshop /
+  mine / changed without a legend?”
 - Prototype walkthrough Prepare steps use the same Event Page as Discover.
 
 ## Related documents

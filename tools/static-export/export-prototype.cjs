@@ -18,6 +18,7 @@ const ASSETS_SRC = path.resolve(__dirname, '..', '..', 'modules', 'prototype', '
 /** @type {{ url: string, out: string }[]} */
 const PAGES = [
   { url: '/prototype', out: 'index.html' },
+  { url: '/prototype/about', out: 'about.html' },
   { url: '/prototype/walkthrough/discover', out: 'walkthrough/discover.html' },
   { url: '/prototype/walkthrough/register', out: 'walkthrough/register.html' },
   { url: '/prototype/walkthrough/alex-details', out: 'walkthrough/alex-details.html' },
@@ -129,6 +130,16 @@ function rewriteHtml(html, outFile) {
     `${prefix}walkthrough/discover.html`,
   );
 
+  // About + PDF (before the generic home rewrite)
+  out = out.replace(
+    /((?:href|action)=["'])(?:https?:\/\/hai-platform\.local)?\/prototype\/(?:home\/)?about(?=["'#?])/g,
+    `$1${prefix}about.html`,
+  );
+  out = out.replace(
+    /((?:href|action)=["'])(?:https?:\/\/hai-platform\.local)?\/prototype\/home\/information-pdf(?=["'#?])/g,
+    `$1${prefix}docs/prototype-information.pdf`,
+  );
+
   // Home (do not consume the closing quote / delimiter)
   out = out.replace(
     /((?:href|action)=["'])(?:https?:\/\/hai-platform\.local)?\/prototype(?:\/home(?:\/index)?)?(?=["'#?])/g,
@@ -199,13 +210,30 @@ async function main() {
 
   writeRedirects();
 
+  // GitHub Pages: disable Jekyll so assets and docs/ are published as-is
+  fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+
+  const pdfSrc = path.resolve(__dirname, '..', '..', 'docs', 'user-validation', 'prototype-information.pdf');
+  const pdfDestDir = path.join(OUT, 'docs');
+  fs.mkdirSync(pdfDestDir, { recursive: true });
+  if (fs.existsSync(pdfSrc)) {
+    fs.copyFileSync(pdfSrc, path.join(pdfDestDir, 'prototype-information.pdf'));
+    console.log('Copied docs/prototype-information.pdf');
+  } else {
+    console.warn('WARN: prototype-information.pdf missing — generate before publish');
+  }
+
   fs.writeFileSync(
     path.join(OUT, 'README.md'),
     `# Static Community Platform Prototype
 
 Generated for GitHub Pages. No PHP, database, or server required.
 
+**Public URL:** https://rwe7.github.io/hai-platform/
+
 Open \`index.html\` (or the published Pages URL) and start the walkthrough.
+
+About & feedback: \`about.html\` · PDF: \`docs/prototype-information.pdf\`
 
 Regenerate after prototype changes:
 

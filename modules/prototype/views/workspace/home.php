@@ -64,6 +64,7 @@ $activeUser = null; // name from scenario via visit label
             'detail' => 'Confirmed · this workshop',
         ],
         'enrichments' => EventPageEnrichments::fromWhatsNew($whatsNew),
+        'participation' => EventPageEnrichments::participationSummaries(),
         'organizerAreas' => [],
         'showRegisterSection' => true,
         'showFooterCta' => false,

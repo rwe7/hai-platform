@@ -67,8 +67,8 @@ usability sessions **before** full production implementation.
 | [prototype/event-lifecycle.md](prototype/event-lifecycle.md) | Workshop lifecycle phases |
 | [prototype/adaptive-event-storyboard.md](prototype/adaptive-event-storyboard.md) | Demo storyboard |
 | [prototype/event-home.md](prototype/event-home.md) | Event Home notes (→ adaptive Event) |
-| [releases/v1.0-user-validation.md](releases/v1.0-user-validation.md) | **v1.0 user validation release** |
-| [user-validation/](user-validation/) | Observation session kit (participant / moderator) |
+| [releases/v1.2-user-validation.md](releases/v1.2-user-validation.md) | **v1.2 ready for user validation** |
+| [user-validation/](user-validation/) | Observation session kit + [prototype information](user-validation/prototype-information.md) |
 | [deployment/github-pages.md](deployment/github-pages.md) | Static GitHub Pages deploy |
 | [process/user-validation-workflow.md](process/user-validation-workflow.md) | Observe → learn → improve cycle |
 | [reviews/](reviews/) | Product & UX Reviews (include UX Regression Review) |

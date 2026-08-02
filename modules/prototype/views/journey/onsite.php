@@ -51,6 +51,7 @@ $startingPriceLabel = '€' . number_format($startingCents, 0, ',', '.');
         'context' => 'participant',
         'relationshipStatus' => null,
         'enrichments' => EventPageEnrichments::forParticipant(),
+        'participation' => EventPageEnrichments::participationSummaries(),
         'organizerAreas' => [],
         'showRegisterSection' => true,
         'showFooterCta' => false,

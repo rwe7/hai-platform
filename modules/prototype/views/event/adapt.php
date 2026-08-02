@@ -94,6 +94,7 @@ $context = $isVisitor ? 'visitor' : ($isParticipant ? 'participant' : 'organizer
         'context' => $context,
         'relationshipStatus' => $relationshipStatus,
         'enrichments' => $isParticipant ? EventPageEnrichments::forParticipant() : [],
+        'participation' => $isParticipant ? EventPageEnrichments::participationSummaries() : [],
         'organizerAreas' => $isOrganizer ? AdaptiveDemo::organizerAreas() : [],
         'showRegisterSection' => true,
         'showFooterCta' => $isVisitor,

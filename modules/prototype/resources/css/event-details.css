@@ -1380,6 +1380,92 @@ textarea.proto-input {
     color: var(--proto-muted, #6b6b66);
 }
 
+.proto-home__about {
+    margin: 2rem 0 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(45, 90, 74, 0.12);
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: #5a6e65;
+}
+
+.proto-home__about a {
+    color: #2d5a4a;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.proto-home__about span {
+    display: inline;
+    margin-left: 0.25rem;
+}
+
+.proto-home--about {
+    max-width: 34rem;
+    width: min(100%, 34rem);
+}
+
+.proto-about-block {
+    margin: 0 0 1.5rem;
+}
+
+.proto-about-block h2 {
+    margin: 0 0 0.55rem;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    color: #1e2f28;
+}
+
+.proto-about-block p,
+.proto-about-block li {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #40554b;
+}
+
+.proto-about-block ul {
+    margin: 0.35rem 0 0.65rem;
+    padding-left: 1.2rem;
+}
+
+.proto-about-block--reflect {
+    padding: 1rem 1.05rem;
+    border-radius: 0.4rem;
+    background: rgba(45, 90, 74, 0.06);
+    border: 1px solid rgba(45, 90, 74, 0.14);
+}
+
+.proto-about-reflect__q {
+    margin: 0.65rem 0 0.35rem;
+    font-size: 1.05rem;
+    color: #1e2f28;
+}
+
+.proto-site-footer {
+    margin-top: 1.5rem;
+    padding: 1rem 1.15rem 1.75rem;
+    border-top: 1px solid rgba(45, 90, 74, 0.1);
+}
+
+.proto-site-footer__inner {
+    max-width: var(--proto-max, 28rem);
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.65rem;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    color: #5a6e65;
+}
+
+.proto-site-footer a {
+    color: #2d5a4a;
+    text-decoration: underline;
+    text-underline-offset: 0.12em;
+}
+
 .proto-home__list {
     list-style: none;
     margin: 0;
@@ -2494,7 +2580,138 @@ textarea.proto-input {
     margin-top: 0.85rem;
 }
 
-/* In-place enrichments — same sections, richer after registration */
+/*
+ * Three layers (v1.1b):
+ * 1. Workshop information — normal typography
+ * 2. Personal state — proto-mine card
+ * 3. Recent changes — proto-change inline annotation
+ */
+.proto-mine {
+    margin-top: 1.15rem;
+    margin-bottom: 1rem;
+    padding: 0.9rem 1rem 1rem;
+    border-radius: 0.4rem;
+    background: rgba(45, 90, 74, 0.09);
+    border: 1px solid rgba(45, 90, 74, 0.22);
+    box-shadow: 0 1px 0 rgba(45, 90, 74, 0.04);
+}
+
+.proto-mine--lead {
+    margin-top: 0.2rem;
+}
+
+.proto-section__general-label {
+    margin: 0.45rem 0 0.8rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #7a8a82;
+}
+
+.proto-section-collapse .proto-mine--lead {
+    margin-top: 0.65rem;
+}
+
+.proto-mine__label {
+    margin: 0 0 0.35rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.35rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #2d5a4a;
+}
+
+.proto-mine__check {
+    color: #2d5a4a;
+    font-size: 0.85rem;
+}
+
+.proto-mine__primary {
+    margin: 0 0 0.55rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #1e2f28;
+}
+
+.proto-mine__intro {
+    margin: 0 0 0.65rem;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    color: #40554b;
+}
+
+.proto-mine__list {
+    margin: 0.15rem 0 0;
+    display: grid;
+    gap: 0.45rem;
+}
+
+.proto-mine__row {
+    margin: 0;
+}
+
+.proto-mine__row dt {
+    margin: 0;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #5a6e65;
+}
+
+.proto-mine__row dd {
+    margin: 0.08rem 0 0;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    color: #24352e;
+}
+
+.proto-mine__row--confirmed dd {
+    color: #2d5a4a;
+}
+
+.proto-mine__row--missing dd {
+    color: #8a4b2a;
+}
+
+/* Recent change — lightweight annotation on affected content */
+.proto-change {
+    margin: 0.45rem 0 0.85rem;
+    padding: 0.55rem 0.7rem;
+    border-left: 3px solid rgba(180, 120, 48, 0.75);
+    background: rgba(180, 120, 48, 0.07);
+    border-radius: 0 0.3rem 0.3rem 0;
+}
+
+.proto-change__mark {
+    display: block;
+    margin: 0 0 0.15rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #8a5a22;
+}
+
+.proto-change__text {
+    display: block;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    color: #3d3428;
+}
+
+.proto-download-wrap .proto-change {
+    margin: 0.35rem 0 0.55rem 0.25rem;
+}
+
+.proto-defs--annotated {
+    margin-top: 0.75rem;
+}
+
+/* Legacy enrich list (registration fallback only) */
 .proto-enrich {
     margin-top: 1.1rem;
     padding-top: 0.9rem;

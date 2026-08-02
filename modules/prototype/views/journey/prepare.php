@@ -58,6 +58,7 @@ $enrichments = EventPageEnrichments::fromWhatsNew(is_array($whatsNew) ? $whatsNe
             'detail' => 'Confirmed · ' . $persona,
         ],
         'enrichments' => $enrichments,
+        'participation' => EventPageEnrichments::participationSummaries(),
         'organizerAreas' => [],
         'showRegisterSection' => true,
         'showFooterCta' => false,

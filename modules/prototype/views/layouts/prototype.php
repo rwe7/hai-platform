@@ -2,6 +2,7 @@
 
 use humhub\modules\prototype\assets\PrototypeAsset;
 use yii\helpers\Html;
+use yii\helpers\Url;
 
 /* @var \yii\web\View $this */
 /* @var string $content */
@@ -10,7 +11,7 @@ $this->assetBundles = [];
 PrototypeAsset::register($this);
 
 // Hard cache-bust — phones often keep the old hashed asset URL.
-$assetVersion = '20260802q';
+$assetVersion = '20260803a';
 $protoBundle = $this->assetBundles[PrototypeAsset::class] ?? null;
 $protoCss = [];
 $protoJs = [];
@@ -22,6 +23,9 @@ if ($protoBundle !== null) {
         $protoJs[] = $protoBundle->baseUrl . '/' . ltrim($js, '/') . '?v=' . $assetVersion;
     }
 }
+
+$aboutUrl = Url::to(['/prototype/home/about']);
+$homeUrl = Url::to(['/prototype/home/index']);
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -36,6 +40,13 @@ if ($protoBundle !== null) {
 </head>
 <body class="proto-body">
 <?= $content ?>
+<footer class="proto-site-footer">
+    <div class="proto-site-footer__inner">
+        <a href="<?= Html::encode($homeUrl) ?>">Home</a>
+        <span aria-hidden="true">·</span>
+        <a href="<?= Html::encode($aboutUrl) ?>">About this prototype</a>
+    </div>
+</footer>
 <?php foreach ($protoJs as $src): ?>
     <script src="<?= Html::encode($src) ?>"></script>
 <?php endforeach; ?>

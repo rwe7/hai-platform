@@ -47,7 +47,7 @@ final class EventPageFocus
             'emergency' => is_array($onsite['emergency'] ?? null) ? $onsite['emergency'] : [],
             'announcements' => is_array($onsite['announcements'] ?? null) ? $onsite['announcements'] : [],
             'highlighted' => ['important-now', 'practical', 'downloads'],
-            'collapsed' => ['description', 'requirements', 'accommodation', 'price', 'people', 'community', 'registration'],
+            'collapsed' => ['description', 'requirements', 'accommodation', 'meals', 'price', 'people', 'community', 'registration'],
             'markers' => [
                 'important-now' => 'today',
                 'date-location' => 'today',
@@ -89,7 +89,7 @@ final class EventPageFocus
                 ],
             ],
             'highlighted' => ['important-now', 'community', 'registration'],
-            'collapsed' => ['description', 'requirements', 'date-location', 'accommodation', 'price', 'downloads', 'people'],
+            'collapsed' => ['description', 'requirements', 'date-location', 'accommodation', 'meals', 'price', 'downloads', 'people'],
             'markers' => [
                 'important-now' => 'new',
                 'community' => 'new',
@@ -109,11 +109,12 @@ final class EventPageFocus
         return [
             'id' => self::PREPARE,
             'phaseLabel' => 'Prepare',
-            'highlighted' => ['date-location', 'accommodation', 'downloads'],
+            'highlighted' => ['date-location', 'accommodation', 'meals', 'price', 'downloads'],
             'collapsed' => ['community'],
+            // Markers only for Event-timeline changes — not personal state transitions.
             'markers' => [
                 'date-location' => 'updated',
-                'accommodation' => 'updated',
+                'meals' => 'updated',
                 'downloads' => 'updated',
             ],
             'summaryMode' => 'default',
