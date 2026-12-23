@@ -22,6 +22,10 @@ Resources:
       GenerateSecretString:
         PasswordLength: 48
         ExcludePunctuation: true
+  ProbeLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      RetentionInDays: 1
   Role:
     Type: AWS::IAM::Role
     Properties:
@@ -40,6 +44,9 @@ Resources:
               - Effect: Allow
                 Action: secretsmanager:GetSecretValue
                 Resource: !Ref ProbeSecret
+              - Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !GetAtt ProbeLogs.Arn
   Function:
     Type: AWS::Lambda::Function
     Properties:
@@ -48,6 +55,8 @@ Resources:
       Role: !GetAtt Role.Arn
       Timeout: 5
       MemorySize: 128
+      LoggingConfig:
+        LogGroup: !Ref ProbeLogs
       ReservedConcurrentExecutions: 1
       Environment:
         Variables:
@@ -79,7 +88,8 @@ Resources:
                   return {"statusCode": 503, "body": ""}
               if not valid:
                   return {"statusCode": 401, "body": ""}
-              # Deliberately discard the entire request body. No logging or side effects.
+              # Never log headers, body, credentials or other input.
+              print("HARRY_AUTHENTICATED_PROBE")
               return {"statusCode": 204, "body": ""}
   Api:
     Type: AWS::ApiGatewayV2::Api
@@ -121,6 +131,8 @@ Outputs:
     Value: !Sub '${Api.ApiEndpoint}/probe'
   SecretArn:
     Value: !Ref ProbeSecret
+  LogGroup:
+    Value: !Ref ProbeLogs
 YAML
 aws cloudformation validate-template --region "$region" --template-body "file://$work/template.yaml" >/dev/null
 aws cloudformation deploy --region "$region" --stack-name "$stack" --template-file "$work/template.yaml" --capabilities CAPABILITY_IAM --no-fail-on-empty-changeset --tags Project=HarryFeedback Environment=Probe
