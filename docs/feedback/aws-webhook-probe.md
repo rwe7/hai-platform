@@ -62,3 +62,7 @@ An external event-delivery smoke test is available in
 synthetic agent messages, without sending or reading email. Local syntax
 checks passed; live verification is pending. This does not change the
 release gate for automated feedback processing.
+
+Live test update: External MCP authentication and tool discovery succeeded.
+Agent registration is not yet verified. The runner now classifies errors
+without emitting raw provider responses. No email automation is active.
