@@ -103,6 +103,15 @@ should do, not implementation details.
 
 ---
 
+## Prototype feedback assistant
+
+| Document | Purpose |
+|----------|---------|
+| [feedback/open-topics.md](feedback/open-topics.md) | Public, English feedback topics (published in the prototype) |
+| [feedback/harry-agent-policy.md](feedback/harry-agent-policy.md) | Harry's scope, languages, consent, operating rules and release gate |
+
+---
+
 ## Work in progress
 
 | Document | Purpose |

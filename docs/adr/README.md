@@ -37,4 +37,6 @@ Keep ADRs short. Link to detailed docs instead of duplicating them.
 | [0004](0004-prototype-module-layout.md) | Prototype module layout |
 | [0005](0005-event-details-visual-baseline.md) | Event Details visual baseline |
 
+| [0006](0006-public-prototype-feedback-assistant.md) | Public prototype feedback assistant |
+
 New ADRs use the next sequential number. Update this index when adding one.

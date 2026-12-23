@@ -1,5 +1,5 @@
 # Deploy the static Community Platform prototype to GitHub Pages.
-# Trigger: push to master that changes static/ (or this workflow).
+# Trigger: push to master that changes static/ or public documentation.
 name: Deploy prototype to GitHub Pages
 
 on:
@@ -7,6 +7,8 @@ on:
     branches: [master]
     paths:
       - 'static/**'
+      - 'docs/**'
+      - 'tools/static-export/publish-project-docs.cjs'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -28,6 +30,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Publish project documentation and open topics
+        run: node tools/static-export/publish-project-docs.cjs
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

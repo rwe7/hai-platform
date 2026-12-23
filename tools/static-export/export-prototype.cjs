@@ -245,6 +245,7 @@ Requires a local HumHub prototype at \`http://hai-platform.local\`.
 `,
   );
 
+  require('./publish-project-docs.cjs');
   console.log('\nDone →', OUT);
 }
 

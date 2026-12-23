@@ -110,6 +110,17 @@ The feedback form remains the recommended way for everyone else.
 
 ---
 
+## Ask Harry
+
+You can ask the AI project assistant questions or suggest improvements by
+email in your preferred language, including Dutch, German and English.
+See [Ask Harry](https://rwe7.github.io/hai-platform/project/ask-harry.html)
+for the email link and current pilot status. Use `[HAI-Platform]` in the
+subject. The [Open Topics](https://rwe7.github.io/hai-platform/project/open-topics.html)
+list is maintained in English. You can explicitly opt in to attribution
+with your chosen display name; otherwise your suggestion is anonymized.
+The website and its Git history are public. Do not send sensitive data.
+
 ## Questions?
 
 If anything is unclear or you experience technical problems while using
