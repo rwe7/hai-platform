@@ -1,6 +1,7 @@
 # Harry AWS webhook probe
 
-Status: First connectivity test only; not a deployed feedback assistant.
+Status: AWS connectivity test passed in eu-central-1 on 2026-12-23.
+This is not a deployed feedback assistant.
 
 ## Purpose
 
@@ -29,9 +30,9 @@ aws cloudformation wait stack-delete-complete --region eu-central-1 --stack-name
 
 ## Next steps / release gates
 
-1. Verify the actual AWS deployment and synthetic authentication test.
+1. DONE: AWS deployment and synthetic authentication test verified.
 2. Confirm Mailopoly's webhook signing protocol and mailbox/key scoping.
-   Personal MCP API keys have documented read/write/send permissions, but
+   Mailopoly product help confirms personal MCP API keys have documented read/write/send permissions, but
    mailbox and subject restrictions are not documented. Do not silently
    grant access to unrelated mailboxes; use an isolated feedback account
    or an explicitly approved alternative.
@@ -49,4 +50,7 @@ aws cloudformation wait stack-delete-complete --region eu-central-1 --stack-name
    No periodic mailbox polling fallback without Ralph's agreement.
 
 Testing to date: shell syntax, template YAML parsing, and mocked Python
-authorization cases. AWS-side validation and deployment are still pending.
+authorization cases passed. Ralph observed CREATE_COMPLETE and a repeat
+deployment with no changes, HTTP 401 for a wrong token, HTTP 204 for the
+correct token, and PASS in CloudShell. No mailbox, automated replies, or
+real webhook delivery has been connected or tested.
