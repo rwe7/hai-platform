@@ -66,3 +66,10 @@ release gate for automated feedback processing.
 Live test update: External MCP authentication and tool discovery succeeded.
 Agent registration is not yet verified. The runner now classifies errors
 without emitting raw provider responses. No email automation is active.
+
+Further live verification: temporary agent registration and synthetic agent
+message succeeded. CloudWatch showed a separate authenticated invocation
+consistent with the synthetic delivery; the scripted log count had a parsing
+error. The revised runner uses JSON timestamps and offers a one-shot
+incoming-email trigger test with a unique subject and cleanup. The email
+trigger path remains unverified. No production automation is active.
