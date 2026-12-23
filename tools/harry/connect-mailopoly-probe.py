@@ -71,7 +71,19 @@ class Client:
         self.version = init.get("protocolVersion", self.version)
         self.rpc("notifications/initialized", notify=True)
     def tools(self):
-        return {t["name"] for t in self.rpc("tools/list")["tools"]}
+        names = set()
+        cursor = None
+        seen = set()
+        for _ in range(100):
+            page = self.rpc("tools/list", {"cursor": cursor} if cursor else None)
+            names.update(t["name"] for t in page["tools"])
+            cursor = page.get("nextCursor")
+            if not cursor:
+                return names
+            if cursor in seen:
+                raise Stop("Repeated tool-list cursor")
+            seen.add(cursor)
+        raise Stop("Tool-list pagination limit reached")
     def call(self, name, args):
         result = self.rpc("tools/call", {"name": name, "arguments": args})
         return parse_tool_result(name, result)
@@ -181,8 +193,12 @@ def email_probe():
     names = client.tools()
     required = {"identify_agent", "create_email_trigger", "list_email_triggers",
                 "delete_email_trigger", "retire_agent"}
-    if not required.issubset(names):
-        raise Stop("Required trigger or cleanup tools missing")
+    missing = required - names
+    if missing:
+        print("External MCP tools missing:", ", ".join(sorted(missing)), flush=True)
+        if "identify_agent" in missing:
+            raise Stop("Cannot register a temporary webhook agent")
+        print("Using separate trigger-management connection.", flush=True)
     url = output("ProbeUrl")
     log_group = output("LogGroup")
     token = aws("secretsmanager", "get-secret-value", "--secret-id", output("SecretArn"),
@@ -203,6 +219,12 @@ def email_probe():
                     "description":"Temporary synthetic email webhook test; no mail retrieval",
                     "webhook_url":url, "webhook_auth_header":"Bearer " + token,
                     "expires_after_hours":1})
+        if missing:
+            print("PASS: temporary webhook agent registered for connector-managed test")
+            print("Agent:", receiver)
+            print("Test subject:", subject)
+            print("No email trigger created. Wait for the operator to confirm setup.")
+            return
         trigger_attempted = True
         result = client.call("create_email_trigger", {
             "name":name, "assigned_agent":receiver, "subject_contains":subject,
@@ -248,10 +270,13 @@ def email_probe():
                     print("PASS: temporary trigger removed", flush=True)
             except Exception:
                 print("CLEANUP REQUIRED: check/remove this temporary trigger:", name, flush=True)
-        try:
-            client.call("retire_agent", {"name":receiver})
-        except Exception:
-            print("Temporary agent expires after one hour", flush=True)
+        if not missing:
+            try:
+                client.call("retire_agent", {"name":receiver})
+            except Exception:
+                print("Temporary agent expires after one hour", flush=True)
+        else:
+            print("Temporary agent expires after one hour; operator can retire it sooner.", flush=True)
 
 
 def main():
