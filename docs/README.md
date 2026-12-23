@@ -107,6 +107,7 @@ should do, not implementation details.
 
 | Document | Purpose |
 |----------|---------|
+| [feedback/faq.md](feedback/faq.md) | Public FAQ for prototype reviewers |
 | [feedback/open-topics.md](feedback/open-topics.md) | Public, English feedback topics (published in the prototype) |
 | [feedback/harry-agent-policy.md](feedback/harry-agent-policy.md) | Harry's scope, languages, consent, operating rules and release gate |
 

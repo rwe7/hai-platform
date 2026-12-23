@@ -11,6 +11,7 @@ const DIR = path.join(OUT, 'project');
 const BASE = 'https://github.com/rwe7/hai-platform/blob/master/';
 const EMAIL = 'ralphwe7@googlemail.com';
 const DOCS = [
+  ['docs/feedback/faq.md', 'faq.html', 'FAQ'],
   ['docs/vision.md', 'vision.html', 'Vision'],
   ['docs/prototype/PROTOTYPE.md', 'prototype.html', 'Prototype guide'],
   ['docs/releases/v1.md', 'version-1.html', 'Version 1 scope'],
@@ -107,7 +108,7 @@ function render(md, src) {
   return html;
 }
 function page(title, lede, content) {
-  return '<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>'+escape(title)+' · Community Platform</title><link rel="stylesheet" href="../assets/event-details.css"></head><body class="proto-body"><div class="proto-app proto-app--home"><header class="proto-topbar"><div class="proto-topbar__inner"><p class="proto-brand">Community Platform</p><a class="proto-topbar__meta" href="../index.html">Home</a></div></header><main class="proto-home proto-home--about"><h1 class="proto-home__title">'+escape(title)+'</h1><p class="proto-home__lede">'+escape(lede)+'</p><section class="proto-about-block" style="overflow-wrap:anywhere">'+content+'</section></main></div><footer class="proto-site-footer"><div class="proto-site-footer__inner"><a href="../index.html">Home</a> <span aria-hidden="true">·</span> <a href="./index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="./open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="./ask-harry.html">Ask Harry</a></div></footer></body></html>\n';
+  return '<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>'+escape(title)+' · Community Platform</title><link rel="stylesheet" href="../assets/event-details.css"></head><body class="proto-body"><div class="proto-app proto-app--home"><header class="proto-topbar"><div class="proto-topbar__inner"><p class="proto-brand">Community Platform</p><a class="proto-topbar__meta" href="../index.html">Home</a></div></header><main class="proto-home proto-home--about"><h1 class="proto-home__title">'+escape(title)+'</h1><p class="proto-home__lede">'+escape(lede)+'</p><section class="proto-about-block" style="overflow-wrap:anywhere">'+content+'</section></main></div><footer class="proto-site-footer"><div class="proto-site-footer__inner"><a href="../index.html">Home</a> <span aria-hidden="true">·</span> <a href="./index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="./faq.html">FAQ</a> <span aria-hidden="true">·</span> <a href="./open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="./ask-harry.html">Ask Harry</a></div></footer></body></html>\n';
 }
 function write(file, html) { fs.writeFileSync(path.join(DIR,file),html,'utf8'); }
 fs.mkdirSync(DIR,{recursive:true});
@@ -130,10 +131,10 @@ function addNavigation(root) {
     if (!html.includes('proto-site-footer__inner') || html.includes('data-project-nav')) continue;
     let relative=path.relative(path.dirname(file),DIR).split(path.sep).join('/');
     if (!relative.startsWith('.')) relative='./'+relative;
-    const nav=' <span data-project-nav> <span aria-hidden="true">·</span> <a href="'+relative+'/index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="'+relative+'/open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="'+relative+'/ask-harry.html">Ask Harry</a></span>';
+    const nav=' <span data-project-nav> <span aria-hidden="true">·</span> <a href="'+relative+'/index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="'+relative+'/faq.html">FAQ</a> <span aria-hidden="true">·</span> <a href="'+relative+'/open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="'+relative+'/ask-harry.html">Ask Harry</a></span>';
     html=html.replace(/(<div class="proto-site-footer__inner">[\s\S]*?)(<\/div>)/, '$1'+nav+'$2');
     if (file===path.join(OUT,'index.html')) {
-      html=html.replace('</main>','<section class="proto-about-block" aria-label="Project and feedback"><h2>Project and feedback</h2><p><a href="./project/index.html">Project documentation</a> · <a href="./project/open-topics.html">Open Topics</a> · <a href="./project/ask-harry.html">Ask Harry</a></p></section>\n    </main>');
+      html=html.replace('</main>','<section class="proto-about-block" aria-label="Project and feedback"><h2>Project and feedback</h2><p><a href="./project/index.html">Project documentation</a> · <a href="./project/faq.html">FAQ</a> · <a href="./project/open-topics.html">Open Topics</a> · <a href="./project/ask-harry.html">Ask Harry</a></p></section>\n    </main>');
     }
     fs.writeFileSync(file,html,'utf8');
   }
