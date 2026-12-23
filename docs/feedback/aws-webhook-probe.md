@@ -73,3 +73,15 @@ consistent with the synthetic delivery; the scripted log count had a parsing
 error. The revised runner uses JSON timestamps and offers a one-shot
 incoming-email trigger test with a unique subject and cleanup. The email
 trigger path remains unverified. No production automation is active.
+
+## Incoming email delivery verified — 2026-12-24
+
+A synthetic email arrived in the connected inbox. The temporary, narrowly
+matched received-email trigger fired exactly once; a corresponding
+successful authenticated AWS invocation followed about 1.8 seconds later.
+The temporary trigger and agent were removed. The event-driven architecture
+is feasible without polling the mailbox. The probe still discards request
+bodies and does not generate replies or modify project content.
+
+Next step: implement the constrained feedback worker and verify its
+end-to-end behavior in draft-only mode before enabling automatic replies.
