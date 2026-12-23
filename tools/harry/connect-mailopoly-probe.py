@@ -74,20 +74,57 @@ class Client:
         return {t["name"] for t in self.rpc("tools/list")["tools"]}
     def call(self, name, args):
         result = self.rpc("tools/call", {"name": name, "arguments": args})
-        if result.get("isError"):
-            raise Stop("Mailopoly refused " + name + "; no additional permissions granted")
-        obj = result.get("structuredContent")
-        if obj is None:
-            for part in result.get("content", []):
-                if part.get("type") == "text":
-                    try:
-                        obj = json.loads(part["text"])
-                        break
-                    except ValueError:
-                        continue
-        if not isinstance(obj, dict) or obj.get("success") is False or obj.get("error"):
-            raise Stop("No successful structured response from " + name)
-        return obj
+        return parse_tool_result(name, result)
+
+
+def parse_tool_result(name, result):
+    """Unwrap known MCP response shapes; never print raw provider output."""
+    def objects(value, depth=0):
+        if depth > 5:
+            return
+        if isinstance(value, str):
+            try:
+                yield from objects(json.loads(value), depth + 1)
+            except ValueError:
+                return
+        elif isinstance(value, list):
+            for item in value:
+                yield from objects(item, depth + 1)
+        elif isinstance(value, dict):
+            yield value
+            for key in ("structuredContent", "content", "text", "result", "data", "message", "response"):
+                if key in value:
+                    yield from objects(value[key], depth + 1)
+
+    candidates = list(objects(result))
+    # Fail closed if any explicit error is present.
+    failed = any(x.get("isError") or x.get("success") is False or x.get("error")
+                 for x in candidates)
+    if not failed:
+        for obj in candidates:
+            if name == "identify_agent":
+                if isinstance(obj.get("agent_token"), str) and obj["agent_token"]:
+                    return obj
+            elif obj.get("success") is True or obj.get("ok") is True:
+                return obj
+
+    # Only emit fixed diagnostic labels, not arbitrary content or credentials.
+    diagnostic = json.dumps(result, ensure_ascii=False).lower()
+    if "scope_missing" in diagnostic or "required_scope" in diagnostic or "insufficient_scope" in diagnostic or "missing scope" in diagnostic or "permission" in diagnostic or "forbidden" in diagnostic or "read-only" in diagnostic:
+        reason = "PERMISSION_DENIED"
+        if any(x.get("required_scope") == "write" for x in candidates) or '"required_scope": "write"' in diagnostic:
+            reason += " (write required)"
+        elif any(x.get("required_scope") == "send" for x in candidates) or '"required_scope": "send"' in diagnostic:
+            reason += " (send required)"
+    elif "agent limit" in diagnostic or "agent_limit" in diagnostic or "limit reached" in diagnostic:
+        reason = "AGENT_LIMIT"
+    elif failed:
+        reason = "PROVIDER_REJECTED"
+    else:
+        reason = "UNRECOGNIZED_RESPONSE_SHAPE"
+    known = ("success", "ok", "error", "agent_token", "message", "detail", "required_scope", "code", "result", "data", "structuredContent", "content", "isError")
+    fields = sorted({key for x in candidates for key in known if key in x})
+    raise Stop(name + ": " + reason + "; response fields: " + ", ".join(fields))
 
 def aws(*args):
     return subprocess.check_output(["aws", "--region", REGION, *args], text=True, stderr=subprocess.DEVNULL).strip()
