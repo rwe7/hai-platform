@@ -136,6 +136,124 @@ def output(name):
         raise Stop("Missing AWS stack output: " + name)
     return value
 
+def marker_count(log_group, start):
+    raw = aws("logs", "filter-log-events", "--log-group-name", log_group,
+              "--start-time", str(start), "--filter-pattern", '"HARRY_AUTHENTICATED_PROBE"',
+              "--query", "events[].timestamp", "--output", "json")
+    try:
+        timestamps = json.loads(raw)
+    except ValueError:
+        raise Stop("CloudWatch response not valid JSON") from None
+    if not isinstance(timestamps, list):
+        raise Stop("CloudWatch response not a timestamp list")
+    return sum(isinstance(t, int) and t >= start for t in timestamps)
+
+
+def find_named_trigger(result, name):
+    """Return only the temporary trigger matching our random name."""
+    def walk(v, depth=0):
+        if depth > 7:
+            return
+        if isinstance(v, str):
+            try:
+                yield from walk(json.loads(v), depth + 1)
+            except ValueError:
+                return
+        elif isinstance(v, list):
+            for x in v:
+                yield from walk(x, depth + 1)
+        elif isinstance(v, dict):
+            if v.get("name") == name and isinstance(v.get("trigger_id"), str):
+                yield v
+            for k in ("structuredContent", "content", "text", "result", "data", "message", "response", "triggers", "trigger"):
+                if k in v:
+                    yield from walk(v[k], depth + 1)
+    return next(walk(result), None)
+
+
+def email_probe():
+    """One synthetic incoming-email trigger. Never fetch or send email."""
+    key = getpass.getpass("Paste temporary Mailopoly Read+Write key (hidden), then Enter: ").strip()
+    if not key:
+        raise Stop("No key entered")
+    client = Client(key)
+    client.initialize()
+    names = client.tools()
+    required = {"identify_agent", "create_email_trigger", "list_email_triggers",
+                "delete_email_trigger", "retire_agent"}
+    if not required.issubset(names):
+        raise Stop("Required trigger or cleanup tools missing")
+    url = output("ProbeUrl")
+    log_group = output("LogGroup")
+    token = aws("secretsmanager", "get-secret-value", "--secret-id", output("SecretArn"),
+                "--query", "SecretString", "--output", "text")
+    suffix = uuid.uuid4().hex[:12]
+    receiver = "harry-email-probe-" + suffix
+    name = "Harry synthetic email probe " + suffix
+    subject = "[HAI-Platform] TEST " + suffix
+    trigger_attempted = False
+    trigger_id = None
+    def locate():
+        result = client.rpc("tools/call", {"name":"list_email_triggers", "arguments":{}})
+        if result.get("isError"):
+            raise Stop("Cannot verify temporary trigger state")
+        return find_named_trigger(result, name)
+    try:
+        client.call("identify_agent", {"name":receiver, "platform":"AWS probe",
+                    "description":"Temporary synthetic email webhook test; no mail retrieval",
+                    "webhook_url":url, "webhook_auth_header":"Bearer " + token,
+                    "expires_after_hours":1})
+        trigger_attempted = True
+        result = client.call("create_email_trigger", {
+            "name":name, "assigned_agent":receiver, "subject_contains":subject,
+            "source":"email", "email_type":"received", "guardrail_tier":"draft_only",
+            "rate_cap_per_day":1, "notify_on_fire":False,
+            "runbook":"Synthetic webhook test only. Do not fetch, reply, modify mail, or publish anything."
+        })
+        if isinstance(result.get("trigger_id"), str):
+            trigger_id = result["trigger_id"]
+        trigger = locate()
+        if not trigger:
+            raise Stop("Temporary trigger not verified")
+        trigger_id = trigger["trigger_id"]
+        if int(trigger.get("fire_count") or 0) != 0:
+            raise Stop("Unexpected prior trigger match")
+        start = int(time.time()*1000)
+        print("PASS: one temporary incoming-email trigger registered.")
+        print("Send a synthetic email from another account to your connected Gmail.")
+        print("Subject:", subject)
+        print("Body: Synthetic Harry connectivity test. No reply needed.")
+        print("Keep this terminal open. Waiting up to five minutes ...", flush=True)
+        for _ in range(30):
+            time.sleep(10)
+            state = locate()
+            if state is None:
+                raise Stop("Temporary trigger disappeared")
+            if int(state.get("fire_count") or 0) >= 1 and marker_count(log_group, start) > 0:
+                print("PASS: matching email trigger fired and authenticated webhook reached AWS.", flush=True)
+                return
+        raise Stop("Email event and webhook not both verified within five minutes")
+    finally:
+        if trigger_attempted:
+            try:
+                if not trigger_id:
+                    trigger = locate()
+                    if trigger:
+                        trigger_id = trigger["trigger_id"]
+                if trigger_id:
+                    client.call("delete_email_trigger", {"trigger_id":trigger_id})
+                if locate():
+                    print("CLEANUP REQUIRED: remove named temporary trigger:", name, flush=True)
+                else:
+                    print("PASS: temporary trigger removed", flush=True)
+            except Exception:
+                print("CLEANUP REQUIRED: check/remove this temporary trigger:", name, flush=True)
+        try:
+            client.call("retire_agent", {"name":receiver})
+        except Exception:
+            print("Temporary agent expires after one hour", flush=True)
+
+
 def main():
     key = getpass.getpass("Paste temporary Mailopoly API key (hidden), then Enter: ").strip()
     if not key:
@@ -175,10 +293,7 @@ def main():
         print("Synthetic internal message sent. Waiting for authenticated AWS request ...", flush=True)
         for _ in range(12):
             time.sleep(10)
-            count = aws("logs", "filter-log-events", "--log-group-name", log_group,
-                        "--start-time", str(start), "--filter-pattern", '"HARRY_AUTHENTICATED_PROBE"',
-                        "--query", "length(events)", "--output", "text")
-            if int(count) > 0:
+            if marker_count(log_group, start) > 0:
                 print("PASS: authenticated Mailopoly webhook reached AWS; no emails read or sent", flush=True)
                 return
         raise Stop("Webhook not yet verified by CloudWatch; do not activate any trigger")
@@ -194,7 +309,7 @@ def main():
 
 if __name__ == "__main__":
     try:
-        main()
+        email_probe() if sys.argv[1:] == ["--email-test"] else main()
     except Stop as e:
         print("STOP:", str(e))
         sys.exit(1)
