@@ -54,3 +54,11 @@ authorization cases passed. Ralph observed CREATE_COMPLETE and a repeat
 deployment with no changes, HTTP 401 for a wrong token, HTTP 204 for the
 correct token, and PASS in CloudShell. No mailbox, automated replies, or
 real webhook delivery has been connected or tested.
+
+## Synthetic event test
+
+An external event-delivery smoke test is available in
+`tools/harry/connect-mailopoly-probe.py`. It validates connectivity using
+synthetic agent messages, without sending or reading email. Local syntax
+checks passed; live verification is pending. This does not change the
+release gate for automated feedback processing.
