@@ -9,8 +9,9 @@ const ROOT = path.resolve(__dirname, '../..');
 const OUT = path.join(ROOT, 'static');
 const DIR = path.join(OUT, 'project');
 const BASE = 'https://github.com/rwe7/hai-platform/blob/master/';
-const AI_ENDPOINT = require('./project-ai-config.json').endpoint;
-if (AI_ENDPOINT && !/^https:\/\/[a-z0-9]+\.execute-api\.eu-central-1\.amazonaws\.com\/ask$/.test(AI_ENDPOINT)) throw new Error('Unapproved project AI endpoint');
+const PORTAL = 'https://hai-platform-feedback.userjot.com';
+const OPEN_TOPICS = PORTAL + '/feedback/open-topics';
+const feedbackIntro = '<p>Have a question or an idea? Open the feedback portal and select the chat icon in the bottom-right corner to talk to Juno, the project AI. No account is needed for guest chat. Ask in your own language, including English, German or Dutch.</p><p><strong>Please do not enter personal or sensitive information.</strong> Juno is AI, can make mistakes, and only answers questions about this project. The project administrator may review conversations. Confirm a sanitized English proposal before publishing; use an optional short alias or initials, not your real name or email.</p><p><a class="proto-btn proto-btn--primary proto-btn--block" href="'+PORTAL+'">Open feedback portal · talk to Juno</a></p><p>Prefer not to use AI? Use the Submit feedback option on the portal. <a href="'+OPEN_TOPICS+'">Browse and discuss Open Topics</a>.</p>';
 const DOCS = [
   ['docs/feedback/faq.md', 'faq.html', 'FAQ'],
   ['docs/vision.md', 'vision.html', 'Vision'],
@@ -27,7 +28,7 @@ const escape = s => String(s).replace(/[&<>"']/g, ch =>
 const bySource = new Map(DOCS.map(([src, dest]) => [src, dest]));
 function linkTarget(target, src) {
   if (target.startsWith('#')) return /^#[\w-]+$/.test(target) ? target : null;
-  if (/^https:\/\/(?:github\.com\/rwe7\/hai-platform(?:\/|$)|rwe7\.github\.io\/hai-platform(?:\/|$))/.test(target)) return target;
+  if (/^https:\/\/(?:github\.com\/rwe7\/hai-platform(?:\/|$)|rwe7\.github\.io\/hai-platform(?:\/|$)|hai-platform-feedback\.userjot\.com(?:\/|$))/.test(target)) return target;
   if (/^[a-z][a-z0-9+.-]*:|^\/|\\|[\x00-\x20]/i.test(target)) return null;
   const [file, fragment] = target.split('#', 2);
   const resolved = path.posix.normalize(path.posix.join(path.posix.dirname(src), file));
@@ -109,7 +110,7 @@ function render(md, src) {
   return html;
 }
 function page(title, lede, content) {
-  return '<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>'+escape(title)+' · Community Platform</title><link rel="stylesheet" href="../assets/event-details.css"></head><body class="proto-body"><div class="proto-app proto-app--home"><header class="proto-topbar"><div class="proto-topbar__inner"><p class="proto-brand">Community Platform</p><a class="proto-topbar__meta" href="../index.html">Home</a></div></header><main class="proto-home proto-home--about"><h1 class="proto-home__title">'+escape(title)+'</h1><p class="proto-home__lede">'+escape(lede)+'</p><section class="proto-about-block" style="overflow-wrap:anywhere">'+content+'</section></main></div><footer class="proto-site-footer"><div class="proto-site-footer__inner"><a href="../index.html">Home</a> <span aria-hidden="true">·</span> <a href="./index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="./faq.html">FAQ</a> <span aria-hidden="true">·</span> <a href="./open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="./ask-harry.html">Ask the project AI</a></div></footer></body></html>\n';
+  return '<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>'+escape(title)+' · Community Platform</title><link rel="stylesheet" href="../assets/event-details.css"></head><body class="proto-body"><div class="proto-app proto-app--home"><header class="proto-topbar"><div class="proto-topbar__inner"><p class="proto-brand">Community Platform</p><a class="proto-topbar__meta" href="../index.html">Home</a></div></header><main class="proto-home proto-home--about"><h1 class="proto-home__title">'+escape(title)+'</h1><p class="proto-home__lede">'+escape(lede)+'</p><section class="proto-about-block" style="overflow-wrap:anywhere">'+content+'</section></main></div><footer class="proto-site-footer"><div class="proto-site-footer__inner"><a href="../index.html">Home</a> <span aria-hidden="true">·</span> <a href="./index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="./faq.html">FAQ</a> <span aria-hidden="true">·</span> <a href="./open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="./ask-harry.html">Ask Juno (AI)</a></div></footer></body></html>\n';
 }
 function write(file, html) { fs.writeFileSync(path.join(DIR,file),html,'utf8'); }
 fs.mkdirSync(DIR,{recursive:true});
@@ -118,65 +119,8 @@ for (const [source, dest, title] of DOCS) {
   write(dest,page(title, dest==='open-topics.html'?'Questions and proposals from prototype reviewers.':'Public project documentation.',render(content,source)+'<p><a href="'+BASE+source+'">View source in GitHub</a></p>'));
 }
 write('index.html',page('Project documentation','Learn what the prototype shows and where the project is heading.',
-  '<ul>'+DOCS.filter(d=>d[1]!=='open-topics.html').map(([,dest,title])=>'<li><a href="./'+dest+'">'+escape(title)+'</a></li>').join('')+'</ul><p><a href="../about.html">About this prototype and feedback form</a></p><p><a href="./open-topics.html">Open Topics</a> — see questions and proposals raised by reviewers.</p><p><a href="./ask-harry.html">Ask the project AI</a> — ask a question or suggest an improvement directly.</p>'));
-const assistant = `
-<p><strong>This is an AI chatbot.</strong> When enabled, your submitted text is processed by Amazon Bedrock. AI answers may be incorrect. Only questions and feedback about Community Platform are supported.</p>
-<p style="padding:1rem;border:2px solid #a87a31;border-radius:.5rem"><strong>Do not enter personal or sensitive information.</strong> Do not share participant details, health or intimate information, financial data, passwords or private communications.</p>
-<p id="ai-status" role="status">${AI_ENDPOINT ? 'Controlled test: an access code is required. Feedback is not yet published automatically.' : 'The AI chatbot is not yet available. We are preparing the controlled test.'}</p>
-<form id="ai-form" style="display:grid;gap:1rem" autocomplete="off">
-<fieldset ${AI_ENDPOINT ? '' : 'disabled'} style="display:grid;gap:1rem;border:0;padding:0;min-width:0">
-<label for="ai-input"><strong>Your project question or feedback</strong></label>
-<textarea id="ai-input" rows="5" maxlength="2000" required style="width:100%;box-sizing:border-box;font:inherit;padding:.75rem" placeholder="Ask a question or share an idea..."></textarea>
-<label><input id="ai-ack" type="checkbox" required> I understand that my text will be processed by AI and will not include personal or sensitive information.</label>
-<label for="ai-code">Pilot access code</label>
-<input id="ai-code" type="password" maxlength="100" required style="font:inherit;padding:.65rem" autocomplete="off">
-<button class="proto-btn proto-btn--primary proto-btn--block" id="ai-submit" type="submit">Ask the AI</button>
-</fieldset>
-</form>
-<section id="ai-result" hidden aria-live="polite">
-<h2>AI response</h2><p id="ai-reply" style="white-space:pre-wrap"></p><ul id="ai-sources"></ul>
-<div id="ai-topic" hidden><h3>Proposed open topic</h3><p id="ai-topic-text" style="white-space:pre-wrap"></p><p><strong>Not published:</strong> this is only an AI-generated proposal.</p></div>
-</section>
-<h2>What happens to feedback?</h2>
-<p>Substantive feedback will later be collected in English in <a href="./open-topics.html">Open Topics</a>. Public entries will use anonymous attribution or a short chosen alias or initials with separate explicit consent, never a full real name or email address. The list and its Git history are public. During the initial technical test, questions and answers are not stored and no topic is automatically published. A future private administrator review history will be explained before real feedback is collected.</p>
-<p>Prefer a form? <a href="../about.html#about-form">Use the existing feedback form.</a></p>
-<script>
-(() => {
-  const endpoint = ${JSON.stringify(AI_ENDPOINT)};
-  const sources = ${JSON.stringify(Object.fromEntries(DOCS.map(([src,dest])=>[dest,dest])))};
-  const sourceIds = {vision:'vision.html',prototype:'prototype.html','version-1':'version-1.html',events:'event-details.html',registration:'registration.html',profiles:'profiles.html',announcements:'announcements.html','open-topics':'open-topics.html',faq:'faq.html'};
-  const byId = id => document.getElementById(id);
-  if (!endpoint) return;
-  byId('ai-form').addEventListener('submit',async e=>{
-    e.preventDefault();
-    if (!byId('ai-ack').checked) return;
-    byId('ai-submit').disabled=true;
-    byId('ai-status').textContent='The AI is preparing a response...';
-    byId('ai-result').hidden=true;
-    try {
-      const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+byId('ai-code').value},body:JSON.stringify({message:byId('ai-input').value,acknowledged:true}),cache:'no-store',credentials:'omit'});
-      if (!response.ok) throw new Error(response.status===401?'Access code not accepted.':response.status===429?'Pilot request limit reached.':response.status===400?'Please check your text and remove personal or sensitive information.':'AI response unavailable. Please try later.');
-      const result=await response.json();
-      if (typeof result.reply!=='string') throw new Error('AI response unavailable.');
-      byId('ai-reply').textContent=result.reply;
-      const list=byId('ai-sources');list.replaceChildren();
-      for (const id of Array.isArray(result.sources)?result.sources:[]) {
-        const filename=Object.hasOwn(sourceIds,id)?sourceIds[id]:null;
-        if (!filename||!Object.hasOwn(sources,filename)) continue;
-        const li=document.createElement('li'), a=document.createElement('a');
-        a.href='./'+filename;a.textContent=id;li.append(a);list.append(li);
-      }
-      byId('ai-topic').hidden=!result.topic;
-      byId('ai-topic-text').textContent=result.topic?String(result.topic.title)+'\\n'+String(result.topic.summary):'';
-      byId('ai-result').hidden=false;
-      byId('ai-status').textContent='AI response ready. No feedback has been published.';
-    } catch (error) {
-      byId('ai-status').textContent=error instanceof Error && ['Access code not accepted.','Pilot request limit reached.','Please check your text and remove personal or sensitive information.','AI response unavailable. Please try later.','AI response unavailable.'].includes(error.message)?error.message:'Connection interrupted. Please try later.';
-    } finally { byId('ai-submit').disabled=false; }
-  });
-})();
-</script>`;
-write('ask-harry.html',page('Ask the project AI','Questions and feedback about Community Platform.',assistant));
+  '<ul>'+DOCS.filter(d=>d[1]!=='open-topics.html').map(([,dest,title])=>'<li><a href="./'+dest+'">'+escape(title)+'</a></li>').join('')+'</ul><p><a href="../about.html">About this prototype and feedback</a></p><p><a href="./open-topics.html">Open Topics</a> — see questions and proposals raised by reviewers.</p><p><a href="./ask-harry.html">Ask Juno (AI)</a> — ask in your own language or share a suggestion.</p>'));
+write('ask-harry.html',page('Ask Juno','Questions and feedback about Community Platform.',feedbackIntro));
 function addNavigation(root) {
   for (const entry of fs.readdirSync(root,{withFileTypes:true})) {
     const file=path.join(root,entry.name);
@@ -186,10 +130,14 @@ function addNavigation(root) {
     if (!html.includes('proto-site-footer__inner') || html.includes('data-project-nav')) continue;
     let relative=path.relative(path.dirname(file),DIR).split(path.sep).join('/');
     if (!relative.startsWith('.')) relative='./'+relative;
-    const nav=' <span data-project-nav> <span aria-hidden="true">·</span> <a href="'+relative+'/index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="'+relative+'/faq.html">FAQ</a> <span aria-hidden="true">·</span> <a href="'+relative+'/open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="'+relative+'/ask-harry.html">Ask the project AI</a></span>';
+    const nav=' <span data-project-nav> <span aria-hidden="true">·</span> <a href="'+relative+'/index.html">Documentation</a> <span aria-hidden="true">·</span> <a href="'+relative+'/faq.html">FAQ</a> <span aria-hidden="true">·</span> <a href="'+relative+'/open-topics.html">Open Topics</a> <span aria-hidden="true">·</span> <a href="'+relative+'/ask-harry.html">Ask Juno (AI)</a></span>';
     html=html.replace(/(<div class="proto-site-footer__inner">[\s\S]*?)(<\/div>)/, '$1'+nav+'$2');
+    if (file===path.join(OUT,'about.html')) {
+      html=html.replace(/(<h2 id="about-form">)[\s\S]*?(<\/section>)/, '$1Questions and feedback</h2>'+feedbackIntro+'$2');
+      html=html.replace(/For feedback about the prototype itself, please use the feedback form so\s*that all responses can be collected consistently\./, 'For feedback about the prototype itself, please use Juno or Submit feedback on the feedback portal.');
+    }
     if (file===path.join(OUT,'index.html')) {
-      html=html.replace('</main>','<section class="proto-about-block" aria-label="Project and feedback"><h2>Project and feedback</h2><p><a href="./project/index.html">Project documentation</a> · <a href="./project/faq.html">FAQ</a> · <a href="./project/open-topics.html">Open Topics</a> · <a href="./project/ask-harry.html">Ask the project AI</a></p></section>\n    </main>');
+      html=html.replace('</main>','<section class="proto-about-block" aria-label="Project and feedback"><h2>Project and feedback</h2><p><a href="./project/index.html">Project documentation</a> · <a href="./project/faq.html">FAQ</a> · <a href="./project/open-topics.html">Open Topics</a> · <a href="./project/ask-harry.html">Ask Juno (AI)</a></p>'+feedbackIntro+'</section>\n    </main>');
     }
     fs.writeFileSync(file,html,'utf8');
   }
