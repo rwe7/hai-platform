@@ -96,33 +96,11 @@ Every perspective is valuable.
 
 ---
 
-## Feedback form
+## Share questions and feedback
 
-Please share your feedback using the form below.
-That way all responses can be collected consistently.
+Open the [feedback portal](https://hai-platform-feedback.userjot.com) and select the chat icon at the bottom right. Talk to Juno, the project AI, in your own language. No account is needed for guest chat. AI answers can be incorrect; only questions and feedback about Community Platform are supported. The project administrator may review conversations. Do not enter sensitive or personal information.
 
-**[ Feedback Form ]**  
-https://docs.google.com/forms/d/e/1FAIpQLSdz__5-5tt8Tp661ThX9vWWK5KJkkFK9lKAAlzmxWrZ0egqgg/viewform
-
-Technically interested contributors may optionally use
-[GitHub Discussions](https://github.com/rwe7/hai-platform/discussions).
-The feedback form remains the recommended way for everyone else.
-
----
-
-## Ask the project AI
-
-The [project AI assistant](https://rwe7.github.io/hai-platform/project/ask-harry.html)
-is a planned direct chatbot for questions and feedback about this project,
-in your preferred language. It is not a human. When enabled, submitted
-text is processed by Amazon Bedrock and AI answers may be incorrect.
-Do not enter personal or sensitive information. The assistant is in
-controlled test preparation, not generally available yet.
-
-The [Open Topics](https://rwe7.github.io/hai-platform/project/open-topics.html)
-list is maintained in English. Explicit consent is required to publish
-your chosen display name for a specific contribution; otherwise it is
-anonymous. The public website and Git history are public.
+If Juno proposes a public topic, confirm the sanitized English proposal and optionally provide short initials or an alias. You may instead use Submit feedback on the portal without AI, or visit [Open Topics](https://hai-platform-feedback.userjot.com/feedback/open-topics) to see and discuss existing suggestions.
 
 ## Questions?
 
@@ -134,8 +112,7 @@ the prototype, please feel free to contact me directly.
 Phone:  
 **+49 177 4881 481**
 
-For feedback about the prototype itself, please use the feedback form so
-that all responses can be collected consistently.
+For feedback about the prototype itself, please use the feedback portal.
 
 ---
 
