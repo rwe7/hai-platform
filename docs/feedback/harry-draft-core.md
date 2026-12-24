@@ -173,3 +173,37 @@ worker, or explicitly approve a broadly scoped Mailopoly read credential
 protected in AWS Secrets Manager with application-enforced exact-message
 and mailbox/subject validation. Do not silently deploy the latter. No
 automated response, full-message retrieval or public topic write occurred.
+
+## Resume checkpoint — 2026-12-24
+
+Ralph explicitly chose to retain his personal Gmail intake after the
+mailbox-scope tradeoff was explained. A broadly scoped read credential
+may be used for the constrained draft-only worker if mailbox-level
+scoping is unavailable. This is not permission to search unrelated mail
+or to give the model access to credentials. Store the least-privileged
+read-only credential in AWS Secrets Manager, not in Git or chat.
+Automatic send/publish remains disabled until verified and approved.
+
+A connector read of only the designated synthetic self-test message
+confirmed the complete-text lookup contract: `get_email(email_id,
+include_action_links=false)` yields `email_id`, `subject`,
+`sender_email`, `to`, `account`, `body`, `source`, `thread`
+(with `thread_id` and `may_be_incomplete`), `reply_to`, `answered`
+and `attachments`. The test body matched the expected synthetic text.
+No real correspondence or unrelated messages were read. Do not retain
+actual message IDs or personal content in Git.
+
+Resume: build the isolated draft-only worker stack. Authenticate incoming
+webhooks, allow only a uniquely configured self-test subject, sender and
+trigger, and persist the minimum event identity via encrypted SQS.
+Validate again in the worker, deduplicate using a private DynamoDB
+conditional claim, fetch only that exact email ID, verify the mailbox,
+recipient, sender, subject, source and expected synthetic body, then
+invoke the isolated language/draft adapter with fixed public documents.
+No attachments, real mail content, send permissions, or GitHub write
+permissions in this controlled test. Record draft/status privately with
+short retention; show Ralph the result via CloudShell. Unknown event
+type values or incomplete identity require review before production.
+The earlier shape diagnostic stack is still deployed; remove after use.
+The temporary agent and triggers were retired; revoke the test key in
+Mailopoly if not already done. No worker deployment has yet started.
