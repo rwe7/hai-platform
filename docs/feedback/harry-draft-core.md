@@ -39,3 +39,23 @@ attribution requires separate explicit consent validation.
 The geographic EU Bedrock inference profile is a candidate, not an
 approved or validated production provider. No private mail was used in
 local tests.
+
+## Synthetic model tests — 2026-12-24
+
+Bedrock access is confirmed. First German draft passed structural validation,
+but overstated actual prototype persistence and duplicated source IDs.
+Free-form JSON failed in three of four subsequent synthetic cases; the
+private-life request was correctly refused. The forced `submit_draft` tool
+then returned structurally valid answers in all four cases, but all three
+English questions received German replies. Dutch was correctly detected in
+that answer, but the reply overstated the current profile capability.
+No external emails or topic writes were performed.
+
+Next experiment: separate language detection from project-aware generation,
+using an isolated forced tool call on the question only. Explicitly pass the
+validated language code into the second model call. Retain the existing
+schema validation and public-document allowlist, and include the FAQ in the
+synthetic probe. Five cases cover English, Dutch, German, carpooling and a
+private-life refusal. Structural checks are not a guarantee of correct
+language or content; manual review is required. The prototype remains in
+pilot mode and no external replies or commits by Harry are enabled.
