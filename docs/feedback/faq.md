@@ -9,6 +9,15 @@ place before, during and after a workshop.
 
 [Read the project vision](../vision.md).
 
+## What problems are we trying to solve?
+
+- Workshop information scattered across emails, documents and websites: one recognizable Event Home with current information and relevant updates.
+- Repeated registration forms and uncertainty about confirmation or payment: reusable profiles and visible registration/payment status.
+- Google Groups and mailing-list participation barriers for people without a Google account: workshop communication within the platform, with optional email notifications and no dependence on a Google account.
+- Fragmented coordination of local groups, community weekends, rides and member-led gatherings: explore these as future extensions, with consent-based visibility and configurable access.
+
+Version 1 focuses on registration and organizer announcements. Replacing mailing lists completely, member discussions, carpooling and other community features are future possibilities, not release commitments.
+
 ## Is this an official HAI registration website?
 
 No. This is a prototype of a separate development project, starting
@@ -82,47 +91,19 @@ validation only, not for storing personal information.
 
 ## How can I share feedback or suggestions?
 
-Use the [feedback form](https://rwe7.github.io/hai-platform/about.html#about-form)
-or visit [Ask the project AI](https://rwe7.github.io/hai-platform/project/ask-harry.html).
-Honest feedback, including criticism, is especially welcome. You can
-also review the [Open Topics list](open-topics.md) to see whether a
-suggestion is already being discussed.
+Open the [feedback portal](https://hai-platform-feedback.userjot.com) and select the chat icon at the bottom right to talk to Juno. This is the recommended way to ask a question or share ideas in your own language. Guest chat does not require an account. You can also use Submit feedback without the AI, or browse the [Open Topics list](https://hai-platform-feedback.userjot.com/feedback/open-topics). Honest criticism is especially welcome.
 
 ## What is the project AI assistant?
 
-It is a separate AI chatbot for prototype feedback, not a human HAI
-representative or the project owner's personal AI assistant. It is
-designed to answer questions about Community Platform using the public
-project documentation, including in English, German and Dutch.
-
-When the chatbot is enabled, your submitted text is processed by an
-AI service (Amazon Bedrock). AI answers can be incorrect. Only questions
-and feedback about this project are supported. Please do not enter
-personal or sensitive information such as participant details, health or
-intimate information, financial data, passwords or private correspondence.
-No email or personal ChatGPT account is needed.
-
-The chatbot is currently being prepared for a controlled test; public
-AI responses and automatic Open Topics publication are not enabled.
+Juno is UserJot's hosted AI assistant for prototype feedback, not a human HAI representative, Ralph's personal ChatGPT assistant, or a feature of production Version 1. Its answers are based on public project information and may be incorrect. Only project-related questions and feedback are supported. Please do not enter personal or sensitive information, participant details, health or intimate information, financial data, passwords or private communications. English, German and Dutch are supported.
 
 ## Will my feedback be published with my name?
 
-No full real name or email address will appear in Open Topics. The
-planned public list uses anonymous attribution or a short chosen
-two-letter code or initials only with explicit consent for that contribution.
-A code is optional, can be reused during a browser session, and is not
-required for an ordinary question.
-The public website and Git history are public. A topic is a proposal,
-not a promise of implementation.
+Juno can prepare an English proposal and ask you to confirm before publishing. Use an optional short chosen alias or initials, not your real name or email address. Guest contributions may appear as Guest. Signed-in accounts may expose their public display name; use guest mode if you prefer not to share it. The topic board is public; do not include sensitive content. A topic is a proposal, not a promise of implementation.
 
 ## Can other visitors read my original questions?
 
-No public access to original questions or private answers is planned.
-The interface will show your current answer. A future restricted
-administrator review history is planned to help the project owner review
-feedback and AI quality. The site will explain its use and retention
-before collecting real feedback. The initial technical test does not
-store messages. Please do not include personal or sensitive information.
+The public feedback board shows published topics and comments, not private chat conversations. The project administrator may review conversations in UserJot. Do not enter sensitive information. The project's documentation is stored in Git; live feedback is hosted by UserJot and is not automatically synchronized into Git.
 
 ## When will the platform be available for real workshops?
 
