@@ -59,3 +59,46 @@ synthetic probe. Five cases cover English, Dutch, German, carpooling and a
 private-life refusal. Structural checks are not a guarantee of correct
 language or content; manual review is required. The prototype remains in
 pilot mode and no external replies or commits by Harry are enabled.
+
+## Language-isolated probe result — 2026-12-24
+
+The CloudShell run of `bedrock_tool_reply_probe.py` reported 5/5 structural
+checks. The supplied terminal excerpt includes correctly localized Dutch,
+English and German answers, an English carpooling topic candidate that
+correctly recognizes carpooling is excluded from Version 1, and an English
+refusal of the private-life request. The first English registration answer
+is absent from the excerpt and has not been manually reviewed.
+
+Profile answers still blur the difference between demonstrated reuse
+and actual persistence. The Dutch answer also contains literal escaped
+newline characters. No real data was used, no email sent, and no topic
+was published. This is sufficient to move to draft-only end-to-end
+integration, not to enable unattended replies.
+
+## Next implementation slice: draft-only event worker
+
+- Preserve the existing verified connectivity probe until a replacement is
+  independently verified. Capture the precise shape of a uniquely matched
+  synthetic Mailopoly event; do not log raw mail bodies, headers, tokens,
+  addresses or private message IDs.
+- Authenticate the receiver, validate the event and intended mailbox, and
+  process only the explicitly authorized self-test. Unknown fields or event
+  identity must not grant access to another message or mailbox.
+- Use an encrypted, bounded private queue and durable deduplication state;
+  acknowledge only after a successful durable handoff. No periodic mailbox
+  polling. Store only the minimum data needed for processing and expire
+  test records after a short defined retention period.
+- Integrate the verified forced-tool draft adapter and independent language
+  detection with the current allowlist, including the FAQ. Add an explicit
+  authoritative capability statement about the static prototype (no real
+  registration, profile persistence or payments). Review factual claims,
+  language, source links, formatting and topic candidates.
+- Test against a single explicitly designated self-test email and show the
+  resulting draft only to Ralph. The worker must not be granted send or
+  GitHub write permissions at this stage. No automatic external answers,
+  no publication and no broad mailbox access from the model.
+
+The Mailopoly external API key's mailbox-level scope is not yet verified.
+Do not store a broadly privileged key in the worker without addressing
+that limitation explicitly. Release requires a separate controlled
+end-to-end test and Ralph's approval.
