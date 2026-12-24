@@ -7,9 +7,6 @@ from pathlib import Path
 from bedrock_reply_probe import snapshot, REGION, MODEL
 from reply_core import DOCUMENTS, Rejected, generate_draft
 
-# Test the new FAQ without changing the existing draft core yet.
-DOCUMENTS["faq"] = ("docs/feedback/faq.md", "faq.html")
-
 LANGUAGE = {
     "type": "object",
     "properties": {"language": {"type": "string"}},

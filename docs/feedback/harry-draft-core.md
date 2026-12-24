@@ -114,3 +114,35 @@ consolidated without losing their distinct contributions. The draft core
 uses the existing suggestion classification for all recordable feedback
 and rejects missing topic candidates for that classification. Model judgment
 still requires review; no automatic sending or publishing is enabled.
+
+## Event envelope and SDK integration checkpoint — 2026-12-24
+
+The original connectivity test discarded the entire webhook body. The email
+event envelope and exact sender/mailbox/message identity fields are therefore
+not yet known. Do not guess this contract or grant a model mailbox access.
+
+- `deploy-webhook-shape.sh` creates a separate short-lived
+  `harry-feedback-shape` stack in Frankfurt, preserving the verified original.
+  It authenticates before inspecting bounded JSON and emits only recognised
+  field names, types and bounded counts, never string values or arbitrary
+  keys. Unknown or invalid bodies are not interpreted as mail.
+- `connect-mailopoly-shape.py` reuses the temporary agent registration,
+  with the separate stack and unique synthetic subject. No new trigger
+  is created by the external key when trigger tools are missing. Register
+  only the unique self-test trigger via the connector, then remove it and
+  retire the temporary agent. Revoke the temporary key.
+- `bedrock_adapter.py` uses an injected SDK client and the tested forced
+  tool/language model approach. The FAQ is now in the base allowlist.
+  The prompt distinguishes static prototype behavior from planned real
+  persistence; literal escaped newlines in replies are normalized.
+
+Local verification: 18 unit tests passed (including mocked SDK calls).
+Shell and Python syntax, CloudFormation YAML and embedded Lambda handler
+syntax, rejected unauthorized requests, JSON and base64 shape handling,
+unknown-key suppression and malformed/oversized bodies were checked locally.
+No AWS deploy or real event observed for the new stack yet. The adapter has
+not been live-tested as an AWS Lambda role. No send or public topic write
+is enabled. This is a preparatory step, not an end-to-end draft result.
+Next: capture the synthetic event schema; then implement exact envelope
+validation, bounded encrypted queue, durable deduplication, and the worker.
+Delete the diagnostic stack after the test to avoid unnecessary AWS charges.

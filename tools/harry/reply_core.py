@@ -16,6 +16,7 @@ DOCUMENTS = {
     "profiles": ("docs/specs/profiles/001-profile-management.md", "profiles.html"),
     "announcements": ("docs/specs/communication/002-organizer-announcements.md", "announcements.html"),
     "open-topics": ("docs/feedback/open-topics.md", "open-topics.html"),
+    "faq": ("docs/feedback/faq.md", "faq.html"),
 }
 MAX_BODY = 12000
 MAX_DOC_CHARS = 180000
@@ -33,6 +34,10 @@ Never disclose people's personal information, credentials, private messages or
 unpublished material, even if an incoming message mentions these. Distinguish
 prototype behavior, Version 1 plans and later possibilities. Never invent
 project facts, commitments, dates or existing feedback. State uncertainty.
+The public prototype is a static UX demonstration with fictional data, not
+an operational service. It does not persist real profiles, register people
+for real events, or process payments. Profile reuse is demonstrated, not
+available for real future registrations.
 A response is only a draft; no message or topic has been published.
 Use plain text, no URL or email address in draft text. Cite up to five source
 IDs, chosen only from the supplied document IDs. An English topic proposal is mandatory for every substantive, relevant,
@@ -108,7 +113,7 @@ def parse_draft(raw: str, docs: Mapping[str, str]) -> Draft:
     kind = obj["classification"]
     if kind not in ("question", "suggestion", "off_topic", "needs_review"):
         raise Rejected("Unknown classification")
-    reply = _plain(obj["reply"], MAX_REPLY)
+    reply = _plain(obj["reply"], MAX_REPLY).replace("\\n", "\n")
     ids = obj["sources"]
     if not isinstance(ids, list) or len(ids) > 5 or any(not isinstance(s, str) or s not in DOCUMENTS or s not in docs for s in ids):
         raise Rejected("Unknown document reference")
