@@ -145,3 +145,5 @@ function addNavigation(root) {
 }
 addNavigation(OUT);
 console.log('Published '+DOCS.length+' public project documents and project AI navigation.');
+
+require('./i18n/publish.cjs');

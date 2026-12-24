@@ -34,6 +34,10 @@ The Pages workflow and local static export run `node tools/static-export/publish
 
 [UserJot](https://hai-platform-feedback.userjot.com) hosts live feedback. `docs/feedback/open-topics.md` is a public index and checkpoint, not an automatically updated replica. The earlier self-hosted AWS approach is paused; see [UserJot evaluation](../feedback/userjot-evaluation.md). No user data, original private chats or credentials belong in Git. Review public contributions and update project documentation when the owner requests it.
 
+## Internationalization
+
+The publication step generates shared locale assets from `tools/static-export/i18n/`. English is the canonical source; German and Dutch are maintained in the translation dictionary. The browser language preference and a user-selected language govern presentation, not workshop language. Run the localization smoke test after changing the static export or public docs. The original PDF is English. See [ADR-0009](../adr/0009-static-prototype-internationalization.md).
+
 ## One-time GitHub setup
 
 1. Repo **Settings → Pages**

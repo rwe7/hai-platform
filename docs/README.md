@@ -67,6 +67,7 @@ usability sessions **before** full production implementation.
 | [prototype/event-lifecycle.md](prototype/event-lifecycle.md) | Workshop lifecycle phases |
 | [prototype/adaptive-event-storyboard.md](prototype/adaptive-event-storyboard.md) | Demo storyboard |
 | [prototype/event-home.md](prototype/event-home.md) | Event Home notes (→ adaptive Event) |
+| [releases/v1.3-prototype-internationalization.md](releases/v1.3-prototype-internationalization.md) | Prototype languages: German, English, Dutch |
 | [releases/v1.2-user-validation.md](releases/v1.2-user-validation.md) | **v1.2 ready for user validation** |
 | [user-validation/](user-validation/) | Observation session kit + [prototype information](user-validation/prototype-information.md) |
 | [deployment/github-pages.md](deployment/github-pages.md) | Static GitHub Pages deploy |

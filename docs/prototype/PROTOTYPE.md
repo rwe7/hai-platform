@@ -18,7 +18,9 @@ http://hai-platform.local/prototype
 
 ---
 
-## How to explore (v1.2)
+The prototype is available in English, German and Dutch. Choose your language at the top of any page.
+
+## How to explore (v1.3)
 
 1. Open the public URL (or local Prototype Home).  
 2. Optionally read **About this prototype**.  

@@ -4,6 +4,8 @@ Visit the live [Open Topics board](https://hai-platform-feedback.userjot.com/fee
 
 Talk to Juno via the chat icon at the bottom right of the [feedback portal](https://hai-platform-feedback.userjot.com), or submit feedback directly. Guest chat does not require an account. Confirm sanitized proposals before publication, and use optional initials or an alias instead of a real name or email address. Do not publish private or sensitive information.
 
+Open Topics and published discussions are maintained in English. You can ask Juno questions and prepare feedback in German, English or Dutch.
+
 ## Initial discussion topics (2026-12-24)
 
 - [Organize carpooling for workshops](https://hai-platform-feedback.userjot.com/feedback/p/organize-carpooling-for-workshops) — includes a visual future concept.
@@ -20,5 +22,7 @@ Talk to Juno via the chat icon at the bottom right of the [feedback portal](http
 - [Technology, Privacy and Governance Transparency](https://hai-platform-feedback.userjot.com/feedback/p/technology-privacy-and-governance-transparency) — member-facing disclosure of software, service providers, hosting locations, ownership, administrator access, data purposes and retention, security and recovery measures, AI processing, and operational continuity. Propose a plain-language transparency page before production data is collected; production decisions and security verification remain open.
 
 - [Confidential Post-Workshop Feedback](https://hai-platform-feedback.userjot.com/feedback/p/confidential-post-workshop-feedback) — optional event-specific post-workshop questionnaires, visible completion status, templates, confidential access and retention, aggregate reports and possible privacy-preserving AI-assisted summaries. Future feature proposal, not a Version 1 commitment.
+
+- [Voluntary Community Member Profiles](https://hai-platform-feedback.userjot.com/feedback/p/voluntary-community-member-profiles) — voluntary self-maintained introductions, interests, images and external links, with field-level visibility and separation from private registration data. Future feature proposal, not a Version 1 commitment.
 
 The initial list is a Git checkpoint, not a live mirror. No automatic import of new posts, votes, comments or private conversations exists. Public, relevant feedback can be consolidated into Git on the project owner's explicit request; private chats and personal data are not included. Design decisions belong in the relevant specifications and decision records after review. Version 1 scope remains unchanged.

@@ -1,0 +1,4062 @@
+{
+  "About this prototype · Community Platform": [
+    "Über diesen Prototyp · Community Platform",
+    "Over dit prototype · Community Platform"
+  ],
+  "Community Platform": [
+    "Community Platform",
+    "Community Platform"
+  ],
+  "Home": [
+    "Startseite",
+    "Home"
+  ],
+  "About this prototype": [
+    "Über diesen Prototyp",
+    "Over dit prototype"
+  ],
+  "Thank you for exploring. Your honest feedback shapes what we build next.": [
+    "Vielen Dank fürs Ausprobieren. Dein ehrliches Feedback bestimmt, was wir als Nächstes entwickeln.",
+    "Bedankt voor het uitproberen. Je eerlijke feedback helpt bepalen wat we hierna ontwikkelen."
+  ],
+  "We want honesty, not praise": [
+    "Wir wünschen uns Ehrlichkeit, kein Lob",
+    "We willen eerlijkheid, geen lof"
+  ],
+  "Your honest feedback is far more valuable than positive feedback. If something feels confusing, unnecessary, inconsistent or incomplete, we would genuinely like to know. Critical feedback helps improve the product much more than polite praise.": [
+    "Dein ehrliches Feedback ist viel wertvoller als positives Feedback. Wenn etwas verwirrend, unnötig, widersprüchlich oder unvollständig wirkt, möchten wir das wirklich wissen. Kritische Rückmeldungen helfen uns mehr als höfliches Lob.",
+    "Je eerlijke feedback is veel waardevoller dan positieve feedback. Als iets verwarrend, overbodig, inconsistent of onvolledig voelt, horen we dat graag. Kritische feedback helpt ons meer dan beleefde lof."
+  ],
+  "What is this?": [
+    "Was ist das?",
+    "Wat is dit?"
+  ],
+  "This prototype demonstrates the vision of a future Community Platform for HAI workshops. It is not yet a finished application. Its purpose is to explore and validate the overall product concept and user experience.": [
+    "Dieser Prototyp zeigt die Vision einer künftigen Community Platform für HAI-Workshops. Er ist noch keine fertige Anwendung. Wir möchten das Gesamtkonzept und die Benutzererfahrung erproben und überprüfen.",
+    "Dit prototype toont de visie op een toekomstige Community Platform voor HAI-workshops. Het is nog geen voltooide toepassing. We willen het productconcept en de gebruikerservaring verkennen en toetsen."
+  ],
+  "What can already be experienced?": [
+    "Was lässt sich bereits erleben?",
+    "Wat kun je al ervaren?"
+  ],
+  "discovering a workshop": [
+    "einen Workshop entdecken",
+    "een workshop ontdekken"
+  ],
+  "registration": [
+    "Anmeldung",
+    "inschrijving"
+  ],
+  "reusable participant profile": [
+    "wiederverwendbares Teilnehmerprofil",
+    "herbruikbaar deelnemersprofiel"
+  ],
+  "Event Home": [
+    "Workshop-Startseite",
+    "Workshopoverzicht"
+  ],
+  "preparation before the workshop": [
+    "Vorbereitung auf den Workshop",
+    "voorbereiding op de workshop"
+  ],
+  "information during the workshop": [
+    "Informationen während des Workshops",
+    "informatie tijdens de workshop"
+  ],
+  "information after the workshop": [
+    "Informationen nach dem Workshop",
+    "informatie na de workshop"
+  ],
+  "organizer perspective": [
+    "Sicht der Organisatoren",
+    "perspectief van de organisator"
+  ],
+  "administrator perspective": [
+    "Sicht der Administratoren",
+    "perspectief van de beheerder"
+  ],
+  "What is intentionally not implemented yet?": [
+    "Was ist bewusst noch nicht umgesetzt?",
+    "Wat is bewust nog niet uitgewerkt?"
+  ],
+  "real login": [
+    "echte Anmeldung am System",
+    "werkelijke gebruikerslogin"
+  ],
+  "persistent storage": [
+    "dauerhafte Speicherung",
+    "permanente opslag"
+  ],
+  "messaging": [
+    "Nachrichten",
+    "berichten"
+  ],
+  "email notifications": [
+    "E-Mail-Benachrichtigungen",
+    "e-mailmeldingen"
+  ],
+  "payment processing": [
+    "Zahlungsabwicklung",
+    "betalingsverwerking"
+  ],
+  "calendar synchronization": [
+    "Kalendersynchronisierung",
+    "kalendersynchronisatie"
+  ],
+  "complete administration": [
+    "vollständige Administration",
+    "volledig beheer"
+  ],
+  "additional community functionality": [
+    "weitere Community-Funktionen",
+    "aanvullende communityfuncties"
+  ],
+  "These will be added during future development.": [
+    "Diese Funktionen werden im Laufe der weiteren Entwicklung ergänzt.",
+    "Deze functies worden tijdens de verdere ontwikkeling toegevoegd."
+  ],
+  "What kind of feedback are we looking for?": [
+    "Welche Rückmeldungen wünschen wir uns?",
+    "Welke feedback zoeken we?"
+  ],
+  "What did you particularly like?": [
+    "Was hat dir besonders gefallen?",
+    "Wat vond je vooral goed?"
+  ],
+  "What confused you?": [
+    "Was hat dich verwirrt?",
+    "Wat vond je verwarrend?"
+  ],
+  "Which information was difficult to find?": [
+    "Welche Informationen waren schwer zu finden?",
+    "Welke informatie was moeilijk te vinden?"
+  ],
+  "Did the platform feel easy to understand?": [
+    "War die Plattform leicht verständlich?",
+    "Was het platform gemakkelijk te begrijpen?"
+  ],
+  "Did you always know where you were?": [
+    "Wusstest du immer, wo du dich befindest?",
+    "Wist je steeds waar je was?"
+  ],
+  "Did the workshop feel like one consistent experience?": [
+    "Fühlte sich der Workshop wie ein zusammenhängendes Erlebnis an?",
+    "Voelde de workshop als één samenhangende ervaring?"
+  ],
+  "Which parts felt especially valuable?": [
+    "Welche Teile waren besonders wertvoll?",
+    "Welke onderdelen vond je bijzonder waardevol?"
+  ],
+  "We are not looking for praise. We are looking for honest observations.": [
+    "Wir suchen kein Lob, sondern ehrliche Beobachtungen.",
+    "We zoeken geen lof, maar eerlijke observaties."
+  ],
+  "Different perspectives": [
+    "Unterschiedliche Perspektiven",
+    "Verschillende perspectieven"
+  ],
+  "If possible, review from one or more perspectives:": [
+    "Betrachte den Prototyp möglichst aus einer oder mehreren Perspektiven:",
+    "Bekijk het prototype indien mogelijk vanuit een of meer perspectieven:"
+  ],
+  "Interested visitor": [
+    "Interessierter Besucher",
+    "Geïnteresseerde bezoeker"
+  ],
+  "First-time participant": [
+    "Erstteilnehmer",
+    "Nieuwe deelnemer"
+  ],
+  "Returning participant": [
+    "Wiederkehrender Teilnehmer",
+    "Terugkerende deelnemer"
+  ],
+  "Organizer": [
+    "Organisator",
+    "Organisator"
+  ],
+  "Facilitator": [
+    "Workshop-Leitung",
+    "Workshopbegeleider"
+  ],
+  "Administrator": [
+    "Administrator",
+    "Beheerder"
+  ],
+  "Every perspective is valuable.": [
+    "Jede Perspektive ist wertvoll.",
+    "Elk perspectief is waardevol."
+  ],
+  "Questions and feedback": [
+    "Fragen und Feedback",
+    "Vragen en feedback"
+  ],
+  "There are two ways to share your feedback:": [
+    "Es gibt zwei Möglichkeiten, Feedback zu geben:",
+    "Er zijn twee manieren om feedback te geven:"
+  ],
+  "Talk to Juno (recommended).": [
+    "Mit Juno sprechen (empfohlen).",
+    "Praat met Juno (aanbevolen)."
+  ],
+  "Open the feedback portal, then click the small black chat icon in the bottom-right corner of that page.": [
+    "Öffne das Feedback-Portal und klicke dort rechts unten auf das kleine schwarze Chat-Symbol.",
+    "Open het feedbackportaal en klik rechtsonder op het kleine zwarte chatpictogram."
+  ],
+  "Submit feedback directly.": [
+    "Feedback direkt einreichen.",
+    "Dien feedback rechtstreeks in."
+  ],
+  "Use the normal Submit feedback option on the portal if you prefer not to chat with AI.": [
+    "Nutze im Portal die normale Feedback-Funktion, wenn du lieber nicht mit einer KI sprichst.",
+    "Gebruik de gewone feedbackoptie op het portaal als je liever niet met AI praat."
+  ],
+  "Look for this little chat icon!": [
+    "Achte auf dieses kleine Chat-Symbol!",
+    "Zoek dit kleine chatpictogram!"
+  ],
+  "Try it: ask Juno a question or share an idea in your own language. No account is needed for guest chat.": [
+    "Probiere es aus: Stelle Juno eine Frage oder teile eine Idee in deiner eigenen Sprache. Für den Gast-Chat brauchst du kein Konto.",
+    "Probeer het uit: stel Juno een vraag of deel een idee in je eigen taal. Voor de gastchat is geen account nodig."
+  ],
+  "Example of the small black Juno chat icon at the bottom right of the feedback portal": [
+    "Beispiel des kleinen schwarzen Juno-Chat-Symbols rechts unten im Feedback-Portal",
+    "Voorbeeld van het kleine zwarte Juno-chatpictogram rechtsonder in het feedbackportaal"
+  ],
+  "Open feedback portal": [
+    "Feedback-Portal öffnen",
+    "Open feedbackportaal"
+  ],
+  "If the chat icon is missing, try opening the portal in a private or incognito browser window. It may be hidden when you are signed in as an administrator.": [
+    "Fehlt das Chat-Symbol, öffne das Portal in einem privaten Browserfenster. Es kann ausgeblendet sein, wenn du als Administrator angemeldet bist.",
+    "Als het chatpictogram ontbreekt, open dan het portaal in een privé- of incognitovenster. Het kan verborgen zijn als je als beheerder bent aangemeld."
+  ],
+  "Please do not enter personal or sensitive information.": [
+    "Bitte gib keine persönlichen oder sensiblen Informationen ein.",
+    "Voer geen persoonlijke of gevoelige informatie in."
+  ],
+  "Juno is AI, can make mistakes, and only answers questions about this project. The project administrator may review conversations. Confirm a sanitized English proposal before publishing; use an optional short alias or initials, not your real name or email.": [
+    "Juno ist eine KI, kann Fehler machen und beantwortet ausschließlich Fragen zu diesem Projekt. Der Projektadministrator kann Unterhaltungen einsehen. Bestätige vor der Veröffentlichung einen bereinigten englischen Vorschlag; verwende optional ein Kürzel, nicht deinen echten Namen oder deine E-Mail-Adresse.",
+    "Juno is AI, kan fouten maken en beantwoordt alleen vragen over dit project. De projectbeheerder kan gesprekken inzien. Bevestig vóór publicatie een opgeschoond Engels voorstel; gebruik eventueel een korte alias of initialen, niet je echte naam of e-mailadres."
+  ],
+  "Browse and discuss Open Topics": [
+    "Offene Punkte ansehen und diskutieren",
+    "Bekijk en bespreek openstaande punten"
+  ],
+  "Questions?": [
+    "Fragen?",
+    "Vragen?"
+  ],
+  "If anything is unclear or you experience technical problems while using the prototype, please feel free to contact me directly.": [
+    "Falls etwas unklar ist oder technische Probleme beim Ausprobieren auftreten, kannst du mich gerne direkt kontaktieren.",
+    "Als iets onduidelijk is of je technische problemen ervaart bij het uitproberen, neem dan gerust rechtstreeks contact met me op."
+  ],
+  "Ralph Werchner": [
+    "Ralph Werchner",
+    "Ralph Werchner"
+  ],
+  "Phone:": [
+    "Telefon:",
+    "Telefoon:"
+  ],
+  "For feedback about the prototype itself, please use Juno or Submit feedback on the feedback portal.": [
+    "Für Feedback zum Prototyp nutze bitte Juno oder die direkte Feedback-Funktion im Feedback-Portal.",
+    "Gebruik voor feedback over het prototype Juno of de gewone feedbackoptie in het feedbackportaal."
+  ],
+  "Imagine this platform already existed and was available for your next HAI workshop.": [
+    "Stell dir vor, diese Plattform gäbe es bereits für deinen nächsten HAI-Workshop.",
+    "Stel je voor dat dit platform al bestond voor je volgende HAI-workshop."
+  ],
+  "Would you choose to use it?": [
+    "Würdest du sie nutzen?",
+    "Zou je het gebruiken?"
+  ],
+  "Why? Why not?": [
+    "Warum oder warum nicht?",
+    "Waarom wel of niet?"
+  ],
+  "This is intentionally the final question. It is more important than individual feature suggestions because it asks whether the overall product is genuinely valuable.": [
+    "Dies ist bewusst die letzte Frage. Sie ist wichtiger als einzelne Funktionsvorschläge, denn es geht darum, ob das Gesamtprodukt wirklich wertvoll ist.",
+    "Dit is bewust de laatste vraag. Die is belangrijker dan afzonderlijke functievoorstellen, omdat het gaat om de vraag of het hele product echt waardevol is."
+  ],
+  "Please answer as openly and honestly as possible. We are primarily interested in whether the platform feels useful, understandable and worth returning to.": [
+    "Bitte antworte möglichst offen und ehrlich. Uns interessiert vor allem, ob du die Plattform nützlich, verständlich und einen erneuten Besuch wert findest.",
+    "Antwoord zo open en eerlijk mogelijk. We willen vooral weten of het platform nuttig, begrijpelijk en een volgend bezoek waard voelt."
+  ],
+  "If you have ideas for improvements, we would of course be delighted to hear them.": [
+    "Wenn du Verbesserungsideen hast, freuen wir uns natürlich darüber.",
+    "Als je ideeën voor verbeteringen hebt, horen we die natuurlijk graag."
+  ],
+  "Thank you very much": [
+    "Vielen Dank",
+    "Hartelijk dank"
+  ],
+  "for your time, your curiosity and your honest feedback.": [
+    "für deine Zeit, deine Neugier und dein ehrliches Feedback.",
+    "voor je tijd, nieuwsgierigheid en eerlijke feedback."
+  ],
+  "Start the walkthrough": [
+    "Rundgang starten",
+    "Start de rondleiding"
+  ],
+  "Back to Home": [
+    "Zur Startseite",
+    "Terug naar home"
+  ],
+  "Documentation": [
+    "Dokumentation",
+    "Documentatie"
+  ],
+  "FAQ": [
+    "FAQ",
+    "FAQ"
+  ],
+  "Open Topics": [
+    "Offene Punkte",
+    "Openstaande punten"
+  ],
+  "Ask Juno (AI)": [
+    "Juno fragen (KI)",
+    "Vraag Juno (AI)"
+  ],
+  "Adaptive Event": [
+    "Workshop-Ansichten",
+    "Workshopperspectieven"
+  ],
+  "Continue": [
+    "Weiter",
+    "Verder"
+  ],
+  "HAI Workshop Level 1 — Autumn · Morgan · Community Platform": [
+    "HAI Workshop Level 1 — Herbst · Morgan · Community Platform",
+    "HAI Workshop Level 1 — Herfst · Morgan · Community Platform"
+  ],
+  "Skip to content": [
+    "Zum Inhalt",
+    "Naar de inhoud"
+  ],
+  "View this Event as": [
+    "Workshop anzeigen als",
+    "Bekijk deze workshop als"
+  ],
+  "One Event Page · focus changes": [
+    "Eine Workshop-Seite · wechselnder Fokus",
+    "Eén workshoppagina · wisselende focus"
+  ],
+  "Visitor": [
+    "Besucher",
+    "Bezoeker"
+  ],
+  "Not registered": [
+    "Nicht angemeldet",
+    "Niet ingeschreven"
+  ],
+  "Alex": [
+    "Alex",
+    "Alex"
+  ],
+  "Registered participant": [
+    "Angemeldeter Teilnehmer",
+    "Ingeschreven deelnemer"
+  ],
+  "Morgan": [
+    "Morgan",
+    "Morgan"
+  ],
+  "Event overview": [
+    "Workshop-Übersicht",
+    "Workshopoverzicht"
+  ],
+  "Event badges": [
+    "Workshop-Merkmale",
+    "Workshopkenmerken"
+  ],
+  "Organizing": [
+    "Organisation",
+    "Organisatie"
+  ],
+  "Registration open": [
+    "Anmeldung geöffnet",
+    "Inschrijving geopend"
+  ],
+  "Level 1": [
+    "Level 1",
+    "Level 1"
+  ],
+  "Residential": [
+    "Mit Übernachtung",
+    "Met overnachting"
+  ],
+  "German": [
+    "Deutsch",
+    "Duits"
+  ],
+  "HAI Workshop Level 1": [
+    "HAI Workshop Level 1",
+    "HAI Workshop Level 1"
+  ],
+  "HAI Workshop Level 1 — Autumn": [
+    "HAI Workshop Level 1 — Herbst",
+    "HAI Workshop Level 1 — Herfst"
+  ],
+  "A residential weekend to explore intimacy, consent, and authentic connection in a guided group setting.": [
+    "Ein Wochenende mit Übernachtung, um Intimität, Einvernehmlichkeit und authentische Verbindung in einer begleiteten Gruppe zu erforschen.",
+    "Een weekend met overnachting om intimiteit, instemming en authentieke verbinding te verkennen in een begeleide groep."
+  ],
+  "Event summary": [
+    "Workshop-Zusammenfassung",
+    "Samenvatting van de workshop"
+  ],
+  "Date": [
+    "Datum",
+    "Datum"
+  ],
+  "Friday, 18 September 2026 · 17:00": [
+    "Freitag, 18. September 2026 · 17:00",
+    "Vrijdag 18 september 2026 · 17:00"
+  ],
+  "Location": [
+    "Ort",
+    "Locatie"
+  ],
+  "Seminarhaus Waldlichtung, Taunus (near Frankfurt)": [
+    "Seminarhaus Waldlichtung, Taunus (bei Frankfurt)",
+    "Seminarhaus Waldlichtung, Taunus (bij Frankfurt)"
+  ],
+  "From": [
+    "Ab",
+    "Vanaf"
+  ],
+  "Status": [
+    "Status",
+    "Status"
+  ],
+  "You're organizing": [
+    "Du organisierst",
+    "Je organiseert"
+  ],
+  "Morgan · Workshop lead": [
+    "Morgan · Workshop-Leitung",
+    "Morgan · Workshopleider"
+  ],
+  "Event information": [
+    "Workshop-Informationen",
+    "Workshopinformatie"
+  ],
+  "Description": [
+    "Beschreibung",
+    "Beschrijving"
+  ],
+  "What to expect during the weekend.": [
+    "Was dich am Wochenende erwartet.",
+    "Wat je tijdens het weekend kunt verwachten."
+  ],
+  "This Level 1 workshop introduces the HAI approach to awareness, boundaries, and relational presence. Across three days you will take part in structured exercises, small-group sharing, and optional touch-based practices. Nothing is mandatory; you choose your level of participation at every step. The weekend is designed for adults who want a careful first experience of HAI. Facilitators create a clear container so newcomers can arrive, settle, and learn at their own pace. Expect a mix of teaching, experiential practice, and reflective time outdoors. Meals and accommodation are included on site.": [
+    "Dieser Level-1-Workshop führt in den HAI-Ansatz zu Achtsamkeit, Grenzen und Präsenz in Beziehungen ein. An drei Tagen erwarten dich strukturierte Übungen, Austausch in kleinen Gruppen und freiwillige Übungen mit Berührung. Nichts ist verpflichtend; du entscheidest bei jedem Schritt, wie weit du teilnehmen möchtest. Das Wochenende richtet sich an Erwachsene, die HAI behutsam kennenlernen möchten. Die Workshop-Leitung schafft einen klaren Rahmen, damit Neue in ihrem eigenen Tempo ankommen und lernen können. Dich erwartet eine Mischung aus Wissensvermittlung, praktischen Erfahrungen und Zeit zur Reflexion im Freien. Mahlzeiten und Unterkunft sind vor Ort enthalten.",
+    "Deze Level 1-workshop introduceert de HAI-benadering van bewustzijn, grenzen en aanwezigheid in relaties. Gedurende drie dagen doe je mee aan gestructureerde oefeningen, uitwisseling in kleine groepen en optionele aanrakingsoefeningen. Niets is verplicht; bij elke stap kies je zelf hoe ver je wilt deelnemen. Het weekend is bedoeld voor volwassenen die op een zorgvuldige manier kennis willen maken met HAI. De begeleiders bieden een duidelijk kader waarin nieuwkomers op hun eigen tempo kunnen aankomen en leren. Verwacht een mix van uitleg, praktische ervaring en reflectie buiten. Maaltijden en overnachting zijn inbegrepen."
+  ],
+  "Requirements": [
+    "Voraussetzungen",
+    "Voorwaarden"
+  ],
+  "Participation requirements for this workshop.": [
+    "Teilnahmevoraussetzungen für diesen Workshop.",
+    "Deelnamevoorwaarden voor deze workshop."
+  ],
+  "No prior HAI workshop required": [
+    "Keine vorherige HAI-Teilnahme erforderlich",
+    "Geen eerdere HAI-deelname vereist"
+  ],
+  "Fulfilled": [
+    "Erfüllt",
+    "Voldaan"
+  ],
+  "Level 1 is open to first-time participants — you already meet this.": [
+    "Level 1 steht Erstteilnehmern offen – diese Voraussetzung erfüllst du bereits.",
+    "Level 1 staat open voor nieuwe deelnemers – hieraan voldoe je al."
+  ],
+  "Minimum age 21": [
+    "Mindestalter 21 Jahre",
+    "Minimumleeftijd 21 jaar"
+  ],
+  "Checked during registration": [
+    "Wird bei der Anmeldung geprüft",
+    "Wordt bij inschrijving gecontroleerd"
+  ],
+  "Participants must be at least 21 years old on the first day of the workshop.": [
+    "Teilnehmer müssen am ersten Workshop-Tag mindestens 21 Jahre alt sein.",
+    "Deelnemers moeten op de eerste dag van de workshop minimaal 21 jaar oud zijn."
+  ],
+  "Short introduction call": [
+    "Kurzes Kennenlerngespräch",
+    "Kort kennismakingsgesprek"
+  ],
+  "Missing": [
+    "Fehlt",
+    "Ontbreekt"
+  ],
+  "A brief conversation with an organizer helps us welcome you. Not yet scheduled.": [
+    "Ein kurzes Gespräch mit einem Organisator erleichtert das Ankommen. Noch nicht vereinbart.",
+    "Een kort gesprek met een organisator helpt ons je welkom te heten. Nog niet gepland."
+  ],
+  "Practical information": [
+    "Praktische Informationen",
+    "Praktische informatie"
+  ],
+  "Date & location": [
+    "Datum & Ort",
+    "Datum & locatie"
+  ],
+  "Updated": [
+    "Aktualisiert",
+    "Bijgewerkt"
+  ],
+  "Starts": [
+    "Beginn",
+    "Begin"
+  ],
+  "Ends": [
+    "Ende",
+    "Einde"
+  ],
+  "Sunday, 20 September 2026 · 15:00": [
+    "Sonntag, 20. September 2026 · 15:00",
+    "Zondag 20 september 2026 · 15:00"
+  ],
+  "Language": [
+    "Sprache",
+    "Taal"
+  ],
+  "German (English support available)": [
+    "Deutsch (Unterstützung auf Englisch möglich)",
+    "Duits (ondersteuning in het Engels mogelijk)"
+  ],
+  "Registration deadline": [
+    "Anmeldeschluss",
+    "Uiterste inschrijfdatum"
+  ],
+  "Sunday, 6 September 2026": [
+    "Sonntag, 6. September 2026",
+    "Zondag 6 september 2026"
+  ],
+  "Remaining places": [
+    "Freie Plätze",
+    "Beschikbare plaatsen"
+  ],
+  "If the event fills, you can join a waiting list and will be offered a place in order of signup.": [
+    "Ist der Workshop ausgebucht, kannst du dich auf die Warteliste setzen lassen. Plätze werden in der Reihenfolge der Anmeldungen angeboten.",
+    "Als de workshop vol is, kun je op de wachtlijst. Vrijgekomen plaatsen worden aangeboden in volgorde van aanmelding."
+  ],
+  "Station pickup": [
+    "Abholung am Bahnhof",
+    "Ophalen bij het station"
+  ],
+  "Friday 16:30–17:30 at the main station exit.": [
+    "Freitag 16:30–17:30 Uhr am Hauptausgang des Bahnhofs.",
+    "Vrijdag 16:30–17:30 bij de hoofduitgang van het station."
+  ],
+  "Accommodation": [
+    "Unterkunft",
+    "Accommodatie"
+  ],
+  "Options and how rooms are assigned.": [
+    "Möglichkeiten und Zimmervergabe.",
+    "Mogelijkheden en kamertoewijzing."
+  ],
+  "Shared room (2–3 people)": [
+    "Mehrbettzimmer (2–3 Personen)",
+    "Gedeelde kamer (2–3 personen)"
+  ],
+  "Included (€90)": [
+    "Enthalten (90 €)",
+    "Inbegrepen (€ 90)"
+  ],
+  "Simple twin or triple rooms with shared bathroom on the floor.": [
+    "Einfache Zwei- oder Dreibettzimmer mit Gemeinschaftsbad auf der Etage.",
+    "Eenvoudige twee- of driepersoonskamers met gedeelde badkamer op de verdieping."
+  ],
+  "Single room": [
+    "Einzelzimmer",
+    "Eenpersoonskamer"
+  ],
+  "Private room; request during registration. Assigned if available.": [
+    "Privates Zimmer; bei Anmeldung anfragen. Vergabe nach Verfügbarkeit.",
+    "Eigen kamer; aanvragen bij inschrijving. Toewijzing indien beschikbaar."
+  ],
+  "Own tent / camper": [
+    "Eigenes Zelt / Wohnmobil",
+    "Eigen tent / camper"
+  ],
+  "Pitch on the meadow; access to house bathrooms and meals.": [
+    "Stellplatz auf der Wiese; Zugang zu Badezimmern und Mahlzeiten im Haus.",
+    "Plek op het grasveld; toegang tot sanitair en maaltijden in het huis."
+  ],
+  "General pricing": [
+    "Allgemeine Preise",
+    "Algemene prijzen"
+  ],
+  "Base accommodation (shared room) is listed in pricing. Upgrades and outdoor options adjust the total during registration.": [
+    "Die Standardunterkunft (Mehrbettzimmer) ist in der Preisübersicht enthalten. Aufpreise und Camping ändern die Gesamtsumme bei der Anmeldung.",
+    "De standaardovernachting (gedeelde kamer) staat in het prijsoverzicht. Upgrades en kampeeropties wijzigen het totaal bij inschrijving."
+  ],
+  "Special information": [
+    "Besondere Hinweise",
+    "Bijzondere informatie"
+  ],
+  "Bring your own towel and bedding is provided. Quiet hours begin at 23:00. The house is fragrance-light.": [
+    "Bitte bring ein Handtuch mit. Bettwäsche wird gestellt. Ab 23:00 Uhr gilt Nachtruhe. Im Haus wird auf starke Duftstoffe verzichtet.",
+    "Neem zelf een handdoek mee. Beddengoed is aanwezig. Vanaf 23:00 uur geldt nachtrust. In het huis worden sterke geuren vermeden."
+  ],
+  "Assignment process": [
+    "Zimmervergabe",
+    "Kamertoewijzing"
+  ],
+  "Room assignment is handled by organizers after registration closes, based on preferences, accessibility needs, and availability. You do not pick a specific room on this page.": [
+    "Die Organisatoren vergeben Zimmer nach Anmeldeschluss anhand von Wünschen, Barrierefreiheitsbedarf und Verfügbarkeit. Auf dieser Seite wählst du kein konkretes Zimmer aus.",
+    "De organisatoren wijzen kamers toe na sluiting van de inschrijving, op basis van voorkeuren, toegankelijkheidsbehoeften en beschikbaarheid. Je kiest op deze pagina geen specifieke kamer."
+  ],
+  "Meals": [
+    "Verpflegung",
+    "Maaltijden"
+  ],
+  "What the kitchen offers for this workshop.": [
+    "Was die Küche für diesen Workshop anbietet.",
+    "Wat de keuken tijdens deze workshop aanbiedt."
+  ],
+  "Kitchen": [
+    "Küche",
+    "Keuken"
+  ],
+  "Vegetarian kitchen on site; dietary needs collected at registration.": [
+    "Vegetarische Küche vor Ort; Ernährungsbedürfnisse werden bei der Anmeldung erfragt.",
+    "Vegetarische keuken ter plaatse; dieetwensen worden bij inschrijving gevraagd."
+  ],
+  "Meals included": [
+    "Enthaltene Mahlzeiten",
+    "Inbegrepen maaltijden"
+  ],
+  "Friday dinner through Sunday lunch (typical Level 1 weekend).": [
+    "Freitagabend bis Sonntagmittag (typisches Level-1-Wochenende).",
+    "Vrijdagavond tot en met zondagmiddag (typisch Level 1-weekend)."
+  ],
+  "Dinner": [
+    "Abendessen",
+    "Avondeten"
+  ],
+  "Vegetarian dinner begins at 18:30.": [
+    "Das vegetarische Abendessen beginnt um 18:30 Uhr.",
+    "Het vegetarische avondeten begint om 18:30."
+  ],
+  "Price": [
+    "Preis",
+    "Prijs"
+  ],
+  "What participants typically pay for this event.": [
+    "Was Teilnehmer für diesen Workshop üblicherweise zahlen.",
+    "Wat deelnemers doorgaans voor deze workshop betalen."
+  ],
+  "Typical total": [
+    "Üblicher Gesamtpreis",
+    "Gebruikelijke totaalprijs"
+  ],
+  "Shared room, meals, and association contribution included. Optional upgrades are listed below.": [
+    "Mehrbettzimmer, Mahlzeiten und Vereinsbeitrag inklusive. Optionale Aufpreise siehe unten.",
+    "Gedeelde kamer, maaltijden en verenigingsbijdrage inbegrepen. Optionele toeslagen staan hieronder."
+  ],
+  "Price breakdown": [
+    "Preisübersicht",
+    "Prijsoverzicht"
+  ],
+  "Participation fee": [
+    "Teilnahmegebühr",
+    "Deelnamekosten"
+  ],
+  "Includes facilitation and programme materials": [
+    "Workshop-Leitung und Programmmaterialien inklusive",
+    "Inclusief begeleiding en programmamateriaal"
+  ],
+  "Accommodation (shared room)": [
+    "Unterkunft (Mehrbettzimmer)",
+    "Accommodatie (gedeelde kamer)"
+  ],
+  "Two nights on site": [
+    "Zwei Übernachtungen vor Ort",
+    "Twee overnachtingen ter plaatse"
+  ],
+  "Vegetarian kitchen; dietary needs collected at registration": [
+    "Vegetarische Küche; Ernährungsbedürfnisse bei Anmeldung erfragt",
+    "Vegetarische keuken; dieetwensen bij inschrijving gevraagd"
+  ],
+  "Association contribution": [
+    "Vereinsbeitrag",
+    "Verenigingsbijdrage"
+  ],
+  "Supports local HAI organising": [
+    "Unterstützt die lokale HAI-Organisation",
+    "Ondersteunt de lokale HAI-organisatie"
+  ],
+  "Single-room upgrade": [
+    "Aufpreis Einzelzimmer",
+    "Toeslag eenpersoonskamer"
+  ],
+  "Optional": [
+    "Optional",
+    "Optioneel"
+  ],
+  "Limited availability": [
+    "Begrenzte Verfügbarkeit",
+    "Beperkt beschikbaar"
+  ],
+  "Downloads": [
+    "Downloads",
+    "Downloads"
+  ],
+  "Maps, packing lists, and preparation materials.": [
+    "Karten, Packlisten und Vorbereitungsmaterialien.",
+    "Kaarten, paklijsten en voorbereidingsmateriaal."
+  ],
+  "PDF": [
+    "PDF",
+    "PDF"
+  ],
+  "Workshop flyer": [
+    "Workshop-Flyer",
+    "Workshopflyer"
+  ],
+  "Weekend schedule": [
+    "Wochenendprogramm",
+    "Weekendprogramma"
+  ],
+  "LIST": [
+    "LISTE",
+    "LIJST"
+  ],
+  "Packing list": [
+    "Packliste",
+    "Paklijst"
+  ],
+  "MAP": [
+    "KARTE",
+    "KAART"
+  ],
+  "Directions to Waldlichtung": [
+    "Anfahrt zur Waldlichtung",
+    "Route naar Waldlichtung"
+  ],
+  "NOTE": [
+    "HINWEIS",
+    "NOTITIE"
+  ],
+  "Preparation notes": [
+    "Vorbereitungshinweise",
+    "Voorbereidingsnotities"
+  ],
+  "People": [
+    "Personen",
+    "Personen"
+  ],
+  "Organizers": [
+    "Organisatoren",
+    "Organisatoren"
+  ],
+  "Mara Ellison · Jonas Berg · German (English support available)": [
+    "Mara Ellison · Jonas Berg · Deutsch (Unterstützung auf Englisch möglich)",
+    "Mara Ellison · Jonas Berg · Duits (ondersteuning in het Engels mogelijk)"
+  ],
+  "Mara Ellison": [
+    "Mara Ellison",
+    "Mara Ellison"
+  ],
+  "Lead facilitator": [
+    "Workshop-Leitung",
+    "Hoofdbegeleider"
+  ],
+  "Jonas Berg": [
+    "Jonas Berg",
+    "Jonas Berg"
+  ],
+  "Co-facilitator": [
+    "Co-Leitung",
+    "Mede-begeleider"
+  ],
+  "Organize": [
+    "Organisieren",
+    "Organiseren"
+  ],
+  "Additional tools for this Event.": [
+    "Weitere Werkzeuge für diesen Workshop.",
+    "Aanvullende hulpmiddelen voor deze workshop."
+  ],
+  "Participants": [
+    "Teilnehmer",
+    "Deelnemers"
+  ],
+  "Confirmed for this workshop": [
+    "Für diesen Workshop bestätigt",
+    "Bevestigd voor deze workshop"
+  ],
+  "Waiting List": [
+    "Warteliste",
+    "Wachtlijst"
+  ],
+  "Waiting for a place": [
+    "Warten auf einen Platz",
+    "Wachten op een plaats"
+  ],
+  "Payments": [
+    "Zahlungen",
+    "Betalingen"
+  ],
+  "2 pending": [
+    "2 offen",
+    "2 openstaand"
+  ],
+  "Need follow-up": [
+    "Nachverfolgung erforderlich",
+    "Opvolging nodig"
+  ],
+  "Announcements": [
+    "Mitteilungen",
+    "Mededelingen"
+  ],
+  "1 draft": [
+    "1 Entwurf",
+    "1 concept"
+  ],
+  "Welcome note ready to send": [
+    "Willkommensnachricht versandbereit",
+    "Welkomstbericht klaar voor verzending"
+  ],
+  "Related workshops": [
+    "Weitere Workshops",
+    "Verwante workshops"
+  ],
+  "HAI Workshop Level 2 — Spring": [
+    "HAI Workshop Level 2 — Frühling",
+    "HAI Workshop Level 2 — Lente"
+  ],
+  "Stay connected": [
+    "In Verbindung bleiben",
+    "In contact blijven"
+  ],
+  "Series updates when you want them.": [
+    "Neuigkeiten zur Workshop-Reihe, wenn du möchtest.",
+    "Nieuws over de workshopreeks wanneer jij dat wilt."
+  ],
+  "Actions": [
+    "Aktionen",
+    "Acties"
+  ],
+  "Registration": [
+    "Anmeldung",
+    "Inschrijving"
+  ],
+  "Your registration for this workshop.": [
+    "Deine Anmeldung zu diesem Workshop.",
+    "Je inschrijving voor deze workshop."
+  ],
+  "Your status": [
+    "Dein Status",
+    "Je status"
+  ],
+  "You organize this Event.": [
+    "Du organisierst diesen Workshop.",
+    "Je organiseert deze workshop."
+  ],
+  "HAI Workshop Level 1 — Autumn · Alex · Community Platform": [
+    "HAI Workshop Level 1 — Herbst · Alex · Community Platform",
+    "HAI Workshop Level 1 — Herfst · Alex · Community Platform"
+  ],
+  "Registered": [
+    "Angemeldet",
+    "Ingeschreven"
+  ],
+  "You're registered": [
+    "Du bist angemeldet",
+    "Je bent ingeschreven"
+  ],
+  "Confirmed · Alex": [
+    "Bestätigt · Alex",
+    "Bevestigd · Alex"
+  ],
+  "What's important now": [
+    "Was jetzt wichtig ist",
+    "Wat nu belangrijk is"
+  ],
+  "Open the section — the full information lives there.": [
+    "Öffne den Abschnitt – dort findest du alle Informationen.",
+    "Open het onderdeel – daar staat alle informatie."
+  ],
+  "Pickup time changed": [
+    "Abholzeit geändert",
+    "Ophaaltijd gewijzigd"
+  ],
+  "Room assigned yesterday": [
+    "Zimmer gestern zugewiesen",
+    "Kamer gisteren toegewezen"
+  ],
+  "Dinner time changed": [
+    "Abendessenszeit geändert",
+    "Tijd avondeten gewijzigd"
+  ],
+  "Payment confirmed today": [
+    "Zahlung heute bestätigt",
+    "Betaling vandaag bevestigd"
+  ],
+  "Packing list changed": [
+    "Packliste geändert",
+    "Paklijst gewijzigd"
+  ],
+  "Agreements received": [
+    "Vereinbarungen erhalten",
+    "Afspraken ontvangen"
+  ],
+  "Short introduction call — not yet scheduled": [
+    "Kurzes Kennenlerngespräch – noch nicht vereinbart",
+    "Kort kennismakingsgesprek – nog niet gepland"
+  ],
+  "About this workshop": [
+    "Über diesen Workshop",
+    "Over deze workshop"
+  ],
+  "Your arrangements": [
+    "Deine Vereinbarungen",
+    "Je afspraken"
+  ],
+  "Station pickup requested": [
+    "Abholung am Bahnhof angefragt",
+    "Ophalen bij het station aangevraagd"
+  ],
+  "Backcheck": [
+    "Backcheck",
+    "Backcheck"
+  ],
+  "Reserved": [
+    "Reserviert",
+    "Gereserveerd"
+  ],
+  "Arrival": [
+    "Ankunft",
+    "Aankomst"
+  ],
+  "Friday ~16:45": [
+    "Freitag ca. 16:45",
+    "Vrijdag ca. 16:45"
+  ],
+  "Updated · 2 Aug": [
+    "Aktualisiert · 2. Aug.",
+    "Bijgewerkt · 2 aug."
+  ],
+  "Station pickup now starts at 16:30.": [
+    "Die Abholung am Bahnhof beginnt jetzt um 16:30 Uhr.",
+    "Het ophalen bij het station begint nu om 16:30."
+  ],
+  "Your booking": [
+    "Deine Buchung",
+    "Je boeking"
+  ],
+  "Roommate": [
+    "Zimmerpartner",
+    "Kamergenoot"
+  ],
+  "Jamie": [
+    "Jamie",
+    "Jamie"
+  ],
+  "Room": [
+    "Zimmer",
+    "Kamer"
+  ],
+  "Assigned yesterday": [
+    "Gestern zugewiesen",
+    "Gisteren toegewezen"
+  ],
+  "Your preference": [
+    "Dein Wunsch",
+    "Je voorkeur"
+  ],
+  "Vegetarian": [
+    "Vegetarisch",
+    "Vegetarisch"
+  ],
+  "Received · no further action": [
+    "Erhalten · nichts weiter erforderlich",
+    "Ontvangen · geen verdere actie nodig"
+  ],
+  "Updated · Yesterday": [
+    "Aktualisiert · gestern",
+    "Bijgewerkt · gisteren"
+  ],
+  "Vegetarian dinner now begins at 18:30.": [
+    "Das vegetarische Abendessen beginnt jetzt um 18:30 Uhr.",
+    "Het vegetarische avondeten begint nu om 18:30."
+  ],
+  "Your payment": [
+    "Deine Zahlung",
+    "Je betaling"
+  ],
+  "Paid": [
+    "Bezahlt",
+    "Betaald"
+  ],
+  "Confirmed today": [
+    "Heute bestätigt",
+    "Vandaag bevestigd"
+  ],
+  "Total": [
+    "Gesamt",
+    "Totaal"
+  ],
+  "€610 · participation, shared room, meals, association": [
+    "610 € · Teilnahme, Mehrbettzimmer, Mahlzeiten, Vereinsbeitrag",
+    "€ 610 · deelname, gedeelde kamer, maaltijden, vereniging"
+  ],
+  "Updated · 4 days ago": [
+    "Aktualisiert · vor 4 Tagen",
+    "Bijgewerkt · 4 dagen geleden"
+  ],
+  "Packing list: bring a warm layer for the outdoor evening.": [
+    "Packliste: Bring warme Kleidung für den Abend im Freien mit.",
+    "Paklijst: neem warme kleding mee voor de avond buiten."
+  ],
+  "Registration accepted on 2 Aug": [
+    "Anmeldung am 2. Aug. angenommen",
+    "Inschrijving op 2 aug. geaccepteerd"
+  ],
+  "HAI Workshop Level 1 — Autumn · Visitor · Community Platform": [
+    "HAI Workshop Level 1 — Herbst · Besucher · Community Platform",
+    "HAI Workshop Level 1 — Herfst · Bezoeker · Community Platform"
+  ],
+  "Places available": [
+    "Plätze verfügbar",
+    "Plaatsen beschikbaar"
+  ],
+  "Learn about this workshop": [
+    "Diesen Workshop kennenlernen",
+    "Meer over deze workshop"
+  ],
+  "Who this workshop is for — and what is expected.": [
+    "Für wen dieser Workshop gedacht ist – und was erwartet wird.",
+    "Voor wie deze workshop bedoeld is – en wat wordt verwacht."
+  ],
+  "Agreements": [
+    "Vereinbarungen",
+    "Afspraken"
+  ],
+  "Participation agreement": [
+    "Teilnahmevereinbarung",
+    "Deelnameovereenkomst"
+  ],
+  "v2026.1": [
+    "v2026.1",
+    "v2026.1"
+  ],
+  "Consent, optional participation, and care for the group container.": [
+    "Einvernehmlichkeit, freiwillige Teilnahme und Achtsamkeit für den Gruppenrahmen.",
+    "Instemming, vrijwillige deelname en zorg voor het groepskader."
+  ],
+  "Privacy agreement": [
+    "Datenschutzvereinbarung",
+    "Privacyovereenkomst"
+  ],
+  "How your registration and profile data are used for this event.": [
+    "Wie deine Anmelde- und Profildaten für diesen Workshop genutzt werden.",
+    "Hoe je inschrijvings- en profielgegevens voor deze workshop worden gebruikt."
+  ],
+  "House & safety guidelines": [
+    "Haus- & Sicherheitsregeln",
+    "Huis- & veiligheidsregels"
+  ],
+  "v2026.2": [
+    "v2026.2",
+    "v2026.2"
+  ],
+  "Event-specific rules for the seminar house and emergency contacts.": [
+    "Workshop-spezifische Regeln für das Seminarhaus und Notfallkontakte.",
+    "Workshopgebonden regels voor het seminarhuis en noodcontacten."
+  ],
+  "When you’re ready to join this workshop.": [
+    "Wenn du bereit bist, an diesem Workshop teilzunehmen.",
+    "Als je klaar bent om aan deze workshop deel te nemen."
+  ],
+  "Register": [
+    "Anmelden",
+    "Inschrijven"
+  ],
+  "Register for this event": [
+    "Für diesen Workshop anmelden",
+    "Inschrijven voor deze workshop"
+  ],
+  "Typical total €610": [
+    "Üblicher Gesamtpreis 610 €",
+    "Gebruikelijke totaalprijs € 610"
+  ],
+  "One workshop. Before, during, and after.": [
+    "Ein Workshop. Davor, währenddessen und danach.",
+    "Eén workshop. Ervoor, tijdens en erna."
+  ],
+  "Walk through one workshop": [
+    "Erlebe einen Workshop",
+    "Loop door één workshop"
+  ],
+  "Follow HAI Workshop Level 1 — Autumn from discovery through afterwards — then organizer, the next workshop, and the cycle again.": [
+    "Begleite den HAI Workshop Level 1 — Herbst vom Entdecken bis nach dem Workshop – anschließend die Organisation, den nächsten Workshop und den Beginn eines neuen Zyklus.",
+    "Volg HAI Workshop Level 1 — Herfst van de ontdekking tot na de workshop – daarna de organisatie, de volgende workshop en het begin van een nieuwe cyclus."
+  ],
+  "Visitor discovers & decides": [
+    "Ein Besucher entdeckt und entscheidet",
+    "Een bezoeker ontdekt en beslist"
+  ],
+  "Alex registers & creates a profile": [
+    "Alex meldet sich an und erstellt ein Profil",
+    "Alex schrijft zich in en maakt een profiel"
+  ],
+  "Alex opens Event Home": [
+    "Alex öffnet die Workshop-Startseite",
+    "Alex opent het workshopoverzicht"
+  ],
+  "Diana — same workshop, profile reused": [
+    "Diana – gleicher Workshop, Profil wird wiederverwendet",
+    "Diana – dezelfde workshop, profiel hergebruikt"
+  ],
+  "Diana prepares · on-site · afterwards": [
+    "Diana bereitet sich vor · vor Ort · danach",
+    "Diana bereidt zich voor · ter plaatse · daarna"
+  ],
+  "Morgan organizes": [
+    "Morgan organisiert",
+    "Morgan organiseert"
+  ],
+  "Taylor opens the next workshop": [
+    "Taylor eröffnet den nächsten Workshop",
+    "Taylor opent de volgende workshop"
+  ],
+  "Explore further": [
+    "Weiter erkunden",
+    "Verder verkennen"
+  ],
+  "Optional. The walkthrough is the main story.": [
+    "Optional. Der Rundgang erzählt die Hauptgeschichte.",
+    "Optioneel. De rondleiding vertelt het hoofdverhaal."
+  ],
+  "Adaptive Event lenses": [
+    "Workshop-Ansichten",
+    "Workshopperspectieven"
+  ],
+  "One Event Page — Visitor, Alex, or Morgan. Same workshop; relationship changes what appears.": [
+    "Eine Workshop-Seite – Besucher, Alex oder Morgan. Derselbe Workshop; die Rolle bestimmt, was angezeigt wird.",
+    "Eén workshoppagina – bezoeker, Alex of Morgan. Dezelfde workshop; de rol bepaalt wat te zien is."
+  ],
+  "Open Adaptive Event": [
+    "Workshop-Ansichten öffnen",
+    "Open workshopperspectieven"
+  ],
+  "· purpose, feedback & what is not built yet": [
+    "· Zweck, Rückmeldung und noch fehlende Funktionen",
+    "· doel, feedback en wat nog niet gebouwd is"
+  ],
+  "Project and feedback": [
+    "Projekt und Feedback",
+    "Project en feedback"
+  ],
+  "Project documentation": [
+    "Projektdokumentation",
+    "Projectdocumentatie"
+  ],
+  "Workshop walkthrough": [
+    "Workshop-Rundgang",
+    "Workshoprondleiding"
+  ],
+  "HAI Workshop Level 1 — Autumn · 8/11": [
+    "HAI Workshop Level 1 — Herbst · 8/11",
+    "HAI Workshop Level 1 — Herfst · 8/11"
+  ],
+  "Diana · Afterwards": [
+    "Diana · Danach",
+    "Diana · Daarna"
+  ],
+  "Discover": [
+    "Entdecken",
+    "Ontdekken"
+  ],
+  "Profile": [
+    "Profil",
+    "Profiel"
+  ],
+  "Alex · Home": [
+    "Alex · Workshop",
+    "Alex · Workshop"
+  ],
+  "Diana": [
+    "Diana",
+    "Diana"
+  ],
+  "Diana · Home": [
+    "Diana · Workshop",
+    "Diana · Workshop"
+  ],
+  "On-site": [
+    "Vor Ort",
+    "Ter plaatse"
+  ],
+  "Afterwards": [
+    "Danach",
+    "Daarna"
+  ],
+  "Next": [
+    "Nächster",
+    "Volgende"
+  ],
+  "Again": [
+    "Erneut",
+    "Opnieuw"
+  ],
+  "Thank you for participating. This home stays — gently.": [
+    "Danke für deine Teilnahme. Diese vertraute Seite bleibt – ganz unaufdringlich.",
+    "Bedankt voor je deelname. Deze vertrouwde pagina blijft – zonder opdringerig te zijn."
+  ],
+  "When": [
+    "Wann",
+    "Wanneer"
+  ],
+  "Where": [
+    "Wo",
+    "Waar"
+  ],
+  "Phase": [
+    "Phase",
+    "Fase"
+  ],
+  "Thank you": [
+    "Vielen Dank",
+    "Bedankt"
+  ],
+  "The workshop has ended. Community continues here.": [
+    "Der Workshop ist vorbei. Hier geht die Gemeinschaft weiter.",
+    "De workshop is voorbij. Hier gaat de community verder."
+  ],
+  "After the weekend. Familiar workshop information continues below.": [
+    "Nach dem Wochenende. Die vertrauten Workshop-Informationen findest du weiter unten.",
+    "Na het weekend. De vertrouwde workshopinformatie staat verderop."
+  ],
+  "Photos": [
+    "Fotos",
+    "Foto’s"
+  ],
+  "Shared album — when organizers publish.": [
+    "Gemeinsames Album – sobald die Organisatoren es veröffentlichen.",
+    "Gedeeld album – zodra de organisatoren het publiceren."
+  ],
+  "Feedback": [
+    "Feedback",
+    "Feedback"
+  ],
+  "A short reflection (prototype stub).": [
+    "Eine kurze Reflexion (Platzhalter im Prototyp).",
+    "Een korte reflectie (placeholder in het prototype)."
+  ],
+  "New": [
+    "Neu",
+    "Nieuw"
+  ],
+  "The community continues beyond this weekend.": [
+    "Die Gemeinschaft besteht über dieses Wochenende hinaus.",
+    "De community gaat verder dan dit weekend."
+  ],
+  "Walkthrough navigation": [
+    "Rundgang-Navigation",
+    "Navigatie rondleiding"
+  ],
+  "Continue · Organizer": [
+    "Weiter · Organisator",
+    "Verder · Organisator"
+  ],
+  "Previous": [
+    "Zurück",
+    "Vorige"
+  ],
+  "HAI Workshop Level 1 — Autumn · 11/11": [
+    "HAI Workshop Level 1 — Herbst · 11/11",
+    "HAI Workshop Level 1 — Herfst · 11/11"
+  ],
+  "Visitor · Discover": [
+    "Besucher · Entdecken",
+    "Bezoeker · Ontdekken"
+  ],
+  "The lifecycle begins again": [
+    "Der Zyklus beginnt von vorne",
+    "De cyclus begint opnieuw"
+  ],
+  "HAI Workshop Level 1 — Spring": [
+    "HAI Workshop Level 1 — Frühling",
+    "HAI Workshop Level 1 — Lente"
+  ],
+  "A visitor discovers the next workshop": [
+    "Ein Besucher entdeckt den nächsten Workshop",
+    "Een bezoeker ontdekt de volgende workshop"
+  ],
+  "Registration opens. The same journey begins — Discover, prepare, gather, continue.": [
+    "Die Anmeldung öffnet. Derselbe Weg beginnt – entdecken, vorbereiten, zusammenkommen, in Kontakt bleiben.",
+    "De inschrijving opent. Dezelfde reis begint – ontdekken, voorbereiden, samenkomen, in contact blijven."
+  ],
+  "Same home": [
+    "Dieselbe vertraute Seite",
+    "Dezelfde vertrouwde pagina"
+  ],
+  "One Event Home for each workshop — before, during, and after.": [
+    "Eine Workshop-Startseite für jeden Workshop – davor, währenddessen und danach.",
+    "Eén workshopoverzicht per workshop – ervoor, tijdens en erna."
+  ],
+  "Same community": [
+    "Dieselbe Gemeinschaft",
+    "Dezelfde community"
+  ],
+  "Profiles travel with people. Organizers and participants share one Event.": [
+    "Profile begleiten die Menschen. Organisatoren und Teilnehmer teilen einen Workshop.",
+    "Profielen reizen mee met mensen. Organisatoren en deelnemers delen één workshop."
+  ],
+  "Begin again as visitor": [
+    "Als Besucher erneut beginnen",
+    "Begin opnieuw als bezoeker"
+  ],
+  "HAI Workshop Level 1 — Autumn · 3/11": [
+    "HAI Workshop Level 1 — Herbst · 3/11",
+    "HAI Workshop Level 1 — Herfst · 3/11"
+  ],
+  "Alex · Discover": [
+    "Alex · Entdecken",
+    "Alex · Ontdekken"
+  ],
+  "Your details": [
+    "Deine Angaben",
+    "Je gegevens"
+  ],
+  "Registration · Step 1 of 4": [
+    "Anmeldung · Schritt 1 von 4",
+    "Inschrijving · stap 1 van 4"
+  ],
+  "First-time profile": [
+    "Erstes Profil",
+    "Eerste profiel"
+  ],
+  "Alex · first workshop": [
+    "Alex · erster Workshop",
+    "Alex · eerste workshop"
+  ],
+  "Identity": [
+    "Identität",
+    "Identiteit"
+  ],
+  "Preferred name": [
+    "Bevorzugter Name",
+    "Roepnaam"
+  ],
+  "Required": [
+    "Pflichtfeld",
+    "Verplicht"
+  ],
+  "Enter…": [
+    "Eingeben …",
+    "Invoeren …"
+  ],
+  "How facilitators should address you.": [
+    "Wie dich die Workshop-Leitung ansprechen soll.",
+    "Hoe de begeleiders je mogen aanspreken."
+  ],
+  "Legal name": [
+    "Offizieller Name",
+    "Officiële naam"
+  ],
+  "As it should appear on official lists.": [
+    "Wie er auf offiziellen Listen stehen soll.",
+    "Zoals die op officiële lijsten moet staan."
+  ],
+  "Contact": [
+    "Kontakt",
+    "Contact"
+  ],
+  "Email address": [
+    "E-Mail-Adresse",
+    "E-mailadres"
+  ],
+  "Phone number": [
+    "Telefonnummer",
+    "Telefoonnummer"
+  ],
+  "Home location": [
+    "Wohnort",
+    "Woonplaats"
+  ],
+  "City and country are enough.": [
+    "Stadt und Land genügen.",
+    "Stad en land zijn voldoende."
+  ],
+  "Emergency contact": [
+    "Notfallkontakt",
+    "Noodcontact"
+  ],
+  "Emergency contact name": [
+    "Name des Notfallkontakts",
+    "Naam noodcontact"
+  ],
+  "Emergency contact phone": [
+    "Telefon des Notfallkontakts",
+    "Telefoon noodcontact"
+  ],
+  "Preferences": [
+    "Präferenzen",
+    "Voorkeuren"
+  ],
+  "Dietary preferences": [
+    "Ernährungswünsche",
+    "Dieetwensen"
+  ],
+  "e.g. vegetarian, allergies — or leave blank.": [
+    "z. B. vegetarisch, Allergien – oder leer lassen.",
+    "bijv. vegetarisch, allergieën – of leeg laten."
+  ],
+  "Accessibility requirements": [
+    "Anforderungen an Barrierefreiheit",
+    "Toegankelijkheidsbehoeften"
+  ],
+  "Anything organizers should prepare for.": [
+    "Was die Organisatoren vorbereiten sollen.",
+    "Wat de organisatoren moeten voorbereiden."
+  ],
+  "Spoken languages": [
+    "Gesprochene Sprachen",
+    "Gesproken talen"
+  ],
+  "e.g. German, English": [
+    "z. B. Deutsch, Englisch",
+    "bijv. Duits, Engels"
+  ],
+  "Continue · Alex · Home": [
+    "Weiter · Alex · Workshop",
+    "Verder · Alex · Workshop"
+  ],
+  "HAI Workshop Level 1 — Autumn · 4/11": [
+    "HAI Workshop Level 1 — Herbst · 4/11",
+    "HAI Workshop Level 1 — Herfst · 4/11"
+  ],
+  "Alex · Prepare": [
+    "Alex · Vorbereiten",
+    "Alex · Voorbereiden"
+  ],
+  "Continue · Diana": [
+    "Weiter · Diana",
+    "Verder · Diana"
+  ],
+  "HAI Workshop Level 1 — Autumn · 6/11": [
+    "HAI Workshop Level 1 — Herbst · 6/11",
+    "HAI Workshop Level 1 — Herfst · 6/11"
+  ],
+  "Diana · Prepare": [
+    "Diana · Vorbereiten",
+    "Diana · Voorbereiden"
+  ],
+  "Confirmed · Diana": [
+    "Bestätigt · Diana",
+    "Bevestigd · Diana"
+  ],
+  "Continue · On-site": [
+    "Weiter · Vor Ort",
+    "Verder · Ter plaatse"
+  ],
+  "HAI Workshop Level 1 — Autumn · 5/11": [
+    "HAI Workshop Level 1 — Herbst · 5/11",
+    "HAI Workshop Level 1 — Herfst · 5/11"
+  ],
+  "Diana · Discover": [
+    "Diana · Entdecken",
+    "Diana · Ontdekken"
+  ],
+  "Diana registers": [
+    "Diana meldet sich an",
+    "Diana schrijft zich in"
+  ],
+  "Same workshop.": [
+    "Derselbe Workshop.",
+    "Dezelfde workshop."
+  ],
+  "Profile reuse": [
+    "Profil wiederverwenden",
+    "Profiel hergebruiken"
+  ],
+  "Welcome back, Diana": [
+    "Willkommen zurück, Diana",
+    "Welkom terug, Diana"
+  ],
+  "What is reused versus what remains": [
+    "Was wiederverwendet wird und was noch fehlt",
+    "Wat wordt hergebruikt en wat nog nodig is"
+  ],
+  "Already reused": [
+    "Bereits übernommen",
+    "Al hergebruikt"
+  ],
+  "Contact details": [
+    "Kontaktdaten",
+    "Contactgegevens"
+  ],
+  "Languages": [
+    "Sprachen",
+    "Talen"
+  ],
+  "Still needed": [
+    "Noch erforderlich",
+    "Nog nodig"
+  ],
+  "Workshop-specific questions": [
+    "Workshop-spezifische Fragen",
+    "Workshopspecifieke vragen"
+  ],
+  "From your profile": [
+    "Aus deinem Profil",
+    "Uit je profiel"
+  ],
+  "Diana Keller": [
+    "Diana Keller",
+    "Diana Keller"
+  ],
+  "Cologne, Germany": [
+    "Köln, Deutschland",
+    "Keulen, Duitsland"
+  ],
+  "Sam Keller": [
+    "Sam Keller",
+    "Sam Keller"
+  ],
+  "German, English": [
+    "Deutsch, Englisch",
+    "Duits, Engels"
+  ],
+  "Continue · Diana · Home": [
+    "Weiter · Diana · Workshop",
+    "Verder · Diana · Workshop"
+  ],
+  "HAI Workshop Level 1 — Autumn · 1/11": [
+    "HAI Workshop Level 1 — Herbst · 1/11",
+    "HAI Workshop Level 1 — Herfst · 1/11"
+  ],
+  "Discover the workshop": [
+    "Entdecke den Workshop",
+    "Ontdek de workshop"
+  ],
+  "Decide whether this workshop is right for you.": [
+    "Entscheide, ob dieser Workshop zu dir passt.",
+    "Beslis of deze workshop bij je past."
+  ],
+  "Walkthrough": [
+    "Rundgang",
+    "Rondleiding"
+  ],
+  "HAI Workshop Level 1 — Autumn · 10/11": [
+    "HAI Workshop Level 1 — Herbst · 10/11",
+    "HAI Workshop Level 1 — Herfst · 10/11"
+  ],
+  "Taylor · Series": [
+    "Taylor · Workshop-Reihe",
+    "Taylor · Workshopreeks"
+  ],
+  "Prepare the next workshop": [
+    "Nächsten Workshop vorbereiten",
+    "Volgende workshop voorbereiden"
+  ],
+  "Administrator · Taylor": [
+    "Administrator · Taylor",
+    "Beheerder · Taylor"
+  ],
+  "Event details": [
+    "Workshop-Details",
+    "Workshopdetails"
+  ],
+  "HAI Workshop Level 1 — Spring · dates, venue.": [
+    "HAI Workshop Level 1 — Frühling · Termine, Ort.",
+    "HAI Workshop Level 1 — Lente · data, locatie."
+  ],
+  "Pricing & capacity": [
+    "Preise & Kapazität",
+    "Prijzen & capaciteit"
+  ],
+  "Series templates, adjusted for this occurrence.": [
+    "Vorlagen der Workshop-Reihe, angepasst an diesen Termin.",
+    "Sjablonen van de workshopreeks, aangepast voor deze editie."
+  ],
+  "Requirements & agreements": [
+    "Voraussetzungen & Vereinbarungen",
+    "Voorwaarden & afspraken"
+  ],
+  "Carry forward — edit only what must change.": [
+    "Übernehmen – nur ändern, was nötig ist.",
+    "Overnemen – alleen aanpassen wat nodig is."
+  ],
+  "Open registration": [
+    "Anmeldung öffnen",
+    "Inschrijving openen"
+  ],
+  "Visitors discover it the same way.": [
+    "Besucher entdecken ihn auf dieselbe Weise.",
+    "Bezoekers ontdekken hem op dezelfde manier."
+  ],
+  "Continue · Again": [
+    "Weiter · Erneut",
+    "Verder · Opnieuw"
+  ],
+  "HAI Workshop Level 1 — Autumn · 7/11": [
+    "HAI Workshop Level 1 — Herbst · 7/11",
+    "HAI Workshop Level 1 — Herfst · 7/11"
+  ],
+  "Diana · On-site": [
+    "Diana · Vor Ort",
+    "Diana · Ter plaatse"
+  ],
+  "Today's workshop. Here when you need it — the workshop comes first.": [
+    "Der heutige Workshop. Hier, wenn du es brauchst – der Workshop steht an erster Stelle.",
+    "De workshop van vandaag. Hier als je het nodig hebt – de workshop staat voorop."
+  ],
+  "Today": [
+    "Heute",
+    "Vandaag"
+  ],
+  "On-site · in progress": [
+    "Vor Ort · läuft",
+    "Ter plaatse · bezig"
+  ],
+  "11:00 Session block": [
+    "11:00 Uhr Übungseinheit",
+    "11:00 sessieblok"
+  ],
+  "Today's workshop": [
+    "Der heutige Workshop",
+    "De workshop van vandaag"
+  ],
+  "Current schedule · next session below": [
+    "Aktueller Zeitplan · nächste Einheit unten",
+    "Actueel programma · volgende sessie hieronder"
+  ],
+  "Today's schedule. Familiar workshop information continues below.": [
+    "Der heutige Zeitplan. Die vertrauten Workshop-Informationen findest du weiter unten.",
+    "Het programma van vandaag. De vertrouwde workshopinformatie staat verderop."
+  ],
+  "Next session": [
+    "Nächste Einheit",
+    "Volgende sessie"
+  ],
+  "11:00 · Session block": [
+    "11:00 Uhr · Übungseinheit",
+    "11:00 · sessieblok"
+  ],
+  "Main hall": [
+    "Großer Saal",
+    "Grote zaal"
+  ],
+  "Morning circle": [
+    "Morgenkreis",
+    "Ochtendkring"
+  ],
+  "Session block": [
+    "Übungseinheit",
+    "Sessieblok"
+  ],
+  "Lunch": [
+    "Mittagessen",
+    "Lunch"
+  ],
+  "Dining room": [
+    "Speisesaal",
+    "Eetzaal"
+  ],
+  "Afternoon session": [
+    "Nachmittagseinheit",
+    "Middagsessie"
+  ],
+  "Evening gathering": [
+    "Abendrunde",
+    "Avondbijeenkomst"
+  ],
+  "Lounge": [
+    "Aufenthaltsraum",
+    "Lounge"
+  ],
+  "Breakfast 08:00 · Lunch 13:00 · Dinner 18:30 · Tea and water available all day in the lounge": [
+    "Frühstück 08:00 · Mittagessen 13:00 · Abendessen 18:30 · Tee und Wasser ganztägig im Aufenthaltsraum",
+    "Ontbijt 08:00 · lunch 13:00 · avondeten 18:30 · thee en water de hele dag in de lounge"
+  ],
+  "Venue": [
+    "Veranstaltungsort",
+    "Locatie"
+  ],
+  "Seminarhaus Bergblick — main hall upstairs, dining on the ground floor.": [
+    "Seminarhaus Bergblick – großer Saal oben, Speisesaal im Erdgeschoss.",
+    "Seminarhaus Bergblick – grote zaal boven, eetzaal op de begane grond."
+  ],
+  "Emergency": [
+    "Notfall",
+    "Noodgeval"
+  ],
+  "Morgan (organizer on duty) · +49 171 000 0000": [
+    "Morgan (zuständiger Organisator) · +49 171 000 0000",
+    "Morgan (dienstdoende organisator) · +49 171 000 0000"
+  ],
+  "Note": [
+    "Hinweis",
+    "Opmerking"
+  ],
+  "Evening session starts in the lounge, not the main hall.": [
+    "Die Abendeinheit beginnt im Aufenthaltsraum, nicht im großen Saal.",
+    "De avondsessie begint in de lounge, niet in de grote zaal."
+  ],
+  "Continue · Afterwards": [
+    "Weiter · Danach",
+    "Verder · Daarna"
+  ],
+  "HAI Workshop Level 1 — Autumn · 9/11": [
+    "HAI Workshop Level 1 — Herbst · 9/11",
+    "HAI Workshop Level 1 — Herfst · 9/11"
+  ],
+  "Morgan · Same Event": [
+    "Morgan · Derselbe Workshop",
+    "Morgan · Dezelfde workshop"
+  ],
+  "Organize this Event": [
+    "Diesen Workshop organisieren",
+    "Organiseer deze workshop"
+  ],
+  "Continue · Next": [
+    "Weiter · Nächster",
+    "Verder · Volgende"
+  ],
+  "HAI Workshop Level 1 — Autumn · 2/11": [
+    "HAI Workshop Level 1 — Herbst · 2/11",
+    "HAI Workshop Level 1 — Herfst · 2/11"
+  ],
+  "Alex · Register": [
+    "Alex · Anmeldung",
+    "Alex · Inschrijven"
+  ],
+  "Alex registers": [
+    "Alex meldet sich an",
+    "Alex schrijft zich in"
+  ],
+  "Register for HAI Workshop Level 1 — Autumn": [
+    "Anmeldung zum HAI Workshop Level 1 — Herbst",
+    "Inschrijving voor HAI Workshop Level 1 — Herfst"
+  ],
+  "Name, contact, and profile fields reused where possible.": [
+    "Name, Kontakt- und Profilangaben werden möglichst wiederverwendet.",
+    "Naam, contactgegevens en profielvelden worden waar mogelijk hergebruikt."
+  ],
+  "Event options": [
+    "Workshop-Optionen",
+    "Workshopopties"
+  ],
+  "Accommodation, arrival, and event-specific requests.": [
+    "Unterkunft, Ankunft und Workshop-spezifische Wünsche.",
+    "Accommodatie, aankomst en workshopspecifieke wensen."
+  ],
+  "Explicitly accept all required agreements.": [
+    "Alle erforderlichen Vereinbarungen ausdrücklich akzeptieren.",
+    "Accepteer alle verplichte afspraken expliciet."
+  ],
+  "Review & submit": [
+    "Prüfen & absenden",
+    "Controleren & indienen"
+  ],
+  "Check the summary, save as draft, or submit.": [
+    "Zusammenfassung prüfen, Entwurf speichern oder absenden.",
+    "Controleer het overzicht, sla het op als concept of dien het in."
+  ],
+  "Continue · Profile": [
+    "Weiter · Profil",
+    "Verder · Profiel"
+  ],
+  "Organizer announcements · Community Platform": [
+    "Organisator-Mitteilungen · Community Platform",
+    "Mededelingen van organisatoren · Community Platform"
+  ],
+  "Organizer announcements": [
+    "Organisator-Mitteilungen",
+    "Mededelingen van organisatoren"
+  ],
+  "Public project documentation.": [
+    "Öffentliche Projektdokumentation.",
+    "Openbare projectdocumentatie."
+  ],
+  "Goal": [
+    "Ziel",
+    "Doel"
+  ],
+  "Enable organizers to communicate important information to participants in a reliable, transparent and highly visible way.": [
+    "Organisatoren können wichtige Informationen zuverlässig, transparent und gut sichtbar an Teilnehmer übermitteln.",
+    "Organisatoren kunnen belangrijke informatie op een betrouwbare, transparante en goed zichtbare manier met deelnemers delen."
+  ],
+  "Organizer Announcements are distinct from participant conversations and always belong to an Event or Event Series.": [
+    "Organisator-Mitteilungen unterscheiden sich von Gesprächen zwischen Teilnehmern und gehören immer zu einem Workshop oder einer Workshop-Reihe.",
+    "Mededelingen van organisatoren staan los van gesprekken tussen deelnemers en horen altijd bij een workshop of workshopreeks."
+  ],
+  "Scope": [
+    "Umfang",
+    "Reikwijdte"
+  ],
+  "This specification describes announcements sent by organizers.": [
+    "Diese Spezifikation beschreibt Mitteilungen der Organisatoren.",
+    "Deze specificatie beschrijft mededelingen van organisatoren."
+  ],
+  "Participant conversations are covered by separate specifications.": [
+    "Gespräche zwischen Teilnehmern werden separat spezifiziert.",
+    "Gesprekken tussen deelnemers worden apart gespecificeerd."
+  ],
+  "Principles": [
+    "Grundsätze",
+    "Principes"
+  ],
+  "Organizer Announcements should be:": [
+    "Organisator-Mitteilungen sollen sein:",
+    "Mededelingen van organisatoren moeten:"
+  ],
+  "highly visible": [
+    "gut sichtbar",
+    "goed zichtbaar zijn"
+  ],
+  "trustworthy": [
+    "vertrauenswürdig",
+    "betrouwbaar zijn"
+  ],
+  "contextual": [
+    "kontextbezogen",
+    "contextgebonden zijn"
+  ],
+  "searchable": [
+    "durchsuchbar",
+    "doorzoekbaar zijn"
+  ],
+  "persistent": [
+    "dauerhaft verfügbar",
+    "blijvend beschikbaar zijn"
+  ],
+  "Announcements should never disappear in chat conversations.": [
+    "Mitteilungen sollen niemals in Chat-Unterhaltungen verschwinden.",
+    "Mededelingen mogen nooit verdwijnen in chatgesprekken."
+  ],
+  "Audience": [
+    "Empfänger",
+    "Doelgroep"
+  ],
+  "Announcements may target participants based on registration status or other selection criteria.": [
+    "Mitteilungen können sich anhand des Anmeldestatus oder anderer Auswahlkriterien an Teilnehmer richten.",
+    "Mededelingen kunnen op basis van inschrijfstatus of andere selectiecriteria aan deelnemers gericht worden."
+  ],
+  "Examples include:": [
+    "Beispiele:",
+    "Voorbeelden:"
+  ],
+  "all participants": [
+    "alle Teilnehmer",
+    "alle deelnemers"
+  ],
+  "participants with draft registrations": [
+    "Teilnehmer mit Anmeldeentwürfen",
+    "deelnemers met conceptinschrijvingen"
+  ],
+  "participants with submitted registrations": [
+    "Teilnehmer mit eingereichten Anmeldungen",
+    "deelnemers met ingediende inschrijvingen"
+  ],
+  "confirmed participants": [
+    "bestätigte Teilnehmer",
+    "bevestigde deelnemers"
+  ],
+  "participants on the waiting list": [
+    "Teilnehmer auf der Warteliste",
+    "deelnemers op de wachtlijst"
+  ],
+  "organizers": [
+    "Organisatoren",
+    "organisatoren"
+  ],
+  "custom selections": [
+    "individuelle Auswahl",
+    "aangepaste selecties"
+  ],
+  "Examples of custom selections include:": [
+    "Beispiele individueller Auswahl:",
+    "Voorbeelden van aangepaste selecties:"
+  ],
+  "participants arriving on Friday": [
+    "Teilnehmer, die am Freitag ankommen",
+    "deelnemers die vrijdag aankomen"
+  ],
+  "participants staying in a specific accommodation": [
+    "Teilnehmer in einer bestimmten Unterkunft",
+    "deelnemers in een specifieke accommodatie"
+  ],
+  "participants with pending payments": [
+    "Teilnehmer mit offenen Zahlungen",
+    "deelnemers met openstaande betalingen"
+  ],
+  "participants requiring special information": [
+    "Teilnehmer mit besonderem Informationsbedarf",
+    "deelnemers die bijzondere informatie nodig hebben"
+  ],
+  "Visibility": [
+    "Sichtbarkeit",
+    "Zichtbaarheid"
+  ],
+  "Announcements belonging to upcoming Events should receive the highest visibility.": [
+    "Mitteilungen zu bevorstehenden Workshops sollen höchste Sichtbarkeit erhalten.",
+    "Mededelingen over komende workshops moeten de hoogste zichtbaarheid krijgen."
+  ],
+  "Participants should immediately notice new unread announcements.": [
+    "Teilnehmer sollen neue ungelesene Mitteilungen sofort bemerken.",
+    "Deelnemers moeten nieuwe ongelezen mededelingen meteen opmerken."
+  ],
+  "Unread announcements should be clearly distinguishable from previously read announcements.": [
+    "Ungelesene Mitteilungen sollen eindeutig von bereits gelesenen unterscheidbar sein.",
+    "Ongelezen mededelingen moeten duidelijk te onderscheiden zijn van eerder gelezen mededelingen."
+  ],
+  "Important announcements may be pinned until the participant dismisses them or the Event has ended.": [
+    "Wichtige Mitteilungen können angeheftet bleiben, bis der Teilnehmer sie ausblendet oder der Workshop endet.",
+    "Belangrijke mededelingen kunnen vastgezet blijven totdat de deelnemer ze wegklikt of de workshop eindigt."
+  ],
+  "Typical Announcements": [
+    "Typische Mitteilungen",
+    "Typische mededelingen"
+  ],
+  "welcome message": [
+    "Willkommensnachricht",
+    "welkomstbericht"
+  ],
+  "preparation instructions": [
+    "Vorbereitungshinweise",
+    "voorbereidingsinstructies"
+  ],
+  "packing list": [
+    "Packliste",
+    "paklijst"
+  ],
+  "arrival information": [
+    "Anreiseinformationen",
+    "aankomstinformatie"
+  ],
+  "schedule changes": [
+    "Zeitplanänderungen",
+    "wijzigingen in het programma"
+  ],
+  "room assignments": [
+    "Zimmerzuweisungen",
+    "kamertoewijzingen"
+  ],
+  "payment reminders": [
+    "Zahlungserinnerungen",
+    "betalingsherinneringen"
+  ],
+  "last-minute updates": [
+    "kurzfristige Aktualisierungen",
+    "lastminute-updates"
+  ],
+  "Notifications": [
+    "Benachrichtigungen",
+    "Meldingen"
+  ],
+  "Announcements may generate notifications.": [
+    "Mitteilungen können Benachrichtigungen auslösen.",
+    "Mededelingen kunnen meldingen genereren."
+  ],
+  "Notification behavior should be configurable by participants and organizers.": [
+    "Teilnehmer und Organisatoren sollen das Benachrichtigungsverhalten einstellen können.",
+    "Deelnemers en organisatoren moeten meldingen kunnen instellen."
+  ],
+  "History": [
+    "Verlauf",
+    "Geschiedenis"
+  ],
+  "Announcements remain part of the Event history.": [
+    "Mitteilungen bleiben Teil des Workshop-Verlaufs.",
+    "Mededelingen blijven onderdeel van de workshopgeschiedenis."
+  ],
+  "Participants joining an Event later should be able to read previous announcements unless explicitly hidden by organizers.": [
+    "Teilnehmer, die später hinzukommen, sollen frühere Mitteilungen lesen können, sofern die Organisatoren diese nicht ausdrücklich ausblenden.",
+    "Deelnemers die later aansluiten, moeten eerdere mededelingen kunnen lezen tenzij organisatoren ze expliciet verbergen."
+  ],
+  "Future Extensions": [
+    "Künftige Erweiterungen",
+    "Toekomstige uitbreidingen"
+  ],
+  "Possible future extensions include:": [
+    "Mögliche spätere Erweiterungen:",
+    "Mogelijke toekomstige uitbreidingen:"
+  ],
+  "scheduled announcements": [
+    "geplante Mitteilungen",
+    "geplande mededelingen"
+  ],
+  "announcement templates": [
+    "Mitteilungsvorlagen",
+    "sjablonen voor mededelingen"
+  ],
+  "multilingual announcements": [
+    "mehrsprachige Mitteilungen",
+    "meertalige mededelingen"
+  ],
+  "AI-generated summaries": [
+    "KI-generierte Zusammenfassungen",
+    "AI-gegenereerde samenvattingen"
+  ],
+  "read confirmations": [
+    "Lesebestätigungen",
+    "leesbevestigingen"
+  ],
+  "announcement reactions": [
+    "Reaktionen auf Mitteilungen",
+    "reacties op mededelingen"
+  ],
+  "View source in GitHub": [
+    "Original in GitHub ansehen",
+    "Bekijk bron op GitHub"
+  ],
+  "Ask Juno · Community Platform": [
+    "Juno fragen · Community Platform",
+    "Vraag Juno · Community Platform"
+  ],
+  "Ask Juno": [
+    "Juno fragen",
+    "Vraag Juno"
+  ],
+  "Questions and feedback about Community Platform.": [
+    "Fragen und Feedback zu Community Platform.",
+    "Vragen en feedback over Community Platform."
+  ],
+  "Event details · Community Platform": [
+    "Workshop-Details · Community Platform",
+    "Workshopdetails · Community Platform"
+  ],
+  "Present all information a participant needs to decide whether to attend an Event.": [
+    "Alle Informationen bereitstellen, die ein Teilnehmer für die Entscheidung zur Teilnahme benötigt.",
+    "Alle informatie bieden die een deelnemer nodig heeft om over deelname te beslissen."
+  ],
+  "The Event Details page should answer the participant's questions before registration starts.": [
+    "Die Workshop-Detailseite soll Fragen vor Beginn der Anmeldung beantworten.",
+    "De detailpagina van de workshop moet vragen beantwoorden voordat de inschrijving begint."
+  ],
+  "This specification describes the information presented to participants.": [
+    "Diese Spezifikation beschreibt die für Teilnehmer dargestellten Informationen.",
+    "Deze specificatie beschrijft de informatie die deelnemers zien."
+  ],
+  "Creating or editing Events is outside the scope of this specification.": [
+    "Workshops zu erstellen oder zu bearbeiten ist nicht Teil dieser Spezifikation.",
+    "Workshops aanmaken of bewerken valt buiten deze specificatie."
+  ],
+  "The Event Details page should:": [
+    "Die Workshop-Detailseite soll:",
+    "De detailpagina van de workshop moet:"
+  ],
+  "provide all relevant information on a single page": [
+    "alle relevanten Informationen auf einer Seite zeigen",
+    "alle relevante informatie op één pagina tonen"
+  ],
+  "be optimized for mobile devices": [
+    "für mobile Geräte optimiert sein",
+    "voor mobiele apparaten geoptimaliseerd zijn"
+  ],
+  "support different Event Series": [
+    "verschiedene Workshop-Reihen unterstützen",
+    "verschillende workshopreeksen ondersteunen"
+  ],
+  "avoid unnecessary navigation": [
+    "unnötige Navigation vermeiden",
+    "onnodige navigatie vermijden"
+  ],
+  "clearly distinguish required and optional information": [
+    "Pflichtinformationen klar von optionalen Informationen unterscheiden",
+    "verplichte en optionele informatie duidelijk onderscheiden"
+  ],
+  "Basic Information": [
+    "Grundinformationen",
+    "Basisinformatie"
+  ],
+  "Every Event provides at least:": [
+    "Jeder Workshop enthält mindestens:",
+    "Elke workshop bevat ten minste:"
+  ],
+  "title": [
+    "Titel",
+    "titel"
+  ],
+  "Event Series": [
+    "Workshop-Reihe",
+    "workshopreeks"
+  ],
+  "short description": [
+    "Kurzbeschreibung",
+    "korte beschrijving"
+  ],
+  "detailed description": [
+    "ausführliche Beschreibung",
+    "uitgebreide beschrijving"
+  ],
+  "organizer(s)": [
+    "Organisator(en)",
+    "organisator(en)"
+  ],
+  "start and end date": [
+    "Beginn und Ende",
+    "begin- en einddatum"
+  ],
+  "location": [
+    "Ort",
+    "locatie"
+  ],
+  "language": [
+    "Sprache",
+    "taal"
+  ],
+  "Participation": [
+    "Teilnahme",
+    "Deelname"
+  ],
+  "Participants should immediately see:": [
+    "Teilnehmer sollen sofort sehen:",
+    "Deelnemers moeten direct zien:"
+  ],
+  "registration status": [
+    "Anmeldestatus",
+    "inschrijfstatus"
+  ],
+  "registration deadline": [
+    "Anmeldeschluss",
+    "uiterste inschrijfdatum"
+  ],
+  "participation requirements": [
+    "Teilnahmevoraussetzungen",
+    "deelnamevoorwaarden"
+  ],
+  "waiting list information": [
+    "Wartelisteninformationen",
+    "wachtlijstinformatie"
+  ],
+  "registration availability": [
+    "Anmeldemöglichkeit",
+    "beschikbaarheid van inschrijving"
+  ],
+  "The visibility of remaining places is controlled by the Event Series' Capacity Policy.": [
+    "Die Kapazitätsregeln der Workshop-Reihe bestimmen, ob freie Plätze angezeigt werden.",
+    "Het capaciteitsbeleid van de workshopreeks bepaalt of resterende plaatsen zichtbaar zijn."
+  ],
+  "Pricing": [
+    "Preise",
+    "Prijzen"
+  ],
+  "The page presents all pricing information transparently.": [
+    "Die Seite stellt sämtliche Preisinformationen transparent dar.",
+    "De pagina toont alle prijsinformatie transparant."
+  ],
+  "Pricing may consist of multiple components.": [
+    "Preise können aus mehreren Bestandteilen bestehen.",
+    "Prijzen kunnen uit meerdere onderdelen bestaan."
+  ],
+  "participation fee": [
+    "Teilnahmegebühr",
+    "deelnamekosten"
+  ],
+  "accommodation": [
+    "Unterkunft",
+    "accommodatie"
+  ],
+  "meals": [
+    "Mahlzeiten",
+    "maaltijden"
+  ],
+  "association contribution": [
+    "Vereinsbeitrag",
+    "verenigingsbijdrage"
+  ],
+  "optional services": [
+    "optionale Leistungen",
+    "optionele diensten"
+  ],
+  "Pricing rules are specified separately.": [
+    "Preisregeln werden separat spezifiziert.",
+    "Prijsregels worden apart gespecificeerd."
+  ],
+  "If accommodation is offered, the page should describe:": [
+    "Wenn Unterkunft angeboten wird, soll die Seite Folgendes beschreiben:",
+    "Als accommodatie wordt aangeboden, moet de pagina het volgende beschrijven:"
+  ],
+  "accommodation options": [
+    "Unterkunftsmöglichkeiten",
+    "accommodatiemogelijkheden"
+  ],
+  "general pricing": [
+    "allgemeine Preise",
+    "algemene prijzen"
+  ],
+  "special information": [
+    "besondere Hinweise",
+    "bijzondere informatie"
+  ],
+  "assignment process": [
+    "Vergabeverfahren",
+    "toewijzingsproces"
+  ],
+  "Detailed room selection happens during registration.": [
+    "Die detaillierte Zimmerauswahl erfolgt bei der Anmeldung.",
+    "De gedetailleerde kamerkeuze vindt plaats tijdens inschrijving."
+  ],
+  "Participants can review all required agreements before starting registration.": [
+    "Teilnehmer können vor der Anmeldung alle erforderlichen Vereinbarungen einsehen.",
+    "Deelnemers kunnen alle vereiste afspraken vóór inschrijving bekijken."
+  ],
+  "participation agreement": [
+    "Teilnahmevereinbarung",
+    "deelnameovereenkomst"
+  ],
+  "privacy agreement": [
+    "Datenschutzvereinbarung",
+    "privacyovereenkomst"
+  ],
+  "event-specific agreements": [
+    "Workshop-spezifische Vereinbarungen",
+    "workshopspecifieke afspraken"
+  ],
+  "Events may provide downloadable resources.": [
+    "Workshops können Downloads anbieten.",
+    "Workshops kunnen downloadbare materialen aanbieden."
+  ],
+  "flyer": [
+    "Flyer",
+    "flyer"
+  ],
+  "schedule": [
+    "Zeitplan",
+    "programma"
+  ],
+  "directions": [
+    "Anfahrt",
+    "routebeschrijving"
+  ],
+  "preparation material": [
+    "Vorbereitungsmaterial",
+    "voorbereidingsmateriaal"
+  ],
+  "Organizer Information": [
+    "Informationen zu Organisatoren",
+    "Informatie over organisatoren"
+  ],
+  "Participants should easily recognize the responsible organizers.": [
+    "Teilnehmer sollen die verantwortlichen Organisatoren leicht erkennen können.",
+    "Deelnemers moeten de verantwoordelijke organisatoren gemakkelijk kunnen herkennen."
+  ],
+  "Available contact methods may include:": [
+    "Mögliche Kontaktmöglichkeiten:",
+    "Mogelijke contactmethoden:"
+  ],
+  "platform message": [
+    "Plattformnachricht",
+    "bericht via platform"
+  ],
+  "email": [
+    "E-Mail",
+    "e-mail"
+  ],
+  "phone": [
+    "Telefon",
+    "telefoon"
+  ],
+  "Relationship Signals": [
+    "Beziehungsbezogene Hinweise",
+    "Relatiesignalen"
+  ],
+  "Subject to privacy settings and Event Series policies, participants may see relationship signals.": [
+    "Abhängig von Privatsphäre-Einstellungen und Regeln der Workshop-Reihe können Teilnehmer Beziehungsinformationen sehen.",
+    "Afhankelijk van privacyinstellingen en het beleid van de workshopreeks kunnen deelnemers relatiesignalen zien."
+  ],
+  "people you know are attending": [
+    "Menschen, die du kennst, nehmen teil",
+    "mensen die je kent doen mee"
+  ],
+  "people you know are interested": [
+    "Menschen, die du kennst, sind interessiert",
+    "mensen die je kent zijn geïnteresseerd"
+  ],
+  "organizers you already know": [
+    "Organisatoren, die du bereits kennst",
+    "organisatoren die je al kent"
+  ],
+  "you attended previous Events in this Event Series": [
+    "du hast bereits an Workshops dieser Reihe teilgenommen",
+    "je hebt eerdere workshops in deze reeks bijgewoond"
+  ],
+  "The platform should explain why a relationship signal is shown.": [
+    "Die Plattform soll erklären, warum ein solcher Hinweis angezeigt wird.",
+    "Het platform moet uitleggen waarom een relatiesignaal wordt getoond."
+  ],
+  "Typical participant actions include:": [
+    "Typische Teilnehmeraktionen:",
+    "Typische deelnemersacties:"
+  ],
+  "Save as Draft": [
+    "Als Entwurf speichern",
+    "Opslaan als concept"
+  ],
+  "Share Event": [
+    "Workshop teilen",
+    "Workshop delen"
+  ],
+  "Add to Calendar": [
+    "Zum Kalender hinzufügen",
+    "Toevoegen aan agenda"
+  ],
+  "Contact Organizer": [
+    "Organisator kontaktieren",
+    "Contact met organisator"
+  ],
+  "Mobile First": [
+    "Mobile First",
+    "Mobiel eerst"
+  ],
+  "The Event Details page is designed primarily for mobile devices.": [
+    "Die Workshop-Detailseite ist primär für mobile Geräte konzipiert.",
+    "De detailpagina is primair ontworpen voor mobiele apparaten."
+  ],
+  "Important information and primary actions should be visible without excessive scrolling.": [
+    "Wichtige Informationen und Hauptaktionen sollen ohne übermäßiges Scrollen sichtbar sein.",
+    "Belangrijke informatie en primaire acties moeten zonder overmatig scrollen zichtbaar zijn."
+  ],
+  "maps": [
+    "Karten",
+    "kaarten"
+  ],
+  "weather": [
+    "Wetter",
+    "weer"
+  ],
+  "travel planning": [
+    "Reiseplanung",
+    "reisplanning"
+  ],
+  "carpooling": [
+    "Mitfahrgelegenheiten",
+    "carpoolen"
+  ],
+  "personalized recommendations": [
+    "persönliche Empfehlungen",
+    "persoonlijke aanbevelingen"
+  ],
+  "FAQ · Community Platform": [
+    "FAQ · Community Platform",
+    "FAQ · Community Platform"
+  ],
+  "What is Community Platform?": [
+    "Was ist Community Platform?",
+    "Wat is Community Platform?"
+  ],
+  "Community Platform is designed to help people discover, join and stay connected through recurring workshops and events. It brings registration, practical information and communication together in one recognizable place before, during and after a workshop.": [
+    "Community Platform hilft Menschen, wiederkehrende Workshops und Veranstaltungen zu entdecken, daran teilzunehmen und in Verbindung zu bleiben. Anmeldung, praktische Informationen und Kommunikation kommen an einem vertrauten Ort zusammen – vor, während und nach dem Workshop.",
+    "Community Platform helpt mensen terugkerende workshops en evenementen te ontdekken, eraan deel te nemen en in contact te blijven. Inschrijving, praktische informatie en communicatie komen samen op één herkenbare plek vóór, tijdens en na een workshop."
+  ],
+  "Read the project vision": [
+    "Projektvision lesen",
+    "Lees de projectvisie"
+  ],
+  "What problems are we trying to solve?": [
+    "Welche Probleme möchten wir lösen?",
+    "Welke problemen willen we oplossen?"
+  ],
+  "Workshop information scattered across emails, documents and websites: one recognizable Event Home with current information and relevant updates.": [
+    "Workshop-Informationen sind über E-Mails, Dokumente und Websites verstreut: eine vertraute Workshop-Startseite mit aktuellen Informationen und relevanten Änderungen.",
+    "Workshopinformatie verspreid over e-mails, documenten en websites: één herkenbaar workshopoverzicht met actuele informatie en relevante updates."
+  ],
+  "Repeated registration forms and uncertainty about confirmation or payment: reusable profiles and visible registration/payment status.": [
+    "Wiederholte Anmeldeformulare und Unsicherheit über Bestätigung oder Zahlung: wiederverwendbare Profile und sichtbarer Anmelde- und Zahlungsstatus.",
+    "Herhaalde inschrijfformulieren en onzekerheid over bevestiging of betaling: herbruikbare profielen en zichtbare inschrijf- en betalingsstatus."
+  ],
+  "Google Groups and mailing-list participation barriers for people without a Google account: workshop communication within the platform, with optional email notifications and no dependence on a Google account.": [
+    "Teilnahmehürden bei Google Groups und Mailinglisten für Menschen ohne Google-Konto: Workshop-Kommunikation innerhalb der Plattform mit optionalen E-Mail-Benachrichtigungen, ohne Abhängigkeit von einem Google-Konto.",
+    "Drempels bij Google Groups en mailinglijsten voor mensen zonder Google-account: workshopcommunicatie binnen het platform, met optionele e-mailmeldingen zonder afhankelijkheid van een Google-account."
+  ],
+  "Fragmented coordination of local groups, community weekends, rides and member-led gatherings: explore these as future extensions, with consent-based visibility and configurable access.": [
+    "Zersplitterte Koordination von lokalen Gruppen, Community Weekends, Fahrten und Treffen der Mitglieder: als künftige Erweiterungen erkunden, mit freiwilliger Sichtbarkeit und einstellbarem Zugang.",
+    "Versnipperde coördinatie van lokale groepen, Community Weekends, ritten en ontmoetingen: verkennen als toekomstige uitbreidingen, met zichtbaarheid op basis van toestemming en instelbare toegang."
+  ],
+  "Version 1 focuses on registration and organizer announcements. Replacing mailing lists completely, member discussions, carpooling and other community features are future possibilities, not release commitments.": [
+    "Version 1 konzentriert sich auf Anmeldung und Organisator-Mitteilungen. Der vollständige Ersatz von Mailinglisten, Mitgliederdiskussionen, Mitfahrgelegenheiten und andere Community-Funktionen sind künftige Möglichkeiten, keine zugesagten Funktionen.",
+    "Versie 1 richt zich op inschrijving en mededelingen van organisatoren. Mailinglijsten volledig vervangen, discussies tussen leden, carpoolen en andere communityfuncties zijn toekomstige mogelijkheden, geen toezeggingen."
+  ],
+  "Is this an official HAI registration website?": [
+    "Ist dies eine offizielle HAI-Anmeldewebsite?",
+    "Is dit een officiële HAI-inschrijfwebsite?"
+  ],
+  "No. This is a prototype of a separate development project, starting with HAI (Human Awareness Institute) as the first intended community. It does not replace the current HAI website or registration process. The goal is to learn from HAI participants and organizers before any real workshop is supported.": [
+    "Nein. Dies ist der Prototyp eines eigenständigen Entwicklungsprojekts mit HAI (Human Awareness Institute) als erster vorgesehener Community. Er ersetzt weder die aktuelle HAI-Website noch den Anmeldeprozess. Wir wollen von HAI-Teilnehmern und Organisatoren lernen, bevor echte Workshops unterstützt werden.",
+    "Nee. Dit is een prototype van een afzonderlijk ontwikkelproject, met HAI (Human Awareness Institute) als eerste beoogde community. Het vervangt de huidige HAI-website of inschrijfprocedure niet. We willen van HAI-deelnemers en organisatoren leren voordat echte workshops worden ondersteund."
+  ],
+  "Can I register for a real workshop here?": [
+    "Kann ich mich hier für einen echten Workshop anmelden?",
+    "Kan ik me hier voor een echte workshop inschrijven?"
+  ],
+  "No. The public prototype uses fictional demonstration data and simulated workflows. It does not submit a real registration, book a room, charge money or send a confirmation. Please do not enter real personal, payment or sensitive workshop information.": [
+    "Nein. Der öffentliche Prototyp verwendet fiktive Beispieldaten und simulierte Abläufe. Er übermittelt keine echte Anmeldung, bucht kein Zimmer, erhebt kein Geld und versendet keine Bestätigung. Bitte gib keine echten persönlichen Daten, Zahlungsinformationen oder sensiblen Workshop-Informationen ein.",
+    "Nee. Het openbare prototype gebruikt fictieve gegevens en gesimuleerde processen. Het dient geen echte inschrijving in, boekt geen kamer, schrijft geen geld af en verstuurt geen bevestiging. Voer geen echte persoonlijke, betaal- of gevoelige workshopgegevens in."
+  ],
+  "How should I try the prototype?": [
+    "Wie probiere ich den Prototyp aus?",
+    "Hoe probeer ik het prototype uit?"
+  ],
+  "Open the": [
+    "Öffne:",
+    "Open:"
+  ],
+  "prototype homepage": [
+    "Prototyp-Startseite",
+    "startpagina van het prototype"
+  ],
+  "and select": [
+    "und wähle",
+    "en kies"
+  ],
+  ". You can follow the same workshop as a visitor, first-time or returning participant, organizer and administrator. Try it on your phone as well as your computer.": [
+    ". Du kannst denselben Workshop als Besucher, neuer oder wiederkehrender Teilnehmer, Organisator und Administrator erleben. Probiere ihn auf dem Handy und am Computer aus.",
+    ". Je kunt dezelfde workshop volgen als bezoeker, nieuwe of terugkerende deelnemer, organisator en beheerder. Probeer het op je telefoon én op je computer."
+  ],
+  "Read the prototype guide": [
+    "Prototyp-Anleitung lesen",
+    "Lees de prototypehandleiding"
+  ],
+  "What is an Event Home?": [
+    "Was ist eine Workshop-Startseite (Event Home)?",
+    "Wat is een workshopoverzicht (Event Home)?"
+  ],
+  "An Event Home is the consistent information page for one workshop. The same basic structure stays recognizable as your relationship to the workshop changes. Before the event, preparation is emphasized. During the event, practical information is easy to find. Afterwards, the focus can shift toward staying connected. Personal choices and relevant updates are shown alongside the information they concern.": [
+    "Die Workshop-Startseite ist die beständige Informationsseite eines Workshops. Die gleiche Grundstruktur bleibt wiedererkennbar, auch wenn sich deine Beziehung zum Workshop ändert. Vorher steht die Vorbereitung im Vordergrund. Währenddessen sind praktische Informationen leicht zu finden. Danach kann der Fokus auf dem weiteren Kontakt liegen. Persönliche Entscheidungen und relevante Änderungen erscheinen bei den zugehörigen Informationen.",
+    "Een workshopoverzicht is de consistente informatiepagina van één workshop. Dezelfde basisstructuur blijft herkenbaar als je relatie tot de workshop verandert. Vooraf ligt de nadruk op voorbereiding. Tijdens de workshop vind je praktische informatie gemakkelijk. Daarna kan de nadruk verschuiven naar contact houden. Persoonlijke keuzes en relevante wijzigingen staan bij de bijbehorende informatie."
+  ],
+  "Will I need to enter my personal information every time?": [
+    "Muss ich jedes Mal meine persönlichen Daten eingeben?",
+    "Moet ik telkens mijn persoonlijke gegevens invoeren?"
+  ],
+  "The planned application will let you reuse information from your profile and make event-specific choices for each registration. The prototype illustrates this idea but does not yet save a real profile.": [
+    "Die geplante Anwendung soll Informationen aus deinem Profil wiederverwenden und Workshop-spezifische Entscheidungen bei jeder Anmeldung ermöglichen. Der Prototyp zeigt diese Idee, speichert aber noch kein echtes Profil.",
+    "De geplande toepassing laat je informatie uit je profiel hergebruiken en workshopspecifieke keuzes maken bij elke inschrijving. Het prototype toont dit idee, maar slaat nog geen echt profiel op."
+  ],
+  "Will organizers have to abandon their existing tools?": [
+    "Müssen Organisatoren ihre bisherigen Werkzeuge aufgeben?",
+    "Moeten organisatoren hun bestaande hulpmiddelen opgeven?"
+  ],
+  "Not immediately. The first production release aims to support participant registration and organizer management while allowing existing organizer workflows to continue. Organizers will explicitly initiate delivery of registrations to the existing HAI system. The precise integration mechanism still needs to be validated.": [
+    "Nicht sofort. Die erste Produktionsversion soll Anmeldung und Verwaltung unterstützen und gleichzeitig bisherige Abläufe ermöglichen. Organisatoren werden die Übertragung von Anmeldungen an das bestehende HAI-System ausdrücklich auslösen. Der genaue Integrationsmechanismus muss noch geprüft werden.",
+    "Niet meteen. De eerste productierelease wil deelnemersinschrijving en organisatorbeheer ondersteunen terwijl bestaande werkprocessen kunnen doorgaan. Organisatoren starten zelf de overdracht van inschrijvingen naar het bestaande HAI-systeem. Het precieze integratiemechanisme moet nog worden gevalideerd."
+  ],
+  "Is this only for HAI?": [
+    "Ist dies nur für HAI?",
+    "Is dit alleen voor HAI?"
+  ],
+  "No. HAI is the starting point. The longer-term vision includes other recurring event communities, such as Biodanza, meditation groups, retreats and men's circles. Expansion follows the HAI pilot.": [
+    "Nein. HAI ist der Ausgangspunkt. Langfristig sind weitere Gemeinschaften mit wiederkehrenden Veranstaltungen wie Biodanza, Meditationsgruppen, Retreats und Männerkreise vorgesehen. Die Erweiterung folgt nach dem HAI-Pilotprojekt.",
+    "Nee. HAI is het uitgangspunt. De langetermijnvisie omvat andere communities met terugkerende evenementen, zoals Biodanza, meditatiegroepen, retraites en mannencirkels. Uitbreiding volgt na de HAI-pilot."
+  ],
+  "What is planned for the first production release?": [
+    "Was ist für die erste Produktionsversion geplant?",
+    "Wat is gepland voor de eerste productierelease?"
+  ],
+  "Version 1 focuses on a real pilot workshop: event details, registration, reusable profiles, registration and payment status, participation requirements, agreements, organizer announcements, organizer management and delivery to the existing system. Broader discovery, recommendations, messaging and community networking are planned for later exploration.": [
+    "Version 1 konzentriert sich auf einen echten Pilotworkshop: Workshop-Details, Anmeldung, wiederverwendbare Profile, Anmelde- und Zahlungsstatus, Teilnahmevoraussetzungen, Vereinbarungen, Organisator-Mitteilungen, Organisator-Verwaltung und Übertragung ins bestehende System. Umfassendere Suche, Empfehlungen, Nachrichten und Community-Vernetzung werden später untersucht.",
+    "Versie 1 richt zich op een echte pilotworkshop: workshopdetails, inschrijving, herbruikbare profielen, inschrijf- en betalingsstatus, deelnamevoorwaarden, afspraken, mededelingen, organisatorbeheer en overdracht naar het bestaande systeem. Bredere ontdekking, aanbevelingen, berichten en communitynetwerken worden later verkend."
+  ],
+  "Read the Version 1 scope": [
+    "Umfang von Version 1 lesen",
+    "Lees de reikwijdte van versie 1"
+  ],
+  "How will personal information be protected?": [
+    "Wie werden personenbezogene Informationen geschützt?",
+    "Hoe worden persoonlijke gegevens beschermd?"
+  ],
+  "Privacy by design is a core requirement. The production application must provide secure access, appropriate permissions, transparent data handling and tested backups. These protections must be verified before real participant data is processed. The public prototype is for UX validation only, not for storing personal information.": [
+    "Datenschutz durch Technikgestaltung ist eine Kernanforderung. Die Produktionsanwendung muss sicheren Zugang, angemessene Berechtigungen, transparenten Umgang mit Daten und geprüfte Backups bieten. Diese Schutzmaßnahmen müssen vor Verarbeitung echter Teilnehmerdaten überprüft werden. Der öffentliche Prototyp dient nur der UX-Validierung, nicht der Speicherung persönlicher Informationen.",
+    "Privacy by design is een kerneis. De productietoepassing moet veilige toegang, passende rechten, transparante gegevensverwerking en geteste back-ups bieden. Deze bescherming moet vóór verwerking van echte deelnemersgegevens worden gecontroleerd. Het openbare prototype is uitsluitend bedoeld voor UX-validatie, niet voor opslag van persoonlijke informatie."
+  ],
+  "How can I share feedback or suggestions?": [
+    "Wie kann ich Feedback oder Vorschläge teilen?",
+    "Hoe kan ik feedback of voorstellen delen?"
+  ],
+  "feedback portal": [
+    "Feedback-Portal",
+    "feedbackportaal"
+  ],
+  "and select the chat icon at the bottom right to talk to Juno. This is the recommended way to ask a question or share ideas in your own language. Guest chat does not require an account. You can also use Submit feedback without the AI, or browse the": [
+    "und wähle unten rechts das Chat-Symbol, um mit Juno zu sprechen. So kannst du am besten in deiner eigenen Sprache Fragen stellen oder Ideen teilen. Der Gast-Chat benötigt kein Konto. Alternativ kannst du ohne KI direkt Feedback einreichen oder die",
+    "en kies het chatpictogram rechtsonder om met Juno te praten. Dit is de aanbevolen manier om in je eigen taal een vraag te stellen of een idee te delen. Voor gastchat is geen account nodig. Je kunt ook zonder AI rechtstreeks feedback indienen of de"
+  ],
+  "Open Topics list": [
+    "Liste der offenen Punkte",
+    "lijst met openstaande punten"
+  ],
+  ". Honest criticism is especially welcome.": [
+    " ansehen. Ehrliche Kritik ist besonders willkommen.",
+    " bekijken. Eerlijke kritiek is bijzonder welkom."
+  ],
+  "What is the project AI assistant?": [
+    "Was ist der KI-Assistent des Projekts?",
+    "Wat is de AI-assistent van het project?"
+  ],
+  "Juno is UserJot's hosted AI assistant for prototype feedback, not a human HAI representative, Ralph's personal ChatGPT assistant, or a feature of production Version 1. Its answers are based on public project information and may be incorrect. Only project-related questions and feedback are supported. Please do not enter personal or sensitive information, participant details, health or intimate information, financial data, passwords or private communications. English, German and Dutch are supported.": [
+    "Juno ist der von UserJot betriebene KI-Assistent für Prototyp-Feedback, kein menschlicher HAI-Vertreter, nicht Ralphs persönlicher ChatGPT-Assistent und keine Funktion der Produktionsversion 1. Antworten beruhen auf öffentlichen Projektinformationen und können falsch sein. Nur projektbezogene Fragen und Rückmeldungen werden unterstützt. Bitte gib keine persönlichen oder sensiblen Informationen, Teilnehmerdaten, Gesundheits- oder intime Informationen, Finanzdaten, Passwörter oder private Kommunikation ein. Englisch, Deutsch und Niederländisch werden unterstützt.",
+    "Juno is de door UserJot gehoste AI-assistent voor prototypefeedback, geen menselijke HAI-vertegenwoordiger, niet Ralphs persoonlijke ChatGPT-assistent en geen functie van productieversie 1. Antwoorden zijn gebaseerd op openbare projectinformatie en kunnen onjuist zijn. Alleen projectgerelateerde vragen en feedback worden ondersteund. Voer geen persoonlijke of gevoelige informatie, deelnemersgegevens, medische of intieme informatie, financiële gegevens, wachtwoorden of privécommunicatie in. Engels, Duits en Nederlands worden ondersteund."
+  ],
+  "Will my feedback be published with my name?": [
+    "Wird mein Feedback mit meinem Namen veröffentlicht?",
+    "Wordt mijn feedback met mijn naam gepubliceerd?"
+  ],
+  "Juno can prepare an English proposal and ask you to confirm before publishing. Use an optional short chosen alias or initials, not your real name or email address. Guest contributions may appear as Guest. Signed-in accounts may expose their public display name; use guest mode if you prefer not to share it. The topic board is public; do not include sensitive content. A topic is a proposal, not a promise of implementation.": [
+    "Juno kann einen englischen Vorschlag vorbereiten und vor der Veröffentlichung um Bestätigung bitten. Verwende optional ein kurzes Kürzel statt echtem Namen oder E-Mail-Adresse. Gastbeiträge können als Gast erscheinen. Angemeldete Konten können ihren öffentlichen Anzeigenamen zeigen; nutze den Gastmodus, wenn du diesen nicht offenlegen möchtest. Das Themenboard ist öffentlich – teile keine sensiblen Inhalte. Ein Thema ist ein Vorschlag, keine Umsetzungszusage.",
+    "Juno kan een Engels voorstel voorbereiden en vóór publicatie om bevestiging vragen. Gebruik eventueel een korte alias of initialen in plaats van je echte naam of e-mailadres. Gastbijdragen kunnen als Guest verschijnen. Ingelogde accounts kunnen hun openbare weergavenaam tonen; gebruik gastmodus als je die niet wilt delen. Het onderwerpenbord is openbaar; deel geen gevoelige inhoud. Een onderwerp is een voorstel, geen implementatiebelofte."
+  ],
+  "Can other visitors read my original questions?": [
+    "Können andere Besucher meine ursprünglichen Fragen lesen?",
+    "Kunnen andere bezoekers mijn oorspronkelijke vragen lezen?"
+  ],
+  "The public feedback board shows published topics and comments, not private chat conversations. The project administrator may review conversations in UserJot. Do not enter sensitive information. The project's documentation is stored in Git; live feedback is hosted by UserJot and is not automatically synchronized into Git.": [
+    "Das öffentliche Feedback-Board zeigt veröffentlichte Themen und Kommentare, keine privaten Chat-Verläufe. Der Projektadministrator kann Unterhaltungen in UserJot einsehen. Gib keine sensiblen Informationen ein. Die Projektdokumentation liegt in Git; Live-Feedback wird bei UserJot gehostet und nicht automatisch mit Git synchronisiert.",
+    "Het openbare feedbackbord toont gepubliceerde onderwerpen en opmerkingen, geen privéchatgesprekken. De projectbeheerder kan gesprekken in UserJot bekijken. Voer geen gevoelige informatie in. De projectdocumentatie staat in Git; livefeedback wordt gehost bij UserJot en niet automatisch naar Git gesynchroniseerd."
+  ],
+  "When will the platform be available for real workshops?": [
+    "Wann ist die Plattform für echte Workshops verfügbar?",
+    "Wanneer is het platform beschikbaar voor echte workshops?"
+  ],
+  "There is no committed release date. The next step is user validation of the prototype, followed by implementation and a controlled pilot.": [
+    "Es gibt keinen zugesagten Veröffentlichungstermin. Als Nächstes folgen Nutzertests am Prototyp, dann die Implementierung und ein kontrolliertes Pilotprojekt.",
+    "Er is geen toegezegde releasedatum. De volgende stap is gebruikersvalidatie van het prototype, gevolgd door implementatie en een gecontroleerde pilot."
+  ],
+  "Project documentation · Community Platform": [
+    "Projektdokumentation · Community Platform",
+    "Projectdocumentatie · Community Platform"
+  ],
+  "Learn what the prototype shows and where the project is heading.": [
+    "Erfahre, was der Prototyp zeigt und wohin sich das Projekt entwickelt.",
+    "Lees wat het prototype toont en welke richting het project opgaat."
+  ],
+  "Vision": [
+    "Vision",
+    "Visie"
+  ],
+  "Prototype guide": [
+    "Prototyp-Anleitung",
+    "Prototypehandleiding"
+  ],
+  "Version 1 scope": [
+    "Umfang von Version 1",
+    "Reikwijdte van versie 1"
+  ],
+  "Registration workflow": [
+    "Anmeldeablauf",
+    "Inschrijfproces"
+  ],
+  "Reusable profiles": [
+    "Wiederverwendbare Profile",
+    "Herbruikbare profielen"
+  ],
+  "About this prototype and feedback": [
+    "Über diesen Prototyp und Feedback",
+    "Over dit prototype en feedback"
+  ],
+  "— see questions and proposals raised by reviewers.": [
+    "– Fragen und Vorschläge der Tester ansehen.",
+    "– bekijk vragen en voorstellen van reviewers."
+  ],
+  "— ask in your own language or share a suggestion.": [
+    "– stelle Fragen in deiner eigenen Sprache oder teile einen Vorschlag.",
+    "– stel vragen in je eigen taal of deel een voorstel."
+  ],
+  "Open Topics · Community Platform": [
+    "Offene Punkte · Community Platform",
+    "Openstaande punten · Community Platform"
+  ],
+  "Questions and proposals from prototype reviewers.": [
+    "Fragen und Vorschläge von Prototyp-Testern.",
+    "Vragen en voorstellen van prototypebeoordelaars."
+  ],
+  "Visit the live": [
+    "Besuche das aktuelle",
+    "Bezoek het actuele"
+  ],
+  "Open Topics board": [
+    "Board für offene Punkte",
+    "bord met openstaande punten"
+  ],
+  "for published suggestions, usability observations, defects and discussion. The board is the source of truth for live feedback during prototype validation. UserJot hosts topics, votes, comments and their status. The project owner reviews and prioritizes them. An entry is not a commitment to implementation.": [
+    "für veröffentlichte Vorschläge, Beobachtungen zur Bedienung, Fehler und Diskussionen. Das Board ist die maßgebliche Quelle für Live-Feedback während der Prototyp-Validierung. UserJot verwaltet Themen, Stimmen, Kommentare und Status. Der Projekteigentümer prüft und priorisiert sie. Ein Eintrag ist keine Umsetzungszusage.",
+    "voor gepubliceerde voorstellen, gebruikservaringen, problemen en discussies. Het bord is de bron van waarheid voor livefeedback tijdens prototypevalidatie. UserJot beheert onderwerpen, stemmen, opmerkingen en status. De projecteigenaar beoordeelt en prioriteert ze. Een vermelding is geen implementatiebelofte."
+  ],
+  "Talk to Juno via the chat icon at the bottom right of the": [
+    "Sprich mit Juno über das Chat-Symbol unten rechts im",
+    "Praat met Juno via het chatpictogram rechtsonder in het"
+  ],
+  ", or submit feedback directly. Guest chat does not require an account. Confirm sanitized proposals before publication, and use optional initials or an alias instead of a real name or email address. Do not publish private or sensitive information.": [
+    " oder reiche Feedback direkt ein. Der Gast-Chat benötigt kein Konto. Bestätige bereinigte Vorschläge vor Veröffentlichung; verwende optional Initialen oder einen Kurznamen statt echtem Namen oder E-Mail-Adresse. Veröffentliche keine privaten oder sensiblen Informationen.",
+    " of dien feedback rechtstreeks in. Gastchat vereist geen account. Bevestig opgeschoonde voorstellen vóór publicatie en gebruik eventueel initialen of een alias in plaats van een echte naam of e-mailadres. Publiceer geen privé- of gevoelige informatie."
+  ],
+  "Initial discussion topics (2026-12-24)": [
+    "Erste Diskussionsthemen (24.12.2026)",
+    "Eerste discussieonderwerpen (24-12-2026)"
+  ],
+  "Organize carpooling for workshops": [
+    "Organize carpooling for workshops",
+    "Organize carpooling for workshops"
+  ],
+  "— includes a visual future concept.": [
+    "– mit einem visuellen Konzept für die Zukunft.",
+    "– bevat een visueel toekomstconcept."
+  ],
+  "Regional Locals and Community Weekends": [
+    "Regional Locals and Community Weekends",
+    "Regional Locals and Community Weekends"
+  ],
+  "Consent-based community member directory": [
+    "Consent-based community member directory",
+    "Consent-based community member directory"
+  ],
+  "Organize member-led meetups and activities": [
+    "Organize member-led meetups and activities",
+    "Organize member-led meetups and activities"
+  ],
+  "Private interest groups and discussions": [
+    "Private interest groups and discussions",
+    "Private interest groups and discussions"
+  ],
+  "Workshop communication beyond Google Groups": [
+    "Workshop communication beyond Google Groups",
+    "Workshop communication beyond Google Groups"
+  ],
+  "Legacy HAI Integration or Replacement": [
+    "Legacy HAI Integration or Replacement",
+    "Legacy HAI Integration or Replacement"
+  ],
+  "— open technical decision: incremental coexistence and delivery to the legacy system versus verified full replacement. Assess system reliability, required organizer workflows, data migration, security, pilot and rollback. No decision or scope change yet.": [
+    "– offene technische Entscheidung: graduelle Koexistenz und Datenübertragung zum Altsystem oder überprüfter vollständiger Ersatz. Systemzuverlässigkeit, notwendige Organisator-Abläufe, Datenmigration, Sicherheit, Pilot und Rückfalloption bewerten. Noch keine Entscheidung oder Umfangsänderung.",
+    "– open technische beslissing: geleidelijke samenwerking en overdracht naar het oude systeem of gecontroleerde volledige vervanging. Beoordeel betrouwbaarheid, vereiste organisatorprocessen, gegevensmigratie, veiligheid, pilot en terugvaloptie. Nog geen besluit of wijziging van de reikwijdte."
+  ],
+  "Secure, Accessible Community Onboarding": [
+    "Secure, Accessible Community Onboarding",
+    "Secure, Accessible Community Onboarding"
+  ],
+  "— discuss invitations using existing email lists with permission and data-protection review, initial account activation, membership verification, account recovery, and stronger authentication for privileged roles versus ordinary members. No approval to invite members or adopt a particular authentication policy yet.": [
+    "– Einladungen über bestehende E-Mail-Listen mit Zustimmung und Datenschutzprüfung, erstmalige Kontoaktivierung, Mitgliedschaftsprüfung, Kontowiederherstellung und stärkere Authentifizierung für privilegierte Rollen gegenüber normalen Mitgliedern diskutieren. Noch keine Genehmigung, Mitglieder einzuladen oder eine bestimmte Authentifizierungsregel einzuführen.",
+    "– bespreek uitnodigingen met bestaande e-maillijsten met toestemming en privacytoetsing, eerste accountactivatie, lidmaatschapsverificatie, accountherstel en sterkere authenticatie voor rollen met extra rechten tegenover gewone leden. Nog geen toestemming om leden uit te nodigen of een bepaald authenticatiebeleid te kiezen."
+  ],
+  "Technology, Privacy and Governance Transparency": [
+    "Technology, Privacy and Governance Transparency",
+    "Technology, Privacy and Governance Transparency"
+  ],
+  "— member-facing disclosure of software, service providers, hosting locations, ownership, administrator access, data purposes and retention, security and recovery measures, AI processing, and operational continuity. Propose a plain-language transparency page before production data is collected; production decisions and security verification remain open.": [
+    "– Offenlegung von Software, Dienstleistern, Hosting-Standorten, Eigentümerschaft, Administratorzugriff, Datenzwecken und Aufbewahrung, Sicherheits- und Wiederherstellungsmaßnahmen, KI-Verarbeitung und Betriebskontinuität gegenüber Mitgliedern. Leicht verständliche Transparenzseite vor Erhebung von Produktionsdaten vorschlagen; Produktionsentscheidungen und Sicherheitsprüfung bleiben offen.",
+    "– transparante informatie voor leden over software, dienstverleners, hostinglocaties, eigendom, beheerderstoegang, gegevensdoelen en bewaartermijnen, beveiliging en herstel, AI-verwerking en operationele continuïteit. Stel een begrijpelijke transparantiepagina voor voordat productiegegevens worden verzameld; productiebesluiten en veiligheidsverificatie blijven open."
+  ],
+  "Confidential Post-Workshop Feedback": [
+    "Confidential Post-Workshop Feedback",
+    "Confidential Post-Workshop Feedback"
+  ],
+  "— optional event-specific post-workshop questionnaires, visible completion status, templates, confidential access and retention, aggregate reports and possible privacy-preserving AI-assisted summaries. Future feature proposal, not a Version 1 commitment.": [
+    "– optionale Workshop-spezifische Fragebögen nach dem Workshop, sichtbarer Bearbeitungsstatus, Vorlagen, vertraulicher Zugang und Aufbewahrung, aggregierte Berichte und mögliche datenschutzfreundliche KI-Zusammenfassungen. Künftiger Funktionsvorschlag, keine Zusage für Version 1.",
+    "– optionele workshopspecifieke vragenlijsten na afloop, zichtbare voltooiingsstatus, sjablonen, vertrouwelijke toegang en bewaartermijnen, geaggregeerde rapporten en mogelijke privacyvriendelijke AI-samenvattingen. Toekomstig functievoorstel, geen toezegging voor versie 1."
+  ],
+  "The initial list is a Git checkpoint, not a live mirror. No automatic import of new posts, votes, comments or private conversations exists. Public, relevant feedback can be consolidated into Git on the project owner's explicit request; private chats and personal data are not included. Design decisions belong in the relevant specifications and decision records after review. Version 1 scope remains unchanged.": [
+    "Die Anfangsliste ist ein Git-Zwischenstand, kein Live-Abbild. Neue Beiträge, Stimmen, Kommentare und private Unterhaltungen werden nicht automatisch importiert. Öffentliches, relevantes Feedback kann auf ausdrücklichen Wunsch des Projekteigentümers in Git zusammengeführt werden; private Chats und personenbezogene Daten bleiben ausgeschlossen. Designentscheidungen gehören nach Prüfung in die entsprechenden Spezifikationen und Entscheidungsprotokolle. Der Umfang von Version 1 bleibt unverändert.",
+    "De initiële lijst is een Git-checkpoint, geen livekopie. Nieuwe berichten, stemmen, opmerkingen en privégesprekken worden niet automatisch geïmporteerd. Openbare relevante feedback kan op uitdrukkelijk verzoek van de projecteigenaar in Git worden samengevoegd; privéchats en persoonlijke gegevens blijven buiten beschouwing. Ontwerpbeslissingen horen na beoordeling in de betreffende specificaties en beslisdocumenten. De reikwijdte van versie 1 blijft ongewijzigd."
+  ],
+  "Reusable profiles · Community Platform": [
+    "Wiederverwendbare Profile · Community Platform",
+    "Herbruikbare profielen · Community Platform"
+  ],
+  "Maintain a single, reusable participant profile across all Event Series.": [
+    "Ein einziges, wiederverwendbares Teilnehmerprofil für alle Workshop-Reihen pflegen.",
+    "Eén herbruikbaar deelnemersprofiel onderhouden voor alle workshopreeksen."
+  ],
+  "Participants should enter long-lived personal information only once.": [
+    "Teilnehmer sollen langfristig gültige persönliche Informationen nur einmal eingeben.",
+    "Deelnemers hoeven langdurig geldige persoonlijke informatie slechts eenmaal in te voeren."
+  ],
+  "The profile serves as the default source of information for future registrations.": [
+    "Das Profil dient als Standardinformationsquelle für künftige Anmeldungen.",
+    "Het profiel dient als standaardbron van informatie voor toekomstige inschrijvingen."
+  ],
+  "The participant profile stores information that is expected to remain valid across multiple registrations.": [
+    "Das Teilnehmerprofil speichert Informationen, die voraussichtlich über mehrere Anmeldungen hinweg gültig bleiben.",
+    "Het deelnemersprofiel bewaart informatie die naar verwachting voor meerdere inschrijvingen geldig blijft."
+  ],
+  "Event-specific information belongs to the Registration.": [
+    "Workshop-spezifische Informationen gehören zur Anmeldung.",
+    "Workshopspecifieke informatie hoort bij de inschrijving."
+  ],
+  "Each participant has exactly one profile.": [
+    "Jeder Teilnehmer hat genau ein Profil.",
+    "Elke deelnemer heeft precies één profiel."
+  ],
+  "The same profile is used across all Event Series and communities.": [
+    "Das gleiche Profil wird für alle Workshop-Reihen und Communities verwendet.",
+    "Hetzelfde profiel wordt voor alle workshopreeksen en communities gebruikt."
+  ],
+  "Profile Information": [
+    "Profilinformationen",
+    "Profielinformatie"
+  ],
+  "preferred name": [
+    "bevorzugter Name",
+    "roepnaam"
+  ],
+  "legal name": [
+    "offizieller Name",
+    "officiële naam"
+  ],
+  "email address": [
+    "E-Mail-Adresse",
+    "e-mailadres"
+  ],
+  "phone number": [
+    "Telefonnummer",
+    "telefoonnummer"
+  ],
+  "emergency contact": [
+    "Notfallkontakt",
+    "noodcontact"
+  ],
+  "home location": [
+    "Wohnort",
+    "woonplaats"
+  ],
+  "dietary preferences": [
+    "Ernährungswünsche",
+    "dieetwensen"
+  ],
+  "accessibility requirements": [
+    "Anforderungen an Barrierefreiheit",
+    "toegankelijkheidsbehoeften"
+  ],
+  "spoken languages": [
+    "gesprochene Sprachen",
+    "gesproken talen"
+  ],
+  "Additional profile fields may be introduced by individual Event Series.": [
+    "Einzelne Workshop-Reihen können zusätzliche Profilfelder einführen.",
+    "Afzonderlijke workshopreeksen kunnen extra profielvelden introduceren."
+  ],
+  "Profile Integration": [
+    "Profilintegration",
+    "Profielintegratie"
+  ],
+  "Whenever possible, registrations reuse information from the participant profile.": [
+    "Anmeldungen verwenden nach Möglichkeit Informationen aus dem Teilnehmerprofil wieder.",
+    "Inschrijvingen hergebruiken waar mogelijk informatie uit het deelnemersprofiel."
+  ],
+  "Participants may override profile values for a specific Registration.": [
+    "Teilnehmer können Profilangaben für eine konkrete Anmeldung überschreiben.",
+    "Deelnemers kunnen profielwaarden voor een specifieke inschrijving aanpassen."
+  ],
+  "The platform may suggest updating the participant profile when registration-specific information differs from the stored profile.": [
+    "Die Plattform kann eine Profilaktualisierung vorschlagen, wenn die an Anmeldung gebundenen Angaben vom gespeicherten Profil abweichen.",
+    "Het platform kan voorstellen om het deelnemersprofiel bij te werken als inschrijfspecifieke informatie afwijkt van het opgeslagen profiel."
+  ],
+  "Privacy": [
+    "Privatsphäre",
+    "Privacy"
+  ],
+  "Participants control the visibility of their profile.": [
+    "Teilnehmer bestimmen die Sichtbarkeit ihres Profils.",
+    "Deelnemers bepalen de zichtbaarheid van hun profiel."
+  ],
+  "Visibility may depend on:": [
+    "Die Sichtbarkeit kann abhängen von:",
+    "Zichtbaarheid kan afhangen van:"
+  ],
+  "participant privacy preferences": [
+    "Privatsphäre-Einstellungen der Teilnehmer",
+    "privacyvoorkeuren van deelnemers"
+  ],
+  "Event Series policies": [
+    "Regeln der Workshop-Reihe",
+    "beleid van de workshopreeks"
+  ],
+  "shared participation in Events": [
+    "gemeinsamer Workshop-Teilnahme",
+    "gedeelde deelname aan workshops"
+  ],
+  "Profile Updates": [
+    "Profilaktualisierungen",
+    "Profielupdates"
+  ],
+  "Participants may update their profile at any time.": [
+    "Teilnehmer können ihr Profil jederzeit aktualisieren.",
+    "Deelnemers kunnen hun profiel op elk moment bijwerken."
+  ],
+  "Changes automatically become available for future registrations.": [
+    "Änderungen stehen automatisch für zukünftige Anmeldungen zur Verfügung.",
+    "Wijzigingen zijn automatisch beschikbaar voor toekomstige inschrijvingen."
+  ],
+  "Existing registrations are not modified automatically.": [
+    "Bestehende Anmeldungen werden nicht automatisch verändert.",
+    "Bestaande inschrijvingen worden niet automatisch gewijzigd."
+  ],
+  "profile completion indicator": [
+    "Anzeige der Profilvollständigkeit",
+    "indicator voor profielvolledigheid"
+  ],
+  "interests": [
+    "Interessen",
+    "interesses"
+  ],
+  "certifications": [
+    "Zertifikate",
+    "certificaten"
+  ],
+  "profile verification": [
+    "Profilverifizierung",
+    "profielverificatie"
+  ],
+  "profile history": [
+    "Profilverlauf",
+    "profielgeschiedenis"
+  ],
+  "profile import and export": [
+    "Profilimport und -export",
+    "profielimport en -export"
+  ],
+  "Prototype guide · Community Platform": [
+    "Prototyp-Anleitung · Community Platform",
+    "Prototypehandleiding · Community Platform"
+  ],
+  "Welcome": [
+    "Willkommen",
+    "Welkom"
+  ],
+  "This interactive prototype lets people experience how Community Platform supports a workshop — before, during, and after.": [
+    "Mit diesem interaktiven Prototyp lässt sich erleben, wie Community Platform einen Workshop unterstützt – davor, währenddessen und danach.",
+    "Met dit interactieve prototype kun je ervaren hoe Community Platform een workshop ondersteunt – ervoor, tijdens en erna."
+  ],
+  "It is": [
+    "Es ist",
+    "Het is"
+  ],
+  "not": [
+    "kein",
+    "geen"
+  ],
+  "a finished application. It exists for concept validation.": [
+    "fertiges Programm. Es dient der Konzeptvalidierung.",
+    "voltooide toepassing. Het dient om het concept te toetsen."
+  ],
+  "Public URL (user validation):": [
+    "Öffentliche URL (Nutzertests):",
+    "Openbare URL (gebruikerstests):"
+  ],
+  "About & feedback:": [
+    "Über den Prototyp & Feedback:",
+    "Over het prototype & feedback:"
+  ],
+  "Local HumHub module (maintainers): http://hai-platform.local/prototype": [
+    "Lokales HumHub-Modul (für Entwickler): http://hai-platform.local/prototype",
+    "Lokale HumHub-module (voor beheerders): http://hai-platform.local/prototype"
+  ],
+  "Open the public URL (or local Prototype Home).": [
+    "Öffne die öffentliche URL (oder lokale Prototyp-Startseite).",
+    "Open de openbare URL (of de lokale startpagina van het prototype)."
+  ],
+  "Optionally read": [
+    "Optional lies",
+    "Lees eventueel"
+  ],
+  "Choose": [
+    "Wähle",
+    "Kies"
+  ],
+  "Follow one Event — HAI Workshop Level 1 — Autumn — through discovery,": [
+    "Begleite einen Workshop – HAI Workshop Level 1 — Herbst – vom Entdecken über",
+    "Volg één workshop – HAI Workshop Level 1 — Herfst – via ontdekken,"
+  ],
+  "registration, profile reuse, Prepare, On-site, Afterwards, organizer, and the cycle again.": [
+    "Anmeldung, Profilwiederverwendung, Vorbereitung, Vor Ort, Danach, Organisation bis hin zum neuen Zyklus.",
+    "inschrijving, profielhergebruik, voorbereiden, ter plaatse, daarna, organisatie en de nieuwe cyclus."
+  ],
+  "Optional:": [
+    "Optional:",
+    "Optioneel:"
+  ],
+  "(Visitor / Alex / Morgan).": [
+    "(Besucher / Alex / Morgan).",
+    "(Bezoeker / Alex / Morgan)."
+  ],
+  "Facilitators: DEMO-GUIDE.md · Validation: ../user-validation/ · Reviewer handout: ../user-validation/prototype-information.md": [
+    "Workshop-Leitung: DEMO-GUIDE.md · Validierung: ../user-validation/ · Tester-Handout: ../user-validation/prototype-information.md",
+    "Begeleiders: DEMO-GUIDE.md · Validatie: ../user-validation/ · Hand-out voor reviewers: ../user-validation/prototype-information.md"
+  ],
+  "Canonical Event Page": [
+    "Einheitliche Workshop-Seite",
+    "Consistente workshoppagina"
+  ],
+  "Hero → Status → What’s important now → Event information → Practical information (incl. Meals) → Downloads → People → Related workshops → Actions": [
+    "Kopfbereich → Status → Was jetzt wichtig ist → Workshop-Informationen → Praktische Informationen (inkl. Verpflegung) → Downloads → Personen → Weitere Workshops → Aktionen",
+    "Kopgedeelte → Status → Wat nu belangrijk is → Workshopinformatie → Praktische informatie (incl. maaltijden) → Downloads → Personen → Verwante workshops → Acties"
+  ],
+  "Focus changes by relationship and lifecycle. Section names stay stable.": [
+    "Der Fokus ändert sich nach Beziehung und Phase. Abschnittsnamen bleiben stabil.",
+    "De focus verandert per relatie en fase. Namen van onderdelen blijven gelijk."
+  ],
+  "Personalized sections show": [
+    "Personalisierte Abschnitte zeigen zuerst",
+    "Gepersonaliseerde onderdelen tonen eerst"
+  ],
+  "Your": [
+    "deinen",
+    "je"
+  ],
+  "status first, then workshop information, then Event-only": [
+    "Status, dann Workshop-Informationen und abschließend allgemeine",
+    "status, vervolgens workshopinformatie en daarna alleen workshopgebonden"
+  ],
+  "Updated · …": [
+    "Aktualisiert · …",
+    "Bijgewerkt · …"
+  ],
+  "annotations when the workshop itself changed.": [
+    "Hinweise, wenn sich der Workshop selbst geändert hat.",
+    "annotaties als de workshop zelf gewijzigd is."
+  ],
+  "Principles (felt, not lectured)": [
+    "Grundsätze (erleben statt erklären)",
+    "Principes (ervaren, niet uitleggen)"
+  ],
+  "Every Event has a Home": [
+    "Jeder Workshop hat eine Startseite",
+    "Elke workshop heeft een overzicht"
+  ],
+  "One Event Page · Adaptive focus": [
+    "Eine Workshop-Seite · angepasster Fokus",
+    "Eén workshoppagina · aangepaste focus"
+  ],
+  "Recognize, don't relearn · Focus, not page changes": [
+    "Wiedererkennen statt neu lernen · Fokus statt Seitenwechsel",
+    "Herkennen in plaats van opnieuw leren · focus in plaats van paginawisseling"
+  ],
+  "The Event remembers personal participation": [
+    "Der Workshop erinnert sich an die persönliche Teilnahme",
+    "De workshop onthoudt persoonlijke deelname"
+  ],
+  "The Event changes · the participant progresses": [
+    "Der Workshop verändert sich · der Teilnehmer entwickelt sich weiter",
+    "De workshop verandert · de deelnemer gaat verder"
+  ],
+  "Enter once · Respect attention": [
+    "Einmal eingeben · Aufmerksamkeit respektieren",
+    "Eén keer invoeren · respecteer aandacht"
+  ],
+  "Product Decision Records": [
+    "Produktentscheidungsprotokolle",
+    "Productbeslisdocumenten"
+  ],
+  "Technology": [
+    "Technologie",
+    "Technologie"
+  ],
+  "Source:": [
+    "Quelle:",
+    "Bron:"
+  ],
+  "HumHub module": [
+    "HumHub-Modul",
+    "HumHub-module"
+  ],
+  "modules/prototype/": [
+    "modules/prototype/",
+    "modules/prototype/"
+  ],
+  "Published:": [
+    "Veröffentlicht:",
+    "Gepubliceerd:"
+  ],
+  "static HTML in": [
+    "statisches HTML in",
+    "statische HTML in"
+  ],
+  "static/": [
+    "static/",
+    "static/"
+  ],
+  "(GitHub Pages)": [
+    "(GitHub Pages)",
+    "(GitHub Pages)"
+  ],
+  "Export:": [
+    "Export:",
+    "Export:"
+  ],
+  "node tools/static-export/export-prototype.cjs": [
+    "node tools/static-export/export-prototype.cjs",
+    "node tools/static-export/export-prototype.cjs"
+  ],
+  "Deploy: ../deployment/github-pages.md": [
+    "Deploy: ../deployment/github-pages.md",
+    "Deploy: ../deployment/github-pages.md"
+  ],
+  "Out of scope": [
+    "Nicht im Umfang",
+    "Buiten de reikwijdte"
+  ],
+  "Authentication, persistence, messaging, payments, full admin backends.": [
+    "Authentifizierung, dauerhafte Speicherung, Nachrichten, Zahlungen und vollständige Verwaltungs-Backends.",
+    "Authenticatie, permanente opslag, berichten, betalingen en volledige beheerbackends."
+  ],
+  "Registration workflow · Community Platform": [
+    "Anmeldeablauf · Community Platform",
+    "Inschrijfproces · Community Platform"
+  ],
+  "Allow a participant to register for an existing Event.": [
+    "Einem Teilnehmer die Anmeldung zu einem bestehenden Workshop ermöglichen.",
+    "Een deelnemer in staat stellen zich in te schrijven voor een bestaande workshop."
+  ],
+  "The workflow should be simple for participants while collecting all information required by organizers.": [
+    "Der Ablauf soll für Teilnehmer einfach sein und zugleich alle von Organisatoren benötigten Informationen erfassen.",
+    "Het proces moet eenvoudig zijn voor deelnemers en tegelijkertijd alle informatie verzamelen die organisatoren nodig hebben."
+  ],
+  "The workflow serves as the foundation for the migration from the current HAI registration system.": [
+    "Der Ablauf bildet die Grundlage für die Migration vom aktuellen HAI-Anmeldesystem.",
+    "Het proces vormt de basis voor de migratie van het huidige HAI-inschrijfsysteem."
+  ],
+  "This specification assumes that:": [
+    "Diese Spezifikation setzt voraus, dass:",
+    "Deze specificatie gaat ervan uit dat:"
+  ],
+  "the Event already exists,": [
+    "der Workshop bereits existiert,",
+    "de workshop al bestaat,"
+  ],
+  "the Event Series already exists,": [
+    "die Workshop-Reihe bereits existiert,",
+    "de workshopreeks al bestaat,"
+  ],
+  "the participant has found the Event,": [
+    "der Teilnehmer den Workshop gefunden hat,",
+    "de deelnemer de workshop heeft gevonden,"
+  ],
+  "authentication already works.": [
+    "die Authentifizierung bereits funktioniert.",
+    "authenticatie al werkt."
+  ],
+  "Creating Events is outside the scope of this specification.": [
+    "Die Erstellung von Workshops ist nicht Gegenstand dieser Spezifikation.",
+    "Workshops aanmaken valt buiten deze specificatie."
+  ],
+  "Actors": [
+    "Akteure",
+    "Actoren"
+  ],
+  "Participant": [
+    "Teilnehmer",
+    "Deelnemer"
+  ],
+  "Workflow": [
+    "Ablauf",
+    "Proces"
+  ],
+  "1. Open Registration": [
+    "1. Anmeldung öffnen",
+    "1. Inschrijving openen"
+  ],
+  "The participant opens the registration page for an Event.": [
+    "Der Teilnehmer öffnet die Anmeldeseite eines Workshops.",
+    "De deelnemer opent de inschrijfpagina van een workshop."
+  ],
+  "The page displays all information required before registration.": [
+    "Die Seite zeigt alle vor der Anmeldung erforderlichen Informationen.",
+    "De pagina toont alle informatie die vóór inschrijving nodig is."
+  ],
+  "2. Enter Registration Data": [
+    "2. Anmeldedaten eingeben",
+    "2. Inschrijfgegevens invoeren"
+  ],
+  "The participant provides all information required for the registration.": [
+    "Der Teilnehmer gibt alle für die Anmeldung erforderlichen Informationen an.",
+    "De deelnemer verstrekt alle informatie die nodig is voor de inschrijving."
+  ],
+  "Whenever possible, fields are pre-filled from the participant's profile.": [
+    "Felder werden nach Möglichkeit aus dem Teilnehmerprofil vorausgefüllt.",
+    "Velden worden waar mogelijk vooraf ingevuld vanuit het deelnemersprofiel."
+  ],
+  "contact information": [
+    "Kontaktinformationen",
+    "contactinformatie"
+  ],
+  "accommodation preferences": [
+    "Unterkunftswünsche",
+    "accommodatievoorkeuren"
+  ],
+  "special requests": [
+    "besondere Wünsche",
+    "bijzondere verzoeken"
+  ],
+  "3. Accept Agreements": [
+    "3. Vereinbarungen akzeptieren",
+    "3. Afspraken accepteren"
+  ],
+  "The participant explicitly accepts all required agreements.": [
+    "Der Teilnehmer akzeptiert ausdrücklich alle erforderlichen Vereinbarungen.",
+    "De deelnemer accepteert expliciet alle vereiste afspraken."
+  ],
+  "Registration cannot be completed until all mandatory agreements have been accepted.": [
+    "Die Anmeldung kann erst nach Zustimmung zu allen verpflichtenden Vereinbarungen abgeschlossen werden.",
+    "De inschrijving kan pas worden voltooid als alle verplichte afspraken zijn geaccepteerd."
+  ],
+  "4. Submit Registration": [
+    "4. Anmeldung absenden",
+    "4. Inschrijving indienen"
+  ],
+  "The platform validates the entered data.": [
+    "Die Plattform überprüft die eingegebenen Daten.",
+    "Het platform valideert de ingevoerde gegevens."
+  ],
+  "If validation succeeds, a Registration is created.": [
+    "Bei erfolgreicher Prüfung wird eine Anmeldung erstellt.",
+    "Als validatie slaagt, wordt een inschrijving aangemaakt."
+  ],
+  "5. Confirmation": [
+    "5. Bestätigung",
+    "5. Bevestiging"
+  ],
+  "The participant receives confirmation that the Registration has been received.": [
+    "Der Teilnehmer erhält eine Bestätigung über den Eingang der Anmeldung.",
+    "De deelnemer ontvangt een bevestiging dat de inschrijving is ontvangen."
+  ],
+  "The organizer receives a notification about the new Registration.": [
+    "Der Organisator erhält eine Benachrichtigung über die neue Anmeldung.",
+    "De organisator ontvangt een melding over de nieuwe inschrijving."
+  ],
+  "The participant profile is the primary source for personal information.": [
+    "Das Teilnehmerprofil ist die primäre Quelle persönlicher Informationen.",
+    "Het deelnemersprofiel is de primaire bron voor persoonlijke informatie."
+  ],
+  "Information already stored in the profile should automatically be reused during registration.": [
+    "Bereits im Profil gespeicherte Informationen sollen bei der Anmeldung automatisch wiederverwendet werden.",
+    "Informatie die al in het profiel is opgeslagen, moet bij inschrijving automatisch worden hergebruikt."
+  ],
+  "Participants should not be required to enter the same information for every registration.": [
+    "Teilnehmer sollen nicht für jede Anmeldung dieselben Informationen eingeben müssen.",
+    "Deelnemers hoeven niet voor elke inschrijving dezelfde informatie in te voeren."
+  ],
+  "Registration-specific information remains part of the Registration.": [
+    "Anmeldespezifische Informationen bleiben Teil der Anmeldung.",
+    "Inschrijfspecifieke informatie blijft onderdeel van de inschrijving."
+  ],
+  "Participants may override profile values for a specific Registration without changing their profile.": [
+    "Teilnehmer können Profilwerte für eine bestimmte Anmeldung überschreiben, ohne ihr Profil zu verändern.",
+    "Deelnemers kunnen profielwaarden voor een specifieke inschrijving aanpassen zonder hun profiel te wijzigen."
+  ],
+  "Whenever registration data differs from the participant's profile, the platform may offer to update the profile using the newly entered values.": [
+    "Wenn Anmeldedaten vom Teilnehmerprofil abweichen, kann die Plattform anbieten, das Profil mit den neu eingegebenen Werten zu aktualisieren.",
+    "Als inschrijfgegevens afwijken van het deelnemersprofiel, kan het platform aanbieden het profiel bij te werken met de nieuwe waarden."
+  ],
+  "Migration": [
+    "Migration",
+    "Migratie"
+  ],
+  "The workflow must support synchronization with the existing HAI registration system.": [
+    "Der Ablauf muss die Synchronisierung mit dem bestehenden HAI-Anmeldesystem unterstützen.",
+    "Het proces moet synchronisatie met het bestaande HAI-inschrijfsysteem ondersteunen."
+  ],
+  "Initially, registrations may continue to be transferred into the existing HAI workflow.": [
+    "Anfangs können Anmeldungen weiterhin an den bestehenden HAI-Ablauf übertragen werden.",
+    "Aanvankelijk kunnen inschrijvingen naar het bestaande HAI-proces worden overgedragen."
+  ],
+  "This allows gradual migration without disrupting current organizer processes.": [
+    "Dies ermöglicht eine schrittweise Migration ohne Unterbrechung der aktuellen Organisator-Abläufe.",
+    "Dit maakt geleidelijke migratie mogelijk zonder de huidige werkprocessen van organisatoren te verstoren."
+  ],
+  "Open Questions": [
+    "Offene Fragen",
+    "Open vragen"
+  ],
+  "Which fields are mandatory?": [
+    "Welche Felder sind verpflichtend?",
+    "Welke velden zijn verplicht?"
+  ],
+  "Which agreements are required?": [
+    "Welche Vereinbarungen sind erforderlich?",
+    "Welke afspraken zijn vereist?"
+  ],
+  "Which information belongs to the participant profile rather than the": [
+    "Welche Informationen gehören ins Teilnehmerprofil statt in die",
+    "Welke informatie hoort in het deelnemersprofiel in plaats van de"
+  ],
+  "Registration?": [
+    "Anmeldung?",
+    "inschrijving?"
+  ],
+  "Which data must be synchronized with the current HAI system?": [
+    "Welche Daten müssen mit dem aktuellen HAI-System synchronisiert werden?",
+    "Welke gegevens moeten met het huidige HAI-systeem worden gesynchroniseerd?"
+  ],
+  "Version 1 scope · Community Platform": [
+    "Umfang von Version 1 · Community Platform",
+    "Reikwijdte van versie 1 · Community Platform"
+  ],
+  "Deliver the first production-ready release of Community Platform, capable of supporting a real HAI workshop from participant registration to organizer management.": [
+    "Die erste produktionsreife Version von Community Platform liefern, die einen echten HAI-Workshop von der Anmeldung bis zur Verwaltung durch Organisatoren unterstützen kann.",
+    "Lever de eerste productieklare versie van Community Platform die een echte HAI-workshop kan ondersteunen, van deelnemersinschrijving tot organisatorbeheer."
+  ],
+  "Version 1 focuses on replacing the participant registration experience while integrating with existing organizer workflows.": [
+    "Version 1 konzentriert sich darauf, den Anmeldeprozess für Teilnehmer zu ersetzen und sich in bestehende Organisator-Abläufe zu integrieren.",
+    "Versie 1 richt zich op vervanging van de inschrijfervaring voor deelnemers en integratie met bestaande werkprocessen van organisatoren."
+  ],
+  "Version 1 focuses on supporting a single community (HAI) and a single pilot workshop.": [
+    "Version 1 konzentriert sich auf eine einzelne Community (HAI) und einen Pilotworkshop.",
+    "Versie 1 richt zich op één community (HAI) en één pilotworkshop."
+  ],
+  "The platform is designed to support additional communities, but their implementation is intentionally postponed until after the successful completion of the HAI pilot.": [
+    "Die Plattform ist für weitere Communities konzipiert; deren Umsetzung wird jedoch bewusst auf die Zeit nach dem erfolgreichen HAI-Pilotprojekt verschoben.",
+    "Het platform is ontworpen voor meerdere communities, maar de implementatie daarvan wordt bewust uitgesteld tot na de succesvolle afronding van de HAI-pilot."
+  ],
+  "Success Criteria": [
+    "Erfolgskriterien",
+    "Succescriteria"
+  ],
+  "Version 1 is successful if a real HAI workshop can be managed using Community Platform while organizers can continue their existing operational workflow through the Delivery Framework.": [
+    "Version 1 ist erfolgreich, wenn ein echter HAI-Workshop mit Community Platform verwaltet werden kann, während Organisatoren ihren bisherigen operativen Ablauf über das Delivery Framework fortführen können.",
+    "Versie 1 is succesvol als een echte HAI-workshop met Community Platform beheerd kan worden terwijl organisatoren hun bestaande operationele werkproces via het Delivery Framework kunnen voortzetten."
+  ],
+  "Included": [
+    "Enthalten",
+    "Inbegrepen"
+  ],
+  "Browse Event Details": [
+    "Workshop-Details ansehen",
+    "Workshopdetails bekijken"
+  ],
+  "Register for an Event": [
+    "Für einen Workshop anmelden",
+    "Inschrijven voor een workshop"
+  ],
+  "Save a Registration Draft": [
+    "Anmeldeentwurf speichern",
+    "Inschrijfconcept opslaan"
+  ],
+  "Manage a reusable Profile": [
+    "Wiederverwendbares Profil verwalten",
+    "Herbruikbaar profiel beheren"
+  ],
+  "View registration status": [
+    "Anmeldestatus ansehen",
+    "Inschrijfstatus bekijken"
+  ],
+  "View payment status": [
+    "Zahlungsstatus ansehen",
+    "Betalingsstatus bekijken"
+  ],
+  "Receive organizer announcements": [
+    "Organisator-Mitteilungen empfangen",
+    "Mededelingen van organisatoren ontvangen"
+  ],
+  "Manage registrations": [
+    "Anmeldungen verwalten",
+    "Inschrijvingen beheren"
+  ],
+  "Review participant details": [
+    "Teilnehmerdaten prüfen",
+    "Deelnemersgegevens beoordelen"
+  ],
+  "Confirm registrations": [
+    "Anmeldungen bestätigen",
+    "Inschrijvingen bevestigen"
+  ],
+  "Deliver registrations to legacy systems": [
+    "Anmeldungen an Altsysteme übermitteln",
+    "Inschrijvingen aan oudere systemen leveren"
+  ],
+  "Platform": [
+    "Plattform",
+    "Platform"
+  ],
+  "Event Details": [
+    "Workshop-Details",
+    "Workshopdetails"
+  ],
+  "Registration Workflow": [
+    "Anmeldeablauf",
+    "Inschrijfproces"
+  ],
+  "Registration Status": [
+    "Anmeldestatus",
+    "Inschrijfstatus"
+  ],
+  "Profile Management": [
+    "Profilverwaltung",
+    "Profielbeheer"
+  ],
+  "Participation Requirements": [
+    "Teilnahmevoraussetzungen",
+    "Deelnamevoorwaarden"
+  ],
+  "Organizer Announcements": [
+    "Organisator-Mitteilungen",
+    "Mededelingen van organisatoren"
+  ],
+  "Payment Lifecycle": [
+    "Zahlungsablauf",
+    "Betalingscyclus"
+  ],
+  "Delivery Framework": [
+    "Delivery Framework",
+    "Delivery Framework"
+  ],
+  "Explicitly Excluded": [
+    "Ausdrücklich ausgeschlossen",
+    "Uitdrukkelijk uitgesloten"
+  ],
+  "The following features are intentionally postponed.": [
+    "Folgende Funktionen werden bewusst verschoben.",
+    "De volgende functies worden bewust uitgesteld."
+  ],
+  "Event Discovery": [
+    "Workshop-Suche",
+    "Workshops ontdekken"
+  ],
+  "Recommendations": [
+    "Empfehlungen",
+    "Aanbevelingen"
+  ],
+  "Participant conversations": [
+    "Gespräche zwischen Teilnehmern",
+    "Gesprekken tussen deelnemers"
+  ],
+  "Community networking": [
+    "Community-Vernetzung",
+    "Communitynetwerken"
+  ],
+  "AI assistants": [
+    "KI-Assistenten",
+    "AI-assistenten"
+  ],
+  "AI summaries": [
+    "KI-Zusammenfassungen",
+    "AI-samenvattingen"
+  ],
+  "Carpooling": [
+    "Mitfahrgelegenheiten",
+    "Carpoolen"
+  ],
+  "Accommodation planning": [
+    "Unterkunftsplanung",
+    "Accommodatieplanning"
+  ],
+  "Automatic room assignment": [
+    "Automatische Zimmervergabe",
+    "Automatische kamertoewijzing"
+  ],
+  "Automatic synchronization with legacy systems": [
+    "Automatische Synchronisierung mit Altsystemen",
+    "Automatische synchronisatie met oudere systemen"
+  ],
+  "Advanced analytics": [
+    "Erweiterte Analysen",
+    "Geavanceerde analyses"
+  ],
+  "Migration Strategy": [
+    "Migrationsstrategie",
+    "Migratiestrategie"
+  ],
+  "Community Platform is introduced incrementally without disrupting existing organizer workflows.": [
+    "Community Platform wird schrittweise eingeführt, ohne bestehende Organisator-Abläufe zu unterbrechen.",
+    "Community Platform wordt geleidelijk ingevoerd zonder bestaande organisatorprocessen te verstoren."
+  ],
+  "During Version 1, Community Platform becomes the primary system for participant registration.": [
+    "Mit Version 1 wird Community Platform zum primären System für Teilnehmeranmeldungen.",
+    "In versie 1 wordt Community Platform het primaire systeem voor deelnemersinschrijvingen."
+  ],
+  "Participants register exclusively through Community Platform.": [
+    "Teilnehmer melden sich ausschließlich über Community Platform an.",
+    "Deelnemers schrijven zich uitsluitend via Community Platform in."
+  ],
+  "The existing HAI registration system (\"HAI Database\") continues to support organizers during the transition period.": [
+    "Das bestehende HAI-Anmeldesystem („HAI Database“) unterstützt die Organisatoren während der Übergangszeit weiter.",
+    "Het bestaande HAI-inschrijfsysteem (“HAI Database”) blijft organisatoren tijdens de overgang ondersteunen."
+  ],
+  "Delivery Model": [
+    "Übertragungsmodell",
+    "Leveringsmodel"
+  ],
+  "Community Platform is the authoritative source of participant registrations.": [
+    "Community Platform ist die maßgebliche Quelle der Teilnehmeranmeldungen.",
+    "Community Platform is de gezaghebbende bron voor deelnemersinschrijvingen."
+  ],
+  "Registrations are stored only once, inside Community Platform.": [
+    "Anmeldungen werden nur einmal gespeichert, innerhalb von Community Platform.",
+    "Inschrijvingen worden slechts eenmaal opgeslagen, binnen Community Platform."
+  ],
+  "Instead of continuously synchronizing with external systems, registrations are delivered explicitly by organizers using the Delivery Framework.": [
+    "Anstatt fortlaufend mit externen Systemen zu synchronisieren, übertragen Organisatoren Anmeldungen ausdrücklich über das Delivery Framework.",
+    "In plaats van voortdurend met externe systemen te synchroniseren, leveren organisatoren inschrijvingen expliciet via het Delivery Framework."
+  ],
+  "This approach keeps organizers in control while avoiding the complexity and operational risks of automatic synchronization.": [
+    "So behalten Organisatoren die Kontrolle und vermeiden zugleich Komplexität und Betriebsrisiken automatischer Synchronisierung.",
+    "Zo behouden organisatoren de controle en vermijden ze de complexiteit en operationele risico’s van automatische synchronisatie."
+  ],
+  "Legacy Integration": [
+    "Integration des Altsystems",
+    "Integratie met het oude systeem"
+  ],
+  "The first delivery target is the existing HAI registration system.": [
+    "Erstes Übertragungsziel ist das bestehende HAI-Anmeldesystem.",
+    "Het eerste leveringsdoel is het bestaande HAI-inschrijfsysteem."
+  ],
+  "Initially, organizers manually trigger deliveries whenever they decide that registrations should be transferred.": [
+    "Anfangs lösen Organisatoren Übertragungen manuell aus, sobald sie entscheiden, dass Anmeldungen übertragen werden sollen.",
+    "Aanvankelijk starten organisatoren leveringen handmatig wanneer zij besluiten dat inschrijvingen moeten worden overgedragen."
+  ],
+  "Deliveries are repeatable, transparent and auditable.": [
+    "Übertragungen sind wiederholbar, transparent und nachvollziehbar.",
+    "Leveringen zijn herhaalbaar, transparant en controleerbaar."
+  ],
+  "A failed delivery never affects registrations already stored inside Community Platform.": [
+    "Eine fehlgeschlagene Übertragung beeinflusst niemals bereits in Community Platform gespeicherte Anmeldungen.",
+    "Een mislukte levering heeft nooit invloed op inschrijvingen die al in Community Platform zijn opgeslagen."
+  ],
+  "Technical Integration": [
+    "Technische Integration",
+    "Technische integratie"
+  ],
+  "The exact integration mechanism is intentionally left open.": [
+    "Der genaue Integrationsmechanismus bleibt bewusst offen.",
+    "Het precieze integratiemechanisme wordt bewust opengelaten."
+  ],
+  "Possible implementation strategies include:": [
+    "Mögliche Implementierungsstrategien:",
+    "Mogelijke implementatiestrategieën:"
+  ],
+  "automated interaction with the existing registration interface": [
+    "automatisierte Interaktion mit dem vorhandenen Anmeldeinterface",
+    "geautomatiseerde interactie met de bestaande inschrijfinterface"
+  ],
+  "read-only access to the legacy database": [
+    "reiner Lesezugriff auf die Altdatenbank",
+    "alleen-lezen toegang tot de oude database"
+  ],
+  "lightweight service APIs": [
+    "schlanke Service-APIs",
+    "lichte service-API’s"
+  ],
+  "controlled database write operations": [
+    "kontrollierte schreibende Datenbankoperationen",
+    "gecontroleerde schrijfbewerkingen op de database"
+  ],
+  "import/export mechanisms": [
+    "Import-/Exportmechanismen",
+    "import- en exportmechanismen"
+  ],
+  "The preferred solution is the one requiring the smallest possible changes to the legacy system while preserving its integrity and business logic.": [
+    "Bevorzugt wird die Lösung, die möglichst wenige Änderungen am Altsystem erfordert und dessen Integrität und Geschäftslogik bewahrt.",
+    "De voorkeursoplossing vereist zo min mogelijk wijzigingen aan het oude systeem en behoudt de integriteit en bedrijfslogica daarvan."
+  ],
+  "Whenever possible, Community Platform should obtain information directly from the legacy system instead of duplicating configuration or reference data.": [
+    "Nach Möglichkeit soll Community Platform Informationen direkt aus dem Altsystem beziehen, statt Konfiguration oder Referenzdaten zu duplizieren.",
+    "Waar mogelijk moet Community Platform informatie rechtstreeks uit het oude systeem halen in plaats van configuratie of referentiegegevens te dupliceren."
+  ],
+  "Read-only access to the legacy database is considered a preferred integration mechanism whenever it is technically feasible and acceptable from a security perspective.": [
+    "Reiner Lesezugriff auf die Altdatenbank gilt als bevorzugtes Integrationsverfahren, sofern es technisch machbar und sicherheitstechnisch vertretbar ist.",
+    "Alleen-lezen toegang tot de oude database is een voorkeursmechanisme voor integratie wanneer dit technisch haalbaar en vanuit beveiliging aanvaardbaar is."
+  ],
+  "Future Evolution": [
+    "Künftige Entwicklung",
+    "Toekomstige ontwikkeling"
+  ],
+  "As confidence in Community Platform grows, additional organizer functions may gradually move from the legacy system into Community Platform.": [
+    "Mit wachsendem Vertrauen in Community Platform können weitere Organisatorfunktionen schrittweise vom Altsystem in Community Platform verlagert werden.",
+    "Naarmate het vertrouwen in Community Platform groeit, kunnen aanvullende organisatorfuncties geleidelijk van het oude systeem naar Community Platform verhuizen."
+  ],
+  "Eventually, the legacy registration system may become unnecessary.": [
+    "Schließlich kann das alte Anmeldesystem überflüssig werden.",
+    "Uiteindelijk kan het oude inschrijfsysteem overbodig worden."
+  ],
+  "This transition is evolutionary rather than revolutionary and should take place only when organizers are comfortable with the new workflow.": [
+    "Der Übergang ist evolutionär statt revolutionär und soll erst erfolgen, wenn Organisatoren sich mit dem neuen Ablauf wohlfühlen.",
+    "De overgang is evolutionair in plaats van revolutionair en moet pas plaatsvinden wanneer organisatoren vertrouwd zijn met het nieuwe proces."
+  ],
+  "Design Principles": [
+    "Designgrundsätze",
+    "Ontwerpprincipes"
+  ],
+  "Version 1 follows the overall project principles:": [
+    "Version 1 folgt den allgemeinen Projektgrundsätzen:",
+    "Versie 1 volgt de algemene projectprincipes:"
+  ],
+  "Privacy by Design": [
+    "Datenschutz durch Technikgestaltung",
+    "Privacy by design"
+  ],
+  "Community before Technology": [
+    "Gemeinschaft vor Technologie",
+    "Community vóór technologie"
+  ],
+  "Reuse before Replace": [
+    "Wiederverwenden statt ersetzen",
+    "Hergebruiken vóór vervangen"
+  ],
+  "Incremental Migration": [
+    "Schrittweise Migration",
+    "Geleidelijke migratie"
+  ],
+  "Deliverables": [
+    "Lieferumfang",
+    "Op te leveren resultaten"
+  ],
+  "Version 1 includes:": [
+    "Version 1 umfasst:",
+    "Versie 1 omvat:"
+  ],
+  "complete specifications": [
+    "vollständige Spezifikationen",
+    "volledige specificaties"
+  ],
+  "responsive user interface": [
+    "responsive Benutzeroberfläche",
+    "responsieve gebruikersinterface"
+  ],
+  "working prototype": [
+    "funktionierender Prototyp",
+    "werkend prototype"
+  ],
+  "HumHub integration": [
+    "HumHub-Integration",
+    "HumHub-integratie"
+  ],
+  "pilot workshop with HAI": [
+    "Pilotworkshop mit HAI",
+    "pilotworkshop met HAI"
+  ],
+  "public GitHub repository": [
+    "öffentliches GitHub-Repository",
+    "openbare GitHub-repository"
+  ],
+  "project documentation": [
+    "Projektdokumentation",
+    "projectdocumentatie"
+  ],
+  "Non-Functional Requirements": [
+    "Nichtfunktionale Anforderungen",
+    "Niet-functionele eisen"
+  ],
+  "Version 1 must be suitable for handling real participant data in a production environment.": [
+    "Version 1 muss für die Verarbeitung echter Teilnehmerdaten in einer Produktionsumgebung geeignet sein.",
+    "Versie 1 moet geschikt zijn voor de verwerking van echte deelnemersgegevens in een productieomgeving."
+  ],
+  "Security": [
+    "Sicherheit",
+    "Beveiliging"
+  ],
+  "Secure authentication and authorization.": [
+    "Sichere Authentifizierung und Autorisierung.",
+    "Veilige authenticatie en autorisatie."
+  ],
+  "Strong password policy or trusted external authentication.": [
+    "Starke Passwortrichtlinie oder vertrauenswürdige externe Authentifizierung.",
+    "Sterk wachtwoordbeleid of betrouwbare externe authenticatie."
+  ],
+  "HTTPS for all communication.": [
+    "HTTPS für die gesamte Kommunikation.",
+    "HTTPS voor alle communicatie."
+  ],
+  "Protection against common web vulnerabilities.": [
+    "Schutz vor gängigen Web-Schwachstellen.",
+    "Bescherming tegen gangbare webkwetsbaarheden."
+  ],
+  "Regular security updates of all dependencies.": [
+    "Regelmäßige Sicherheitsaktualisierungen aller Abhängigkeiten.",
+    "Regelmatige beveiligingsupdates van alle afhankelijkheden."
+  ],
+  "Privacy by Design.": [
+    "Datenschutz durch Technikgestaltung.",
+    "Privacy by design."
+  ],
+  "Data Protection": [
+    "Datenschutz",
+    "Gegevensbescherming"
+  ],
+  "Compliance with applicable data protection regulations (e.g. GDPR).": [
+    "Einhaltung geltender Datenschutzvorschriften (z. B. DSGVO).",
+    "Naleving van toepasselijke privacywetgeving (bijv. AVG)."
+  ],
+  "Explicit consent where required.": [
+    "Ausdrückliche Einwilligung, wo erforderlich.",
+    "Uitdrukkelijke toestemming waar vereist."
+  ],
+  "Transparent handling of personal data.": [
+    "Transparenter Umgang mit personenbezogenen Daten.",
+    "Transparante omgang met persoonsgegevens."
+  ],
+  "Configurable data retention policies.": [
+    "Konfigurierbare Datenaufbewahrungsregeln.",
+    "Instelbaar beleid voor gegevensbewaring."
+  ],
+  "Hosting": [
+    "Hosting",
+    "Hosting"
+  ],
+  "Select a reliable hosting provider.": [
+    "Einen zuverlässigen Hosting-Anbieter auswählen.",
+    "Een betrouwbare hostingprovider kiezen."
+  ],
+  "Define a deployment strategy.": [
+    "Eine Bereitstellungsstrategie festlegen.",
+    "Een implementatiestrategie definiëren."
+  ],
+  "Support automated deployment.": [
+    "Automatisierte Bereitstellung unterstützen.",
+    "Geautomatiseerde implementatie ondersteunen."
+  ],
+  "Separate development, staging and production environments.": [
+    "Getrennte Entwicklungs-, Test- und Produktionsumgebungen.",
+    "Gescheiden ontwikkel-, staging- en productieomgevingen."
+  ],
+  "Backup and Recovery": [
+    "Datensicherung und Wiederherstellung",
+    "Back-up en herstel"
+  ],
+  "Automated database backups.": [
+    "Automatisierte Datenbanksicherungen.",
+    "Geautomatiseerde databaseback-ups."
+  ],
+  "Regular backup verification.": [
+    "Regelmäßige Prüfung der Backups.",
+    "Regelmatige verificatie van back-ups."
+  ],
+  "Documented recovery procedure.": [
+    "Dokumentiertes Wiederherstellungsverfahren.",
+    "Gedocumenteerde herstelprocedure."
+  ],
+  "Defined recovery objectives.": [
+    "Definierte Wiederherstellungsziele.",
+    "Gedefinieerde hersteldoelstellingen."
+  ],
+  "Availability": [
+    "Verfügbarkeit",
+    "Beschikbaarheid"
+  ],
+  "Reasonable uptime for production use.": [
+    "Angemessene Verfügbarkeit im Produktionsbetrieb.",
+    "Redelijke beschikbaarheid voor productiegebruik."
+  ],
+  "Monitoring of system health.": [
+    "Überwachung des Systemzustands.",
+    "Monitoring van systeemgezondheid."
+  ],
+  "Logging of critical errors.": [
+    "Protokollierung kritischer Fehler.",
+    "Logging van kritieke fouten."
+  ],
+  "Performance": [
+    "Leistung",
+    "Prestaties"
+  ],
+  "Responsive user interface on mobile devices.": [
+    "Responsive Benutzeroberfläche auf Mobilgeräten.",
+    "Responsieve gebruikersinterface op mobiele apparaten."
+  ],
+  "Fast page loading under normal workshop usage.": [
+    "Schnelles Laden unter normaler Workshop-Nutzung.",
+    "Snelle laadtijden bij normaal workshopgebruik."
+  ],
+  "Efficient handling of participant lists.": [
+    "Effiziente Verarbeitung von Teilnehmerlisten.",
+    "Efficiënte verwerking van deelnemerslijsten."
+  ],
+  "Reliability": [
+    "Zuverlässigkeit",
+    "Betrouwbaarheid"
+  ],
+  "No participant registration should be lost.": [
+    "Keine Teilnehmeranmeldung darf verloren gehen.",
+    "Geen deelnemersinschrijving mag verloren gaan."
+  ],
+  "Deliveries to external systems must be repeatable.": [
+    "Übertragungen an externe Systeme müssen wiederholbar sein.",
+    "Leveringen aan externe systemen moeten herhaalbaar zijn."
+  ],
+  "Failed deliveries must not affect stored registrations.": [
+    "Fehlgeschlagene Übertragungen dürfen gespeicherte Anmeldungen nicht beeinträchtigen.",
+    "Mislukte leveringen mogen opgeslagen inschrijvingen niet beïnvloeden."
+  ],
+  "Business operations should be idempotent whenever possible.": [
+    "Geschäftsoperationen sollen möglichst idempotent sein.",
+    "Bedrijfsbewerkingen moeten waar mogelijk idempotent zijn."
+  ],
+  "Maintainability": [
+    "Wartbarkeit",
+    "Onderhoudbaarheid"
+  ],
+  "Well-structured documentation.": [
+    "Gut strukturierte Dokumentation.",
+    "Goed gestructureerde documentatie."
+  ],
+  "Automated testing where appropriate.": [
+    "Automatisierte Tests, wo sinnvoll.",
+    "Geautomatiseerde tests waar passend."
+  ],
+  "Modular architecture.": [
+    "Modulare Architektur.",
+    "Modulaire architectuur."
+  ],
+  "Reuse existing HumHub functionality whenever possible.": [
+    "Vorhandene HumHub-Funktionen möglichst wiederverwenden.",
+    "Bestaande HumHub-functionaliteit waar mogelijk hergebruiken."
+  ],
+  "Observability": [
+    "Beobachtbarkeit",
+    "Observeerbaarheid"
+  ],
+  "Application logging.": [
+    "Anwendungsprotokollierung.",
+    "Applicatielogging."
+  ],
+  "Error reporting.": [
+    "Fehlerberichte.",
+    "Foutrapportage."
+  ],
+  "Audit history for important business operations.": [
+    "Audit-Verlauf wichtiger Geschäftsoperationen.",
+    "Auditgeschiedenis van belangrijke bedrijfsbewerkingen."
+  ],
+  "Disaster Recovery": [
+    "Notfallwiederherstellung",
+    "Disaster recovery"
+  ],
+  "A complete production environment can be restored from backups.": [
+    "Eine vollständige Produktionsumgebung kann aus Backups wiederhergestellt werden.",
+    "Een volledige productieomgeving kan vanuit back-ups worden hersteld."
+  ],
+  "Recovery procedures are documented and periodically tested.": [
+    "Wiederherstellungsverfahren sind dokumentiert und werden regelmäßig getestet.",
+    "Herstelprocedures zijn gedocumenteerd en worden periodiek getest."
+  ],
+  "Simplicity": [
+    "Einfachheit",
+    "Eenvoud"
+  ],
+  "Operational simplicity has priority over technical sophistication.": [
+    "Betriebliche Einfachheit hat Vorrang vor technischer Raffinesse.",
+    "Operationele eenvoud heeft voorrang op technische verfijning."
+  ],
+  "Whenever possible, operational procedures should be understandable and manageable by a small volunteer-based organization.": [
+    "Betriebliche Abläufe sollen möglichst für eine kleine ehrenamtliche Organisation verständlich und handhabbar sein.",
+    "Operationele procedures moeten waar mogelijk begrijpelijk en hanteerbaar zijn voor een kleine vrijwilligersorganisatie."
+  ],
+  "Production Readiness Checklist": [
+    "Checkliste für Produktionsreife",
+    "Checklist productiegereedheid"
+  ],
+  "Before Version 1 is released:": [
+    "Vor Veröffentlichung von Version 1:",
+    "Voor release van versie 1:"
+  ],
+  "[ ] HTTPS configured": [
+    "[ ] HTTPS konfiguriert",
+    "[ ] HTTPS geconfigureerd"
+  ],
+  "[ ] Backups tested": [
+    "[ ] Backups getestet",
+    "[ ] Back-ups getest"
+  ],
+  "[ ] Restore procedure documented": [
+    "[ ] Wiederherstellungsverfahren dokumentiert",
+    "[ ] Herstelprocedure gedocumenteerd"
+  ],
+  "[ ] Deployment process documented": [
+    "[ ] Bereitstellungsverfahren dokumentiert",
+    "[ ] Implementatieproces gedocumenteerd"
+  ],
+  "[ ] Monitoring enabled": [
+    "[ ] Monitoring aktiviert",
+    "[ ] Monitoring ingeschakeld"
+  ],
+  "[ ] Monitoring tested": [
+    "[ ] Monitoring getestet",
+    "[ ] Monitoring getest"
+  ],
+  "[ ] Security review completed": [
+    "[ ] Sicherheitsprüfung abgeschlossen",
+    "[ ] Beveiligingsbeoordeling afgerond"
+  ],
+  "[ ] Privacy review completed": [
+    "[ ] Datenschutzprüfung abgeschlossen",
+    "[ ] Privacybeoordeling afgerond"
+  ],
+  "[ ] Test data removed": [
+    "[ ] Testdaten entfernt",
+    "[ ] Testgegevens verwijderd"
+  ],
+  "[ ] Pilot workshop completed successfully": [
+    "[ ] Pilotworkshop erfolgreich abgeschlossen",
+    "[ ] Pilotworkshop succesvol afgerond"
+  ],
+  "[ ] Documentation updated": [
+    "[ ] Dokumentation aktualisiert",
+    "[ ] Documentatie bijgewerkt"
+  ],
+  "Exit Criteria": [
+    "Abschlusskriterien",
+    "Afsluitcriteria"
+  ],
+  "Version 1 is complete when:": [
+    "Version 1 ist vollständig, wenn:",
+    "Versie 1 is afgerond wanneer:"
+  ],
+  "participants successfully register through Community Platform": [
+    "Teilnehmer sich erfolgreich über Community Platform anmelden",
+    "deelnemers zich succesvol via Community Platform inschrijven"
+  ],
+  "organizers complete their workflow using the platform": [
+    "Organisatoren ihren Ablauf mit der Plattform durchführen",
+    "organisatoren hun werkproces via het platform voltooien"
+  ],
+  "legacy system delivery works reliably": [
+    "die Übertragung an das Altsystem zuverlässig funktioniert",
+    "overdracht naar het oude systeem betrouwbaar werkt"
+  ],
+  "feedback from the pilot workshop has been evaluated and relevant": [
+    "Feedback des Pilotworkshops ausgewertet und relevante",
+    "feedback van de pilotworkshop is geëvalueerd en relevante"
+  ],
+  "improvements have been incorporated": [
+    "Verbesserungen eingearbeitet wurden",
+    "verbeteringen zijn verwerkt"
+  ],
+  "Guiding Principle": [
+    "Leitprinzip",
+    "Leidend principe"
+  ],
+  "Version 1 prioritizes delivering a working solution over implementing every planned feature.": [
+    "Version 1 priorisiert eine funktionierende Lösung gegenüber der Umsetzung sämtlicher geplanter Funktionen.",
+    "Versie 1 geeft prioriteit aan een werkende oplossing boven implementatie van alle geplande functies."
+  ],
+  "Investigate the existing HAI registration system architecture.": [
+    "Architektur des bestehenden HAI-Anmeldesystems untersuchen.",
+    "Onderzoek de architectuur van het bestaande HAI-inschrijfsysteem."
+  ],
+  "Evaluate possible integration mechanisms:": [
+    "Mögliche Integrationsmechanismen bewerten:",
+    "Beoordeel mogelijke integratiemechanismen:"
+  ],
+  "read-only database access": [
+    "reiner Datenbank-Lesezugriff",
+    "alleen-lezen databasetoegang"
+  ],
+  "lightweight Ruby API": [
+    "schlanke Ruby-API",
+    "lichte Ruby-API"
+  ],
+  "form automation": [
+    "Formularautomatisierung",
+    "formulierautomatisering"
+  ],
+  "controlled database write access": [
+    "kontrollierter Datenbank-Schreibzugriff",
+    "gecontroleerde schrijftoegang tot de database"
+  ],
+  "Minimize required changes to the legacy system.": [
+    "Erforderliche Änderungen am Altsystem minimieren.",
+    "Minimaliseer vereiste wijzigingen aan het oude systeem."
+  ],
+  "Design a generic Legacy Integration Layer independent of the chosen": [
+    "Eine generische Integrationsschicht für Altsysteme entwerfen, unabhängig von der gewählten",
+    "Ontwerp een generieke integratielaag voor oude systemen, onafhankelijk van de gekozen"
+  ],
+  "integration technology.": [
+    "Integrationstechnologie.",
+    "integratietechnologie."
+  ],
+  "Vision · Community Platform": [
+    "Vision · Community Platform",
+    "Visie · Community Platform"
+  ],
+  "Project guide: PROJECT.md": [
+    "Projektleitfaden: PROJECT.md",
+    "Projectgids: PROJECT.md"
+  ],
+  "Purpose": [
+    "Zweck",
+    "Doel"
+  ],
+  "The platform enables recurring communities to organize events and helps people discover meaningful experiences through trusted relationships.": [
+    "Die Plattform ermöglicht Gemeinschaften mit wiederkehrenden Treffen, Veranstaltungen zu organisieren, und hilft Menschen, durch vertrauensvolle Beziehungen bedeutungsvolle Erfahrungen zu entdecken.",
+    "Het platform helpt communities die regelmatig bijeenkomen evenementen te organiseren en helpt mensen betekenisvolle ervaringen te ontdekken via vertrouwde relaties."
+  ],
+  "Development starts with HAI (Human Awareness Institute) as the first design partner. The platform is intentionally designed to evolve through collaboration with additional communities such as Biodanza, cuddle communities, men's groups, meditation retreats and similar recurring event series.": [
+    "Die Entwicklung beginnt mit HAI (Human Awareness Institute) als erstem Designpartner. Die Plattform soll sich bewusst durch Zusammenarbeit mit weiteren Communities wie Biodanza, Kuschelgruppen, Männergruppen, Meditationsretreats und ähnlichen wiederkehrenden Veranstaltungsreihen weiterentwickeln.",
+    "De ontwikkeling begint met HAI (Human Awareness Institute) als eerste ontwerppartner. Het platform is bewust ontworpen om te groeien in samenwerking met andere communities zoals Biodanza, knuffelgroepen, mannengroepen, meditatieretraites en vergelijkbare terugkerende evenementenreeksen."
+  ],
+  "The goal is not to build software for a single organization, but a platform that serves many communities with similar needs.": [
+    "Ziel ist nicht Software für eine einzelne Organisation, sondern eine Plattform für viele Communities mit ähnlichen Bedürfnissen.",
+    "Het doel is geen software voor één organisatie, maar een platform voor veel communities met vergelijkbare behoeften."
+  ],
+  "Why": [
+    "Warum",
+    "Waarom"
+  ],
+  "Life-changing experiences often begin with meeting the right people at the right event.": [
+    "Lebensverändernde Erfahrungen beginnen oft mit der Begegnung mit den richtigen Menschen bei der richtigen Veranstaltung.",
+    "Levensveranderende ervaringen beginnen vaak met de ontmoeting met de juiste mensen op het juiste evenement."
+  ],
+  "Today these encounters often depend on coincidence, fragmented communication and personal recommendations.": [
+    "Heute hängen solche Begegnungen häufig vom Zufall, zersplitterter Kommunikation und persönlichen Empfehlungen ab.",
+    "Tegenwoordig hangen zulke ontmoetingen vaak af van toeval, versnipperde communicatie en persoonlijke aanbevelingen."
+  ],
+  "The platform exists to make meaningful encounters easier to discover, easier to organize and easier to continue beyond a single event.": [
+    "Die Plattform soll es erleichtern, bedeutungsvolle Begegnungen zu entdecken, zu organisieren und über eine einzelne Veranstaltung hinaus fortzuführen.",
+    "Het platform maakt betekenisvolle ontmoetingen gemakkelijker te ontdekken, te organiseren en voort te zetten na één evenement."
+  ],
+  "Mission": [
+    "Mission",
+    "Missie"
+  ],
+  "Community building": [
+    "Gemeinschaft fördern",
+    "Communityvorming"
+  ],
+  "Build a platform that helps recurring event communities thrive.": [
+    "Eine Plattform schaffen, die Gemeinschaften mit wiederkehrenden Veranstaltungen beim Wachsen unterstützt.",
+    "Bouw een platform dat communities met terugkerende evenementen helpt bloeien."
+  ],
+  "Support organizers": [
+    "Organisatoren unterstützen",
+    "Organisatoren ondersteunen"
+  ],
+  "Support organizers in filling their events with the right participants.": [
+    "Organisatoren helfen, die passenden Teilnehmer für ihre Veranstaltungen zu gewinnen.",
+    "Help organisatoren de juiste deelnemers voor hun evenementen te bereiken."
+  ],
+  "Support participants": [
+    "Teilnehmer unterstützen",
+    "Deelnemers ondersteunen"
+  ],
+  "Support participants in discovering meaningful events, building trusted relationships and staying connected over time.": [
+    "Teilnehmern helfen, bedeutungsvolle Veranstaltungen zu entdecken, vertrauensvolle Beziehungen aufzubauen und langfristig in Kontakt zu bleiben.",
+    "Help deelnemers betekenisvolle evenementen te ontdekken, vertrouwde relaties op te bouwen en langdurig in contact te blijven."
+  ],
+  "Support participants in planning and registration for events.": [
+    "Teilnehmer bei der Planung und Anmeldung zu Veranstaltungen unterstützen.",
+    "Ondersteun deelnemers bij het plannen en inschrijven voor evenementen."
+  ],
+  "Collective Learning": [
+    "Gemeinsames Lernen",
+    "Collectief leren"
+  ],
+  "Every Event creates knowledge.": [
+    "Jede Veranstaltung schafft Wissen.",
+    "Elk evenement creëert kennis."
+  ],
+  "Community Platform helps communities preserve, summarize and share that knowledge across organizers, teams and future Events.": [
+    "Community Platform hilft Gemeinschaften, dieses Wissen zu bewahren, zusammenzufassen und über Organisatoren, Teams und künftige Veranstaltungen hinweg zu teilen.",
+    "Community Platform helpt communities die kennis te bewaren, samen te vatten en te delen tussen organisatoren, teams en toekomstige evenementen."
+  ],
+  "AI assists organizers by identifying recurring themes, highlighting improvements and transforming individual feedback into actionable insights.": [
+    "KI unterstützt Organisatoren, indem sie wiederkehrende Themen erkennt, Verbesserungsmöglichkeiten hervorhebt und individuelles Feedback in umsetzbare Erkenntnisse überführt.",
+    "AI helpt organisatoren terugkerende thema’s te ontdekken, verbeteringen zichtbaar te maken en individuele feedback om te zetten in bruikbare inzichten."
+  ],
+  "Success": [
+    "Erfolg",
+    "Succes"
+  ],
+  "The platform is successful when:": [
+    "Die Plattform ist erfolgreich, wenn:",
+    "Het platform is succesvol wanneer:"
+  ],
+  "organizers spend significantly less time on administration,": [
+    "Organisatoren deutlich weniger Zeit für Verwaltung aufwenden,",
+    "organisatoren aanzienlijk minder tijd besteden aan administratie,"
+  ],
+  "participants discover events through trusted recommendations,": [
+    "Teilnehmer Veranstaltungen durch vertrauenswürdige Empfehlungen entdecken,",
+    "deelnemers evenementen ontdekken via vertrouwde aanbevelingen,"
+  ],
+  "participants register with confidence,": [
+    "Teilnehmer sich mit einem sicheren Gefühl anmelden,",
+    "deelnemers zich met vertrouwen inschrijven,"
+  ],
+  "communication becomes simple and contextual,": [
+    "Kommunikation einfach und kontextbezogen wird,",
+    "communicatie eenvoudig en contextgebonden wordt,"
+  ],
+  "communities remain connected beyond individual events.": [
+    "Gemeinschaften über einzelne Veranstaltungen hinaus verbunden bleiben.",
+    "communities verbonden blijven na afzonderlijke evenementen."
+  ],
+  "Non Goals": [
+    "Nicht-Ziele",
+    "Niet-doelen"
+  ],
+  "The platform is not intended to become:": [
+    "Die Plattform soll nicht werden:",
+    "Het platform is niet bedoeld als:"
+  ],
+  "a general-purpose social network,": [
+    "ein allgemeines soziales Netzwerk,",
+    "een algemeen sociaal netwerk,"
+  ],
+  "a general-purpose messenger,": [
+    "ein allgemeiner Messenger,",
+    "een algemene messenger,"
+  ],
+  "a replacement for existing systems from day one,": [
+    "ein vollwertiger Ersatz für bestehende Systeme vom ersten Tag an,",
+    "een vervanging voor bestaande systemen vanaf dag één,"
+  ],
+  "a HAI-specific custom solution.": [
+    "eine maßgeschneiderte HAI-Einzellösung.",
+    "een specifieke maatwerkoplossing voor HAI."
+  ],
+  "The platform evolves through real-world use, starting with HAI as its first design partner and expanding to other communities over time.": [
+    "Die Plattform entwickelt sich durch reale Nutzung, beginnend mit HAI als erstem Designpartner und später durch Erweiterung auf andere Communities.",
+    "Het platform ontwikkelt zich door werkelijk gebruik, met HAI als eerste ontwerppartner en uitbreiding naar andere communities in de loop van de tijd."
+  ],
+  "Prototype v1.3 · Ready for User Validation": [
+    "Prototyp v1.3 · Bereit für Nutzertests",
+    "Prototype v1.3 · Klaar voor gebruikerstests"
+  ],
+  "How to explore (v1.3)": [
+    "So erkundest du den Prototyp (v1.3)",
+    "Zo verken je het prototype (v1.3)"
+  ],
+  "Voluntary Community Member Profiles": [
+    "Voluntary Community Member Profiles",
+    "Voluntary Community Member Profiles"
+  ],
+  "— voluntary self-maintained introductions, interests, images and external links, with field-level visibility and separation from private registration data. Future feature proposal, not a Version 1 commitment.": [
+    "– freiwillige, selbst gepflegte Kurzvorstellungen, Interessen, Bilder und externe Links; Sichtbarkeit pro Feld und Trennung von privaten Anmeldedaten. Künftiger Funktionsvorschlag, keine Zusage für Version 1.",
+    "– vrijwillige, zelf beheerde introducties, interesses, afbeeldingen en externe links, met zichtbaarheid per veld en scheiding van privé-inschrijfgegevens. Toekomstig functievoorstel, geen toezegging voor versie 1."
+  ],
+  "Open Topics and published discussions are maintained in English. You can ask Juno questions and prepare feedback in German, English or Dutch.": [
+    "Offene Punkte und veröffentlichte Diskussionen werden auf Englisch geführt. Du kannst Juno auf Deutsch, Englisch oder Niederländisch Fragen stellen und Feedback vorbereiten.",
+    "Openstaande punten en gepubliceerde discussies worden in het Engels bijgehouden. Je kunt Juno in het Duits, Engels of Nederlands vragen stellen en feedback voorbereiden."
+  ],
+  "Interface language": [
+    "Sprache der Benutzeroberfläche",
+    "Taal van de gebruikersinterface"
+  ],
+  "Preferred interface language": [
+    "Bevorzugte Sprache",
+    "Voorkeurstaal"
+  ],
+  "The choice applies throughout this demo. In production, your preference will be saved in your profile.": [
+    "Die Auswahl gilt für die gesamte Demo. In der fertigen Anwendung wird sie in deinem Profil gespeichert.",
+    "De keuze geldt voor de hele demo. In de uiteindelijke toepassing wordt je voorkeur in je profiel opgeslagen."
+  ],
+  "English source document; translations are provided for review.": [
+    "Englisches Originaldokument; die Übersetzungen dienen der Orientierung.",
+    "Engels brondocument; de vertalingen dienen ter beoordeling."
+  ],
+  "The prototype is available in English, German and Dutch. Choose your language at the top of any page.": [
+    "Der Prototyp ist auf Englisch, Deutsch und Niederländisch verfügbar. Wähle deine Sprache oben auf jeder Seite.",
+    "Het prototype is beschikbaar in het Engels, Duits en Nederlands. Kies je taal bovenaan elke pagina."
+  ],
+  "Prototype only, nothing was saved.": [
+    "Nur Prototyp, nichts wurde gespeichert.",
+    "Alleen prototype, er is niets opgeslagen."
+  ],
+  "Action": [
+    "Aktion",
+    "Actie"
+  ]
+}

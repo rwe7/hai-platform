@@ -40,4 +40,7 @@ Keep ADRs short. Link to detailed docs instead of duplicating them.
 | [0006](0006-public-prototype-feedback-assistant.md) | Public prototype feedback assistant (superseded) |
 | [0007](0007-direct-project-ai-feedback.md) | Direct project AI feedback |
 
+| [0008](0008-hosted-feedback-evaluation.md) | Hosted feedback evaluation |
+| [0009](0009-static-prototype-internationalization.md) | Static prototype internationalization |
+
 New ADRs use the next sequential number. Update this index when adding one.

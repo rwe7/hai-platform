@@ -9,6 +9,7 @@ on:
       - 'static/**'
       - 'docs/**'
       - 'tools/static-export/publish-project-docs.cjs'
+      - 'tools/static-export/i18n/**'
       - 'tools/static-export/project-ai-config.json'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
