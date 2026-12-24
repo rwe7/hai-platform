@@ -1,21 +1,16 @@
 # Open Topics
 
-This is the public list of substantive feedback raised during prototype validation:
-questions that expose gaps, suggestions, usability observations, defects,
-criticism and positive observations about what works. A topic being listed does not mean it is approved
-for implementation. Ralph reviews, prioritizes and works through the list;
-new topics start Open.
+Visit the live [Open Topics board](https://hai-platform-feedback.userjot.com/feedback/open-topics) for published suggestions, usability observations, defects and discussion. The board is the source of truth for live feedback during prototype validation. UserJot hosts topics, votes, comments and their status. The project owner reviews and prioritizes them. An entry is not a commitment to implementation.
 
-Harry consolidates related comments under existing topics while preserving
-each meaningful contribution and its author attribution.
-Full real names and email addresses do not appear in the public list.
-A short chosen alias or initials may appear only with explicit permission
-to publish that identifier alongside the relevant contribution. Otherwise
-the attribution is "Anonymous contributor".
+Talk to Juno via the chat icon at the bottom right of the [feedback portal](https://hai-platform-feedback.userjot.com), or submit feedback directly. Guest chat does not require an account. Confirm sanitized proposals before publication, and use optional initials or an alias instead of a real name or email address. Do not publish private or sensitive information.
 
-No real workshop participant data, email addresses, private correspondence
-or sensitive personal information belongs here.
+## Initial discussion topics (2026-12-24)
 
-## Topics
+- [Organize carpooling for workshops](https://hai-platform-feedback.userjot.com/feedback/p/organize-carpooling-for-workshops) — includes a visual future concept.
+- [Regional Locals and Community Weekends](https://hai-platform-feedback.userjot.com/feedback/p/regional-locals-and-community-weekends)
+- [Consent-based community member directory](https://hai-platform-feedback.userjot.com/feedback/p/consent-based-community-member-directory)
+- [Organize member-led meetups and activities](https://hai-platform-feedback.userjot.com/feedback/p/organize-member-led-meetups-and-activities)
+- [Private interest groups and discussions](https://hai-platform-feedback.userjot.com/feedback/p/private-interest-groups-and-discussions)
+- [Workshop communication beyond Google Groups](https://hai-platform-feedback.userjot.com/feedback/p/workshop-communication-beyond-google-groups)
 
-No topics have been recorded yet.
+The initial list is a Git checkpoint, not a live mirror. No automatic import of new posts, votes, comments or private conversations exists. Public, relevant feedback can be consolidated into Git on the project owner's explicit request; private chats and personal data are not included. Design decisions belong in the relevant specifications and decision records after review. Version 1 scope remains unchanged.
