@@ -146,3 +146,30 @@ is enabled. This is a preparatory step, not an end-to-end draft result.
 Next: capture the synthetic event schema; then implement exact envelope
 validation, bounded encrypted queue, durable deduplication, and the worker.
 Delete the diagnostic stack after the test to avoid unnecessary AWS charges.
+
+## Real Mailopoly event envelope verified — 2026-12-24
+
+The separate shape stack deployed successfully and returned 401 for a wrong
+bearer token and 204 for the correct token. The first test message from
+the owner's other mailbox arrived in Gmail Spam and did not fire the
+received-only trigger. A new unique Gmail-to-self synthetic test with
+direction all fired once. AWS received the authenticated event roughly
+one second later. The diagnostic emitted the following field names and
+types only (no values or private content):
+
+```json
+{"email":{"email_id":"string","sender":"string","sender_email":"string","snippet":"string","subject":"string","_unknown_fields":1},"event_id":"string","trigger_name":"string","type":"string"}
+```
+
+This proves event delivery and identifies the message lookup ID. It does
+not prove a complete body, mailbox identity, recipient, actual event type
+value, or thread identity. The snippet must not be used as if it were the
+complete message. The temporary triggers were deleted and the agent
+retired. The deployed diagnostic stack remains until operator cleanup;
+the operator should revoke the temporary API key.
+
+Next decision: use a narrowly scoped or separate mail account for the
+worker, or explicitly approve a broadly scoped Mailopoly read credential
+protected in AWS Secrets Manager with application-enforced exact-message
+and mailbox/subject validation. Do not silently deploy the latter. No
+automated response, full-message retrieval or public topic write occurred.
