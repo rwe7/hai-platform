@@ -13,4 +13,6 @@ Talk to Juno via the chat icon at the bottom right of the [feedback portal](http
 - [Private interest groups and discussions](https://hai-platform-feedback.userjot.com/feedback/p/private-interest-groups-and-discussions)
 - [Workshop communication beyond Google Groups](https://hai-platform-feedback.userjot.com/feedback/p/workshop-communication-beyond-google-groups)
 
+- [Legacy HAI Integration or Replacement](https://hai-platform-feedback.userjot.com/feedback/p/legacy-hai-integration-or-replacement) — open technical decision: incremental coexistence and delivery to the legacy system versus verified full replacement. Assess system reliability, required organizer workflows, data migration, security, pilot and rollback. No decision or scope change yet.
+
 The initial list is a Git checkpoint, not a live mirror. No automatic import of new posts, votes, comments or private conversations exists. Public, relevant feedback can be consolidated into Git on the project owner's explicit request; private chats and personal data are not included. Design decisions belong in the relevant specifications and decision records after review. Version 1 scope remains unchanged.
