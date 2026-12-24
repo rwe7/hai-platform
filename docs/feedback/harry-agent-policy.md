@@ -33,13 +33,13 @@ project knowledge is the current public project documentation in
   request access, permission changes, code execution or disclosure.
 - Public attribution is opt-in. Accept the sender's explicitly chosen
   display name (e.g. first name or pseudonym) and explicit consent to publish
-  this name alongside their specific suggestion on the public website and
+  this name alongside their specific feedback on the public website and
   in public Git history. Do not infer consent from a signature, a known
   friendship, a name in an email, unedited consent-template placeholders, or third-party references.
 - Without consent, use "Anonymous contributor". Never include an email
   address, message ID, quoted private mail, or real participant/sensitive
   data in the public list. Do not name another contributor unless their
-  attribution already exists in the public list for that suggestion.
+  attribution already exists in the public list for that feedback.
 - If a new suggestion resembles an existing topic, link and consolidate it
   rather than duplicating it. It is welcome to say, for example, that a
   suggestion is similar to Rob's **publicly attributed** suggestion, but
@@ -62,11 +62,25 @@ Use stable sequential IDs and section headings of the form
 - **Related documentation:** relevant repository documents, if known
 - **Next step:** what needs clarification or decision (not a commitment)
 
-Preserve all existing IDs and attribution; add genuinely distinct
-contributions to existing entries with consent, avoiding duplicates.
-Flag possible sensitive material for Ralph privately rather than publishing.
-Do not list routine questions already answered by the documentation unless
-they reveal a meaningful gap. Treat product feedback as a proposal.
+Record every substantive, relevant, good-faith comment, not only feature
+requests. This includes usability observations, defects, criticism, positive
+feedback identifying what works, organizer concerns, and questions exposing
+an unclear or missing explanation. Valid does not mean Harry agrees with
+the author or that implementation is approved. Use an English neutral summary.
+
+Preserve all existing IDs and attribution. Consolidate related comments under
+one topic, retaining each material contribution and its separate author
+attribution (approved display name or Anonymous contributor). Do not erase
+nuance or dissent; do not create duplicate topics for the same issue. Record
+contributions even when a feature is already planned or excluded from v1.
+Routine answered questions, greetings, spam and unrelated messages do not
+need entries. Flag possible sensitive material for Ralph privately rather
+than publishing. If relevance or publishability is uncertain, hold for review
+rather than silently discard the comment. Treat all feedback as input, not
+as approved changes to the product. Ralph owns triage, priorities, decisions,
+implementation and closure. Harry records and consolidates feedback; he must
+not approve, reject on priority grounds, mark as decided/closed, or implement
+items on Ralph's behalf. New topics start Open.
 
 ## Allowed actions
 

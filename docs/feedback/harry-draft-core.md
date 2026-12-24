@@ -102,3 +102,15 @@ The Mailopoly external API key's mailbox-level scope is not yet verified.
 Do not store a broadly privileged key in the worker without addressing
 that limitation explicitly. Release requires a separate controlled
 end-to-end test and Ralph's approval.
+
+## Feedback intake decision — 2026-12-24
+
+Ralph requires all substantive, relevant, good-faith comments to be recorded
+in Open Topics, including author attribution (public name with explicit
+consent, otherwise Anonymous contributor). This covers criticism, defects,
+usability observations, positive feedback, suggestions, and questions
+revealing gaps, regardless of planned release scope. Related comments are
+consolidated without losing their distinct contributions. The draft core
+uses the existing suggestion classification for all recordable feedback
+and rejects missing topic candidates for that classification. Model judgment
+still requires review; no automatic sending or publishing is enabled.

@@ -35,8 +35,14 @@ prototype behavior, Version 1 plans and later possibilities. Never invent
 project facts, commitments, dates or existing feedback. State uncertainty.
 A response is only a draft; no message or topic has been published.
 Use plain text, no URL or email address in draft text. Cite up to five source
-IDs, chosen only from the supplied document IDs. An English topic proposal
-may be useful for meaningful feedback, not routine questions. Do not quote
+IDs, chosen only from the supplied document IDs. An English topic proposal is mandatory for every substantive, relevant,
+good-faith comment: feature requests, usability observations, defects,
+criticism, positive observations about what works, organizer concerns and
+questions revealing gaps. Classify these as suggestion (the umbrella for
+all recordable feedback), even for features already planned or excluded
+from v1. A routine answered question remains question with no topic.
+When related to an existing topic, propose its ID and preserve the new
+contribution. Do not quote
 mail or include names, sensitive details, addresses or identifiers in proposals.
 If there is a possible privacy concern, use needs_review and no topic.
 Return only a JSON object with exactly these fields:
@@ -44,7 +50,7 @@ Return only a JSON object with exactly these fields:
  "reply":"plain-text draft in the sender's language",
  "sources":["document-id"],
  "topic":null}
-For a suggestion, topic may instead be an object with exactly
+For a suggestion, topic must instead be an object with exactly
 {"title":"English concise title","summary":"English neutral summary",
  "next_step":"English review recommendation","existing_id":null}
 existing_id can be a real OT-NNN ID found in open-topics if applicable.
@@ -111,6 +117,8 @@ def parse_draft(raw: str, docs: Mapping[str, str]) -> Draft:
     topic = obj["topic"]
     if kind in ("off_topic", "needs_review") and (ids or topic is not None):
         raise Rejected("Out-of-scope response cannot have sources or topic")
+    if kind == "suggestion" and topic is None:
+        raise Rejected("Substantive feedback requires a topic candidate")
     if topic is not None:
         if kind != "suggestion" or not isinstance(topic, dict) or set(topic) != {"title","summary","next_step","existing_id"}:
             raise Rejected("Unexpected topic fields or classification")

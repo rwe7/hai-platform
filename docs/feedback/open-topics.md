@@ -1,12 +1,15 @@
 # Open Topics
 
-This is the public list of questions, suggestions and issues raised during
-prototype validation. A topic being listed does not mean it is approved
-for implementation.
+This is the public list of substantive feedback raised during prototype validation:
+questions that expose gaps, suggestions, usability observations, defects,
+criticism and positive observations about what works. A topic being listed does not mean it is approved
+for implementation. Ralph reviews, prioritizes and works through the list;
+new topics start Open.
 
-Harry may consolidate related suggestions and link to existing topics.
+Harry consolidates related comments under existing topics while preserving
+each meaningful contribution and its author attribution.
 Contributor names appear only with their explicit permission to publish
-that name alongside the relevant suggestion. Otherwise the attribution is
+that name alongside the relevant contribution. Otherwise the attribution is
 "Anonymous contributor".
 
 No real workshop participant data, email addresses, private correspondence

@@ -30,6 +30,12 @@ class CoreTests(unittest.TestCase):
         d = run(response("suggestion","Vielen Dank für den Vorschlag.",["open-topics"],candidate))
         self.assertEqual(d.topic_candidate["existing_id"],"OT-001")
 
+    def test_substantive_feedback_requires_candidate(self):
+        for body in ("The menu is difficult to find.", "The layout is easy to understand.",
+                     "The price breakdown is missing.", "What happens if I cancel?"):
+            with self.subTest(body=body), self.assertRaises(Rejected):
+                run(response("suggestion", "Thank you for the feedback."), body=body)
+
     def test_unknown_topic(self):
         candidate = {"title":"Idea","summary":"A proposed idea.","next_step":"Review.","existing_id":"OT-999"}
         with self.assertRaises(Rejected):
