@@ -35,3 +35,20 @@ User-provided screenshots from signed-out/incognito Chrome demonstrate:
 6. Only after acceptance, link portal and bounded widget from prototype; keep product architecture independent. Discourse and AWS diagnostics remain paused.
 
 Related: ADR 0008 and discourse-evaluation.md.
+
+## Discussion seeds (2026-12-24)
+
+The public [Open Topics board](https://hai-platform-feedback.userjot.com/feedback/open-topics) is the live source of reviewer discussion. The following six ideas have been published and verified with Pending status. They invite feedback; they do not amend Version 1 scope or promise implementation.
+
+| Topic | Motivation and discussion scope |
+|---|---|
+| [Organize carpooling for workshops](https://hai-platform-feedback.userjot.com/feedback/p/organize-carpooling-for-workshops) | Structured offers and requests for outbound and return journeys, departure points and times, seat availability and privacy. A comment includes an illustrative two-screen concept with fictional data, not an implemented feature. |
+| [Regional Locals and Community Weekends](https://hai-platform-feedback.userjot.com/feedback/p/regional-locals-and-community-weekends) | Subgroups of a community, recurring local events, registration and fees, configurable participation requirements (e.g. Level 1 or invited friends). |
+| [Consent-based community member directory](https://hai-platform-feedback.userjot.com/feedback/p/consent-based-community-member-directory) | Find members and contact details only within their visibility choices, with convenient mobile contact actions. |
+| [Organize member-led meetups and activities](https://hai-platform-feedback.userjot.com/feedback/p/organize-member-led-meetups-and-activities) | Members can arrange informal gatherings with permitted audiences and voluntary participation. |
+| [Private interest groups and discussions](https://hai-platform-feedback.userjot.com/feedback/p/private-interest-groups-and-discussions) | Member-created conversations and groups for shared interests, with appropriate audience controls and privacy. |
+| [Workshop communication beyond Google Groups](https://hai-platform-feedback.userjot.com/feedback/p/workshop-communication-beyond-google-groups) | Reduce barriers currently experienced by members without Google accounts, fragmented mailing lists and registration workflows. Event-specific organizer announcements are in Version 1; participant discussions and replacing mailing-list infrastructure are possible later extensions. Optional email notifications should not require a Google account. |
+
+The carpooling entry originated from the guest acceptance test with contributor initials RW. Its illustrative comment and the five new seed entries were published through the project administrator's account, so the service displays its public author name. UserJot assigns an initial vote to new submissions. Guest submissions should continue to use optional pseudonyms rather than full names.
+
+These topics complement the product vision and make current community pain points visible without expanding the production milestone. Keep the public project-feedback system separate from private community discussions in the eventual application.
