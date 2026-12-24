@@ -132,3 +132,9 @@ systems during normal operation.
 
 This ensures that participant registrations are never lost due to
 temporary failures of external systems.
+
+## Prototype feedback assistant
+
+Harry is a separate, event-driven feedback service for prototype validation,
+not part of the HumHub application or Version 1. See
+[Harry architecture and AI processing](feedback/harry-architecture.md).
