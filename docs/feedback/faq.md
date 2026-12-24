@@ -83,26 +83,46 @@ validation only, not for storing personal information.
 ## How can I share feedback or suggestions?
 
 Use the [feedback form](https://rwe7.github.io/hai-platform/about.html#about-form)
-or visit [Ask Harry](https://rwe7.github.io/hai-platform/project/ask-harry.html).
+or visit [Ask the project AI](https://rwe7.github.io/hai-platform/project/ask-harry.html).
 Honest feedback, including criticism, is especially welcome. You can
 also review the [Open Topics list](open-topics.md) to see whether a
 suggestion is already being discussed.
 
-## Who is Harry?
+## What is the project AI assistant?
 
-Harry is an AI project assistant for prototype feedback, not a human
-HAI representative. His planned email service answers project-related
-questions in the sender's language, including English, German and
-Dutch, using public project documents. Automated replies are currently
-being tested and are not yet enabled for external senders.
+It is a separate AI chatbot for prototype feedback, not a human HAI
+representative or the project owner's personal AI assistant. It is
+designed to answer questions about Community Platform using the public
+project documentation, including in English, German and Dutch.
+
+When the chatbot is enabled, your submitted text is processed by an
+AI service (Amazon Bedrock). AI answers can be incorrect. Only questions
+and feedback about this project are supported. Please do not enter
+personal or sensitive information such as participant details, health or
+intimate information, financial data, passwords or private correspondence.
+No email or personal ChatGPT account is needed.
+
+The chatbot is currently being prepared for a controlled test; public
+AI responses and automatic Open Topics publication are not enabled.
 
 ## Will my feedback be published with my name?
 
-Only if you explicitly agree to publish your chosen display name
-alongside your specific suggestion on the public website and in its
-public Git history. Otherwise, suggestions selected for the public list
-are anonymized. Do not send sensitive participant information.
-A topic in the list is a proposal, not a promise of implementation.
+No full real name or email address will appear in Open Topics. The
+planned public list uses anonymous attribution or a short chosen
+two-letter code or initials only with explicit consent for that contribution.
+A code is optional, can be reused during a browser session, and is not
+required for an ordinary question.
+The public website and Git history are public. A topic is a proposal,
+not a promise of implementation.
+
+## Can other visitors read my original questions?
+
+No public access to original questions or private answers is planned.
+The interface will show your current answer. A future restricted
+administrator review history is planned to help the project owner review
+feedback and AI quality. The site will explain its use and retention
+before collecting real feedback. The initial technical test does not
+store messages. Please do not include personal or sensitive information.
 
 ## When will the platform be available for real workshops?
 

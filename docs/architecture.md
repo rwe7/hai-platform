@@ -135,6 +135,6 @@ temporary failures of external systems.
 
 ## Prototype feedback assistant
 
-Harry is a separate, event-driven feedback service for prototype validation,
+The project AI is a separate, direct web feedback service for prototype validation,
 not part of the HumHub application or Version 1. See
-[Harry architecture and AI processing](feedback/harry-architecture.md).
+[Project AI architecture and processing](feedback/harry-architecture.md).

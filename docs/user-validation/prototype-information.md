@@ -110,16 +110,19 @@ The feedback form remains the recommended way for everyone else.
 
 ---
 
-## Ask Harry
+## Ask the project AI
 
-You can ask the AI project assistant questions or suggest improvements by
-email in your preferred language, including Dutch, German and English.
-See [Ask Harry](https://rwe7.github.io/hai-platform/project/ask-harry.html)
-for the email link and current pilot status. Use `[HAI-Platform]` in the
-subject. The [Open Topics](https://rwe7.github.io/hai-platform/project/open-topics.html)
-list is maintained in English. You can explicitly opt in to attribution
-with your chosen display name; otherwise your suggestion is anonymized.
-The website and its Git history are public. Do not send sensitive data.
+The [project AI assistant](https://rwe7.github.io/hai-platform/project/ask-harry.html)
+is a planned direct chatbot for questions and feedback about this project,
+in your preferred language. It is not a human. When enabled, submitted
+text is processed by Amazon Bedrock and AI answers may be incorrect.
+Do not enter personal or sensitive information. The assistant is in
+controlled test preparation, not generally available yet.
+
+The [Open Topics](https://rwe7.github.io/hai-platform/project/open-topics.html)
+list is maintained in English. Explicit consent is required to publish
+your chosen display name for a specific contribution; otherwise it is
+anonymous. The public website and Git history are public.
 
 ## Questions?
 

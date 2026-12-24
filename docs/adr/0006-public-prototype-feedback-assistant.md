@@ -1,6 +1,6 @@
 # ADR-0006 Public prototype feedback assistant
 
-Status: Accepted
+Status: Superseded by [ADR-0007](0007-direct-project-ai-feedback.md)
 Date: 2026-12-23
 
 ## Context

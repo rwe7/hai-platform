@@ -28,19 +28,19 @@ Entry: the home page (`index.html`) → **Start the walkthrough**.
 The HumHub PHP module under `modules/prototype/` remains the **source**.
 `static/` is the **published snapshot** for validation.
 
-## Public documentation and Harry
+## Public documentation and direct project AI
 
 The Pages workflow runs `node tools/static-export/publish-project-docs.cjs`
 prior to uploading the static artifact. It renders a fixed allowlist of
 public Markdown files and adds links to Documentation, Open Topics and
-Ask Harry to the existing prototype navigation. The local export also
-runs this command. No Gmail credentials or private email content go into
-GitHub Pages.
+the project AI to the existing prototype navigation. The local export also
+runs this command. The direct assistant calls a separate HTTPS API once enabled; no access
+codes, credentials or sensitive input belong in GitHub Pages.
 
 The canonical open topics file is `docs/feedback/open-topics.md`. A commit
 to this file triggers a Pages deployment; no local HumHub export is needed.
 The topic pages are generated, not edited manually. The assistant's release
-gate and consent rules are in [Harry's policy](../feedback/harry-agent-policy.md).
+gate and consent rules are in [the AI policy](../feedback/harry-agent-policy.md).
 
 ## One-time GitHub setup
 

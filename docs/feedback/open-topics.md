@@ -8,9 +8,10 @@ new topics start Open.
 
 Harry consolidates related comments under existing topics while preserving
 each meaningful contribution and its author attribution.
-Contributor names appear only with their explicit permission to publish
-that name alongside the relevant contribution. Otherwise the attribution is
-"Anonymous contributor".
+Full real names and email addresses do not appear in the public list.
+A short chosen alias or initials may appear only with explicit permission
+to publish that identifier alongside the relevant contribution. Otherwise
+the attribution is "Anonymous contributor".
 
 No real workshop participant data, email addresses, private correspondence
 or sensitive personal information belongs here.

@@ -207,3 +207,42 @@ type values or incomplete identity require review before production.
 The earlier shape diagnostic stack is still deployed; remove after use.
 The temporary agent and triggers were retired; revoke the test key in
 Mailopoly if not already done. No worker deployment has yet started.
+
+## Architecture pivot — 2026-12-24
+
+The owner chose direct web feedback instead of email, because the Bedrock
+assistant is independent of personal ChatGPT. [ADR-0007](../adr/0007-direct-project-ai-feedback.md)
+and [direct architecture](harry-architecture.md) supersede all planned
+Gmail/mailbox steps above. The previous synthetic proofs remain historical.
+No mailbox credentials are needed. Reuse the draft core; start a controlled
+web test with an AI disclosure, project-only warning, private access code,
+and enforceable request bounds. Public topic commits remain disabled.
+
+The direct pilot implementation adds `web_feedback.py` and
+`deploy-web-feedback.py` with an access-code-protected HTTP API, one
+concurrent Lambda invocation, ten permitted model requests per UTC day,
+and a pinned public document snapshot. All replies and topic proposals
+remain previews, with no message storage or public writes. This is a
+small synchronous pilot: API Gateway's response deadline may require
+an asynchronous job design if model latency is too high. The code is
+prepared locally; no AWS deployment or public model access is claimed.
+
+The owner additionally wants the future web assistant to display only the
+current answer to a visitor and to maintain original questions, answers,
+known identities and outcomes in a restricted administrator history for
+quality/feedback review. Public topics use anonymous attribution or a
+consented short alias/initials, never a full real name or email address.
+An individual invitation or future account is necessary to identify a
+reviewer; the shared technical pilot code is not an identity mechanism.
+A proposed short retention period of 30 days and explicit disclosure
+must be agreed before real feedback storage. No such audit store is
+implemented in the first technical pilot. The owner will not have to
+approve ordinary AI answers manually after release; uncertain/sensitive
+cases and topic triage remain reviewable.
+
+Public contribution attribution refinement: an optional two-letter code
+chosen by the reviewer (or Anonymous) may be retained for that browser
+session; it is not required for ordinary questions or a verified unique
+identity. Show the public summary and code before consent. No email-based
+identifier or full name. This is planned for the publication stage, not
+implemented by the nonpublishing technical pilot.
