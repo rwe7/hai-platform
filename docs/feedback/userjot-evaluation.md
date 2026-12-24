@@ -16,12 +16,21 @@ Evaluate a hosted project-feedback service, separate from the production platfor
 - Portal still shows no chat entry point in the signed-in administrator session, including Help Center; signed-out validation is the next gate. Do not equate enabled settings with working guest access.
 - No real feedback, invitations, paid upgrade, or GitHub Pages integration yet.
 
+## Guest acceptance tests (2026-12-24)
+
+User-provided screenshots from signed-out/incognito Chrome demonstrate:
+
+- Guest chat works without account creation. Juno answered a German question about carpooling accurately: not available in the prototype, explicitly excluded from Version 1, possible later without commitment. It linked Version 1 and drafted an English request.
+- After explicit visitor consent, Juno created the public Open Topics entry **Organize carpooling for workshops** with English title and description, Pending status, one vote and `Submitted by: RW` in the description. Author identity is displayed as Guest, not an authenticated user. This is a genuine project suggestion used as a test.
+- A new guest session asked the equivalent question in Dutch. Juno answered in Dutch, referenced existing scope, surfaced the existing request and suggested voting for it. The list still contained one entry, not a duplicate. Cross-language recognition passed for this example.
+- Full knowledge coverage, English answers, privacy/off-topic refusal, guest comments, administrator access to originals, limits after trial and public comment automation remain to be verified. No paid upgrade or live prototype integration yet.
+
 ## Next verification
 
 1. Verify actual retrieval and document coverage from the published crawl.
-2. Test public portal in a signed-out browser; if needed use a separate test page with the official v3 widget snippet, without adding it to the live prototype yet.
-3. Test English, German, Dutch and off-topic refusal; test difference between prototype and production.
-4. Test guest submission and discussion, Juno's duplicate detection and English consolidated request with visitor confirmation, optional pseudonym, and administrator access to originals. Verify cost controls in Free.
+2. Guest portal test passed; a separate widget test is only needed if embedding is later selected.
+3. Check English and off-topic refusal; German and Dutch passed in the guest carpooling example. Test broader prototype versus production distinction.
+4. Guest submission, English request with confirmation, contributor pseudonym and cross-language duplicate recognition passed in the example. Test guest comments, additional contributions, administrator access to originals and cost controls in Free.
 5. Check privacy and moderation capabilities that remain after trial. Public moderation approval is a paid feature; do not rely on trial-only options. Verify whether public comments receive AI responses or only private conversations.
 6. Only after acceptance, link portal and bounded widget from prototype; keep product architecture independent. Discourse and AWS diagnostics remain paused.
 
