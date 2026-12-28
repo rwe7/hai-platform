@@ -94,6 +94,104 @@ An offering can be displayed to several participants while referring to the
 same underlying capacity. Do not model each alternative offer as a separate
 physical supply unless that inventory is truly independent.
 
+### 2.1 Simplified model — alternative for discussion
+
+**Status: Discussion proposal only (2026-12-29).** This is a candidate
+simplification of the model above, not an accepted domain model, database
+design, implementation instruction or change to Version 1 scope. The
+existing distinctions remain useful for expressing business rules. Review
+the alternative with organizers before deciding which concepts need their
+own persistent representation.
+
+The starting point can be three primary domain concepts:
+
+| Concept | Question it answers | Minimal information |
+|---|---|---|
+| Resource Offering | What is available for this Event? | Category, quantity unit, capacity mode, applicable period; optional pool or identifiable units and approved pricing reference |
+| Resource Request | What does this participant want? | Registration reference, requested offering, quantity, interval, preferences and required conditions |
+| Resource Allocation | What has been committed to this participant? | Request reference, selected offering, committed quantity and interval, commitment status; optional specific resource unit, confirmation and change history |
+
+In this alternative, a reservation of capacity and the later assignment of
+a specific resource unit are **stages of the same allocation commitment**,
+not two independent capacity-consuming bookings. A reservation can exist
+before a room or trip is selected only if authoritative capacity is known.
+Otherwise the request stays open. Adding or changing the specific unit
+updates the existing commitment; it does not reserve the quantity again.
+For a pooled resource, a quantity can be confirmed without any individual
+unit identifier. A request can remain unfulfilled without an allocation.
+
+```mermaid
+flowchart TD
+    O["Resource Offering: what is available"] --> Q["Resource Request: what is wanted"]
+    R["Registration"] --> Q
+    Q --> A["Resource Allocation: what is committed"]
+    A --> H["Reserve capacity"]
+    H --> U["Assign specific unit, if needed"]
+    U --> C["Confirm to participant"]
+    H --> C
+```
+
+Examples of the same basic interaction:
+
+| Offering | Participant request | Allocation or outcome |
+|---|---|---|
+| BackJack rental | One BackJack | One item reserved; no serial number needed |
+| Twin room | One bed for the workshop nights | Reserve one bed; later assign room 12, optionally a bed identifier |
+| Larger shared room / dormitory | One sleeping place | One place in the relevant room or pool |
+| Tent or motorhome pitch | One pitch for the relevant nights | One pitch reserved; identify the pitch only if needed |
+| External accommodation | Self-arranged hotel stay | Record the choice; no organizer-managed booking or capacity promise |
+| Vegetarian meals | Vegetarian food | Record demand for the relevant meal periods; confirmation if appropriate |
+| Special dietary requirement | A specific dietary need | Restricted requirement for kitchen review; never infer fulfillment from a quantity count |
+| Railway-station pickup | One seat after a stated arrival time | Reserve a seat on a compatible scheduled trip; communicate pickup details |
+
+#### What remains necessary
+
+- Keep requested preferences separate from committed quantities. An open
+  request or an alternative is not a reservation. Allow cancellation and
+  release without losing the relevant history.
+- Resource Type, Pool, Unit, Constraint and Venue remain useful supporting
+  concepts or configuration references. Introduce separate entities only
+  when genuine shared capacity, independently identifiable units or other
+  business requirements justify them. Three primary domain concepts do
+  not imply precisely three database tables.
+- Capacity modes (finite, period-based, demand-only and external) must
+  remain explicit. Shared inventory, exclusive room bookings, overlapping
+  intervals and specific unit occupancy must be checked without double
+  counting. Preserve the deterministic, atomic and concurrency-safe
+  validation described in Sections 3 and 4.
+- Keep hard constraints separate from preferences, and distinguish
+  operational fulfillment from the participant-facing confirmation.
+  Pricing, payments, eligibility, privacy and system-of-record boundaries
+  remain unchanged. Preserve submitted registration choices, existing
+  commitments and communications when configurations change.
+- Use the bounded Event customization contract for supported offering
+  properties. Do not add a new schema or custom allocation algorithm for
+  each workshop; new unsupported business semantics still require review.
+
+#### Organizer workflow
+
+Present the common interaction as **Requests → Assign → Confirm**.
+An organizer first sees outstanding requests and available capacity,
+then reserves or assigns the appropriate resource manually, and finally
+communicates the confirmed arrangement to the participant. Reservation
+and unit assignment may happen together or on different days. For
+demand-only options, the assignment step may be unnecessary.
+
+A shared resource workspace can use a simple overview of capacities,
+commitments and unassigned requests, with a more detailed room or trip
+view only where necessary. Participants see their own arrangements in
+the relevant section of Event Home. No optimizer, runtime AI, drag-and-drop
+scheduler or separate application for each resource type is implied.
+
+**Questions to validate:** Is this simple interaction sufficient for actual
+organizer work? Which real cases require separate reservation and
+assignment histories, multiple or partial commitments, or more detailed
+capacity rules? Which distinctions are needed for the pilot, and which
+can be deferred? Discuss these questions in the
+[Workshop Resource Management Open Topic](https://hai-platform-feedback.userjot.com/feedback/p/workshop-resource-management).
+No implementation or Version 1 scope change follows from this proposal
+without a separate reviewed decision.
+
 ## 3. Capacity and constraints
 
 ### Capacity modes
