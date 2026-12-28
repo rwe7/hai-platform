@@ -1,5 +1,7 @@
 # Community Platform — direct project AI architecture
 
+> **Historical design, not active:** This document describes the paused custom AWS feedback experiment. Current operations use UserJot/Juno and [ADR-0012](../adr/0012-userjot-canonical-discussion-forum.md); the former Git topic-writing and review workflow below is not authorized for the current prototype.
+
 ## Scope and status
 
 [ADR-0007](../adr/0007-direct-project-ai-feedback.md) supersedes the

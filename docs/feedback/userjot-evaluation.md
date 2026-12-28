@@ -36,30 +36,10 @@ User-provided screenshots from signed-out/incognito Chrome demonstrate:
 
 Related: ADR 0008 and discourse-evaluation.md.
 
-## Discussion seeds (2026-12-24)
+## Publication verification (2026-12-24 and 2026-12-28)
 
-The public [Open Topics board](https://hai-platform-feedback.userjot.com/feedback/open-topics) is the live source of reviewer discussion. The following six ideas have been published and verified with Pending status. They invite feedback; they do not amend Version 1 scope or promise implementation.
+Initial seed entries and subsequent updates were published and visibly verified in the public [Open Topics board](https://hai-platform-feedback.userjot.com/feedback/open-topics). A guest test confirmed duplicate recognition; later related topics were supplemented by comments rather than duplicate requests. Guest submissions should continue to use optional pseudonyms. The administrator's account displays its public author name. No Version 1 commitment or private data was published.
 
-| Topic | Motivation and discussion scope |
-|---|---|
-| [Organize carpooling for workshops](https://hai-platform-feedback.userjot.com/feedback/p/organize-carpooling-for-workshops) | Structured offers and requests for outbound and return journeys, departure points and times, seat availability and privacy. A comment includes an illustrative two-screen concept with fictional data, not an implemented feature. |
-| [Regional Locals and Community Weekends](https://hai-platform-feedback.userjot.com/feedback/p/regional-locals-and-community-weekends) | Subgroups of a community, recurring local events, registration and fees, configurable participation requirements (e.g. Level 1 or invited friends). |
-| [Consent-based community member directory](https://hai-platform-feedback.userjot.com/feedback/p/consent-based-community-member-directory) | Find members and contact details only within their visibility choices, with convenient mobile contact actions. |
-| [Organize member-led meetups and activities](https://hai-platform-feedback.userjot.com/feedback/p/organize-member-led-meetups-and-activities) | Members can arrange informal gatherings with permitted audiences and voluntary participation. |
-| [Private interest groups and discussions](https://hai-platform-feedback.userjot.com/feedback/p/private-interest-groups-and-discussions) | Member-created conversations and groups for shared interests, with appropriate audience controls and privacy. |
-| [Workshop communication beyond Google Groups](https://hai-platform-feedback.userjot.com/feedback/p/workshop-communication-beyond-google-groups) | Reduce barriers currently experienced by members without Google accounts, fragmented mailing lists and registration workflows. Event-specific organizer announcements are in Version 1; participant discussions and replacing mailing-list infrastructure are possible later extensions. Optional email notifications should not require a Google account. |
+## Canonical discussion forum (2026-12-28)
 
-The carpooling entry originated from the guest acceptance test with contributor initials RW. Its illustrative comment and the five new seed entries were published through the project administrator's account, so the service displays its public author name. UserJot assigns an initial vote to new submissions. Guest submissions should continue to use optional pseudonyms rather than full names.
-
-These topics complement the product vision and make current community pain points visible without expanding the production milestone. Keep the public project-feedback system separate from private community discussions in the eventual application.
-
-## Discussion updates (2026-12-28)
-
-Board and existing topics inspected in the signed-in project account before
-publication. A new [notification preferences and birthday reminders](https://hai-platform-feedback.userjot.com/feedback/p/personal-notification-preferences-and-birthday-reminders) topic
-was published with a detail comment. Existing regional and legacy topics
-received one relevant supplement each to avoid duplicates. All three public
-results were visibly verified. No personal future backlog or restricted
-legacy material was posted. No Version 1 commitment. Juno knowledge
-retrieval of these updates remains to be verified separately; administrator
-view does not establish guest chat behavior.
+See [ADR-0012](../adr/0012-userjot-canonical-discussion-forum.md). Topic lists and discussion details are maintained exclusively in UserJot; this evaluation log records verification, not the content of active topics. The old Git checkpoint is available in Git history, not maintained separately. Juno's answer quality and coverage remain a distinct acceptance test.

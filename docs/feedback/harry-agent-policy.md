@@ -1,5 +1,7 @@
 # Community Platform — Project AI Assistant Policy
 
+> **Historical design, not active:** This document describes the paused custom AWS feedback experiment. Current operations use UserJot/Juno and [ADR-0012](../adr/0012-userjot-canonical-discussion-forum.md); the former Git topic-writing and review workflow below is not authorized for the current prototype.
+
 ## Purpose and disclosure
 
 The Community Platform AI assistant is a separate AWS Bedrock application,

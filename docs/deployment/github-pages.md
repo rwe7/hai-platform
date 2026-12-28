@@ -32,7 +32,7 @@ The HumHub PHP module under `modules/prototype/` remains the **source**.
 
 The Pages workflow and local static export run `node tools/static-export/publish-project-docs.cjs`. It renders an allowlist of public Markdown documents and adds navigation links for Documentation, FAQ, Open Topics and Juno. The local `project/ask-harry.html` path remains a compatibility link to the new hosted feedback service, not an AWS chat form. The generated home and About pages recommend Juno and offer direct feedback as an alternative. No widget, secrets or AWS inference calls are needed in the static site.
 
-[UserJot](https://hai-platform-feedback.userjot.com) hosts live feedback. `docs/feedback/open-topics.md` is a public index and checkpoint, not an automatically updated replica. The earlier self-hosted AWS approach is paused; see [UserJot evaluation](../feedback/userjot-evaluation.md). No user data, original private chats or credentials belong in Git. Review public contributions and update project documentation when the owner requests it.
+[UserJot](https://hai-platform-feedback.userjot.com) hosts live feedback. `docs/feedback/open-topics.md` is only a public entry point to the sole authoritative discussion forum; neither the site nor Git maintains a topic list or discussion mirror. UserJot owns topic details, comments, votes and statuses. See [ADR-0012](../adr/0012-userjot-canonical-discussion-forum.md). The earlier self-hosted AWS approach is paused; see [UserJot evaluation](../feedback/userjot-evaluation.md). No user data, original private chats or credentials belong in Git. Review public contributions and update project documentation when the owner requests it.
 
 ## Internationalization
 

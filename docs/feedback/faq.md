@@ -103,7 +103,7 @@ Juno can prepare an English proposal and ask you to confirm before publishing. U
 
 ## Can other visitors read my original questions?
 
-The public feedback board shows published topics and comments, not private chat conversations. The project administrator may review conversations in UserJot. Do not enter sensitive information. The project's documentation is stored in Git; live feedback is hosted by UserJot and is not automatically synchronized into Git.
+The public feedback board shows published topics and comments, not private chat conversations. The project administrator may review conversations in UserJot. Do not enter sensitive information. UserJot is the sole discussion forum; GitHub stores project documentation and reviewed decisions, not a duplicate topic list.
 
 ## When will the platform be available for real workshops?
 

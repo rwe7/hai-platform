@@ -2515,10 +2515,6 @@
     "Können andere Besucher meine ursprünglichen Fragen lesen?",
     "Kunnen andere bezoekers mijn oorspronkelijke vragen lezen?"
   ],
-  "The public feedback board shows published topics and comments, not private chat conversations. The project administrator may review conversations in UserJot. Do not enter sensitive information. The project's documentation is stored in Git; live feedback is hosted by UserJot and is not automatically synchronized into Git.": [
-    "Das öffentliche Feedback-Board zeigt veröffentlichte Themen und Kommentare, keine privaten Chat-Verläufe. Der Projektadministrator kann Unterhaltungen in UserJot einsehen. Gib keine sensiblen Informationen ein. Die Projektdokumentation liegt in Git; Live-Feedback wird bei UserJot gehostet und nicht automatisch mit Git synchronisiert.",
-    "Het openbare feedbackbord toont gepubliceerde onderwerpen en opmerkingen, geen privéchatgesprekken. De projectbeheerder kan gesprekken in UserJot bekijken. Voer geen gevoelige informatie in. De projectdocumentatie staat in Git; livefeedback wordt gehost bij UserJot en niet automatisch naar Git gesynchroniseerd."
-  ],
   "When will the platform be available for real workshops?": [
     "Wann ist die Plattform für echte Workshops verfügbar?",
     "Wanneer is het platform beschikbaar voor echte workshops?"
@@ -2594,74 +2590,6 @@
   ", or submit feedback directly. Guest chat does not require an account. Confirm sanitized proposals before publication, and use optional initials or an alias instead of a real name or email address. Do not publish private or sensitive information.": [
     " oder reiche Feedback direkt ein. Der Gast-Chat benötigt kein Konto. Bestätige bereinigte Vorschläge vor Veröffentlichung; verwende optional Initialen oder einen Kurznamen statt echtem Namen oder E-Mail-Adresse. Veröffentliche keine privaten oder sensiblen Informationen.",
     " of dien feedback rechtstreeks in. Gastchat vereist geen account. Bevestig opgeschoonde voorstellen vóór publicatie en gebruik eventueel initialen of een alias in plaats van een echte naam of e-mailadres. Publiceer geen privé- of gevoelige informatie."
-  ],
-  "Initial discussion topics (2026-12-24)": [
-    "Erste Diskussionsthemen (24.12.2026)",
-    "Eerste discussieonderwerpen (24-12-2026)"
-  ],
-  "Organize carpooling for workshops": [
-    "Organize carpooling for workshops",
-    "Organize carpooling for workshops"
-  ],
-  "— includes a visual future concept.": [
-    "– mit einem visuellen Konzept für die Zukunft.",
-    "– bevat een visueel toekomstconcept."
-  ],
-  "Regional Locals and Community Weekends": [
-    "Regional Locals and Community Weekends",
-    "Regional Locals and Community Weekends"
-  ],
-  "Consent-based community member directory": [
-    "Consent-based community member directory",
-    "Consent-based community member directory"
-  ],
-  "Organize member-led meetups and activities": [
-    "Organize member-led meetups and activities",
-    "Organize member-led meetups and activities"
-  ],
-  "Private interest groups and discussions": [
-    "Private interest groups and discussions",
-    "Private interest groups and discussions"
-  ],
-  "Workshop communication beyond Google Groups": [
-    "Workshop communication beyond Google Groups",
-    "Workshop communication beyond Google Groups"
-  ],
-  "Legacy HAI Integration or Replacement": [
-    "Legacy HAI Integration or Replacement",
-    "Legacy HAI Integration or Replacement"
-  ],
-  "— open technical decision: incremental coexistence and delivery to the legacy system versus verified full replacement. Assess system reliability, required organizer workflows, data migration, security, pilot and rollback. No decision or scope change yet.": [
-    "– offene technische Entscheidung: graduelle Koexistenz und Datenübertragung zum Altsystem oder überprüfter vollständiger Ersatz. Systemzuverlässigkeit, notwendige Organisator-Abläufe, Datenmigration, Sicherheit, Pilot und Rückfalloption bewerten. Noch keine Entscheidung oder Umfangsänderung.",
-    "– open technische beslissing: geleidelijke samenwerking en overdracht naar het oude systeem of gecontroleerde volledige vervanging. Beoordeel betrouwbaarheid, vereiste organisatorprocessen, gegevensmigratie, veiligheid, pilot en terugvaloptie. Nog geen besluit of wijziging van de reikwijdte."
-  ],
-  "Secure, Accessible Community Onboarding": [
-    "Secure, Accessible Community Onboarding",
-    "Secure, Accessible Community Onboarding"
-  ],
-  "— discuss invitations using existing email lists with permission and data-protection review, initial account activation, membership verification, account recovery, and stronger authentication for privileged roles versus ordinary members. No approval to invite members or adopt a particular authentication policy yet.": [
-    "– Einladungen über bestehende E-Mail-Listen mit Zustimmung und Datenschutzprüfung, erstmalige Kontoaktivierung, Mitgliedschaftsprüfung, Kontowiederherstellung und stärkere Authentifizierung für privilegierte Rollen gegenüber normalen Mitgliedern diskutieren. Noch keine Genehmigung, Mitglieder einzuladen oder eine bestimmte Authentifizierungsregel einzuführen.",
-    "– bespreek uitnodigingen met bestaande e-maillijsten met toestemming en privacytoetsing, eerste accountactivatie, lidmaatschapsverificatie, accountherstel en sterkere authenticatie voor rollen met extra rechten tegenover gewone leden. Nog geen toestemming om leden uit te nodigen of een bepaald authenticatiebeleid te kiezen."
-  ],
-  "Technology, Privacy and Governance Transparency": [
-    "Technology, Privacy and Governance Transparency",
-    "Technology, Privacy and Governance Transparency"
-  ],
-  "— member-facing disclosure of software, service providers, hosting locations, ownership, administrator access, data purposes and retention, security and recovery measures, AI processing, and operational continuity. Propose a plain-language transparency page before production data is collected; production decisions and security verification remain open.": [
-    "– Offenlegung von Software, Dienstleistern, Hosting-Standorten, Eigentümerschaft, Administratorzugriff, Datenzwecken und Aufbewahrung, Sicherheits- und Wiederherstellungsmaßnahmen, KI-Verarbeitung und Betriebskontinuität gegenüber Mitgliedern. Leicht verständliche Transparenzseite vor Erhebung von Produktionsdaten vorschlagen; Produktionsentscheidungen und Sicherheitsprüfung bleiben offen.",
-    "– transparante informatie voor leden over software, dienstverleners, hostinglocaties, eigendom, beheerderstoegang, gegevensdoelen en bewaartermijnen, beveiliging en herstel, AI-verwerking en operationele continuïteit. Stel een begrijpelijke transparantiepagina voor voordat productiegegevens worden verzameld; productiebesluiten en veiligheidsverificatie blijven open."
-  ],
-  "Confidential Post-Workshop Feedback": [
-    "Confidential Post-Workshop Feedback",
-    "Confidential Post-Workshop Feedback"
-  ],
-  "— optional event-specific post-workshop questionnaires, visible completion status, templates, confidential access and retention, aggregate reports and possible privacy-preserving AI-assisted summaries. Future feature proposal, not a Version 1 commitment.": [
-    "– optionale Workshop-spezifische Fragebögen nach dem Workshop, sichtbarer Bearbeitungsstatus, Vorlagen, vertraulicher Zugang und Aufbewahrung, aggregierte Berichte und mögliche datenschutzfreundliche KI-Zusammenfassungen. Künftiger Funktionsvorschlag, keine Zusage für Version 1.",
-    "– optionele workshopspecifieke vragenlijsten na afloop, zichtbare voltooiingsstatus, sjablonen, vertrouwelijke toegang en bewaartermijnen, geaggregeerde rapporten en mogelijke privacyvriendelijke AI-samenvattingen. Toekomstig functievoorstel, geen toezegging voor versie 1."
-  ],
-  "The initial list is a Git checkpoint, not a live mirror. No automatic import of new posts, votes, comments or private conversations exists. Public, relevant feedback can be consolidated into Git on the project owner's explicit request; private chats and personal data are not included. Design decisions belong in the relevant specifications and decision records after review. Version 1 scope remains unchanged.": [
-    "Die Anfangsliste ist ein Git-Zwischenstand, kein Live-Abbild. Neue Beiträge, Stimmen, Kommentare und private Unterhaltungen werden nicht automatisch importiert. Öffentliches, relevantes Feedback kann auf ausdrücklichen Wunsch des Projekteigentümers in Git zusammengeführt werden; private Chats und personenbezogene Daten bleiben ausgeschlossen. Designentscheidungen gehören nach Prüfung in die entsprechenden Spezifikationen und Entscheidungsprotokolle. Der Umfang von Version 1 bleibt unverändert.",
-    "De initiële lijst is een Git-checkpoint, geen livekopie. Nieuwe berichten, stemmen, opmerkingen en privégesprekken worden niet automatisch geïmporteerd. Openbare relevante feedback kan op uitdrukkelijk verzoek van de projecteigenaar in Git worden samengevoegd; privéchats en persoonlijke gegevens blijven buiten beschouwing. Ontwerpbeslissingen horen na beoordeling in de betreffende specificaties en beslisdocumenten. De reikwijdte van versie 1 blijft ongewijzigd."
   ],
   "Reusable profiles · Community Platform": [
     "Wiederverwendbare Profile · Community Platform",
@@ -4019,14 +3947,6 @@
     "So erkundest du den Prototyp (v1.3)",
     "Zo verken je het prototype (v1.3)"
   ],
-  "Voluntary Community Member Profiles": [
-    "Voluntary Community Member Profiles",
-    "Voluntary Community Member Profiles"
-  ],
-  "— voluntary self-maintained introductions, interests, images and external links, with field-level visibility and separation from private registration data. Future feature proposal, not a Version 1 commitment.": [
-    "– freiwillige, selbst gepflegte Kurzvorstellungen, Interessen, Bilder und externe Links; Sichtbarkeit pro Feld und Trennung von privaten Anmeldedaten. Künftiger Funktionsvorschlag, keine Zusage für Version 1.",
-    "– vrijwillige, zelf beheerde introducties, interesses, afbeeldingen en externe links, met zichtbaarheid per veld en scheiding van privé-inschrijfgegevens. Toekomstig functievoorstel, geen toezegging voor versie 1."
-  ],
   "Open Topics and published discussions are maintained in English. You can ask Juno questions and prepare feedback in German, English or Dutch.": [
     "Offene Punkte und veröffentlichte Diskussionen werden auf Englisch geführt. Du kannst Juno auf Deutsch, Englisch oder Niederländisch Fragen stellen und Feedback vorbereiten.",
     "Openstaande punten en gepubliceerde discussies worden in het Engels bijgehouden. Je kunt Juno in het Duits, Engels of Nederlands vragen stellen en feedback voorbereiden."
@@ -4059,36 +3979,20 @@
     "Aktion",
     "Actie"
   ],
-  "Personal notification preferences and birthday reminders": [
-    "Persönliche Benachrichtigungseinstellungen und Geburtstagserinnerungen",
-    "Persoonlijke meldingsvoorkeuren en verjaardagsherinneringen"
+  "UserJot is the sole authoritative forum for open feature discussions, suggestions, usability feedback and bug reports. All current topics, their descriptions, discussion threads, comments, votes and statuses are hosted there. This page is only the entry point; no separate topic list or discussion mirror is maintained in GitHub or the prototype.": [
+    "UserJot ist das einzige maßgebliche Forum für offene Feature-Diskussionen, Vorschläge, Rückmeldungen zur Bedienung und Fehlermeldungen. Alle aktuellen Themen, ihre Beschreibungen, Diskussionen, Kommentare, Stimmen und Bearbeitungsstatus liegen dort. Diese Seite ist nur der Einstieg; in GitHub und im Prototyp wird keine separate Themenliste oder Kopie der Diskussionen gepflegt.",
+    "UserJot is het enige gezaghebbende forum voor open discussies over functies, voorstellen, gebruikservaringen en foutmeldingen. Alle actuele onderwerpen, beschrijvingen, discussies, opmerkingen, stemmen en statussen worden daar bijgehouden. Deze pagina is alleen het toegangspunt; in GitHub of het prototype wordt geen afzonderlijke onderwerpenlijst of kopie van discussies bijgehouden."
   ],
-  "Regional Locals and Community Weekends (regional relevance supplement)": [
-    "Regionale Locals und Community Weekends (Ergänzung zur regionalen Relevanz)",
-    "Regionale Locals en Community Weekends (aanvulling over regionale relevantie)"
+  "Use Juno, UserJot's AI assistant, to ask questions and prepare feedback, or participate directly on the board. The project owner reviews and prioritizes feedback. A published topic is not a commitment to implementation.": [
+    "Nutze Juno, den KI-Assistenten von UserJot, um Fragen zu stellen und Feedback vorzubereiten, oder diskutiere direkt im Board. Der Projekteigentümer prüft und priorisiert das Feedback. Ein veröffentlichtes Thema ist keine Umsetzungszusage.",
+    "Gebruik Juno, de AI-assistent van UserJot, om vragen te stellen en feedback voor te bereiden, of neem rechtstreeks deel aan het forum. De projecteigenaar beoordeelt en prioriteert feedback. Een gepubliceerd onderwerp is geen implementatiebelofte."
   ],
-  "Legacy HAI Integration or Replacement (analysis-first supplement)": [
-    "HAI-Altsystem integrieren oder ersetzen (Ergänzung: Analyse zuerst)",
-    "Oud HAI-systeem integreren of vervangen (aanvulling: eerst analyseren)"
+  "GitHub remains the authoritative source for project architecture, specifications and reviewed decisions. Only relevant findings and agreed decisions are incorporated into those documents after review; individual discussion threads are not copied. Version 1 scope remains unchanged.": [
+    "GitHub bleibt die maßgebliche Quelle für Projektarchitektur, Spezifikationen und überprüfte Entscheidungen. Nur relevante Erkenntnisse und abgestimmte Entscheidungen werden nach Prüfung in diese Dokumente übernommen; einzelne Diskussionsverläufe werden nicht kopiert. Der Umfang von Version 1 bleibt unverändert.",
+    "GitHub blijft de gezaghebbende bron voor projectarchitectuur, specificaties en beoordeelde besluiten. Alleen relevante inzichten en overeengekomen besluiten worden na beoordeling in die documenten opgenomen; afzonderlijke discussies worden niet gekopieerd. De reikwijdte van versie 1 blijft ongewijzigd."
   ],
-  "Architecture and future design horizons": [
-    "Architektur und zeitliche Planungshorizonte",
-    "Architectuur en toekomstige planningshorizonten"
-  ],
-  "Legacy transition strategy": [
-    "Migrationsstrategie für das Altsystem",
-    "Migratiestrategie voor het oude systeem"
-  ],
-  "Discussion updates (2026-12-28)": [
-    "Ergänzungen zur Diskussion (28.12.2026)",
-    "Aanvullingen op de discussie (28-12-2026)"
-  ],
-  "Three discussion updates: optional notification preferences, privacy-preserving regional relevance and analysis before choosing a legacy transition. No change to Version 1 scope.": [
-    "Drei Diskussionsergänzungen: optionale Benachrichtigungseinstellungen, datensparsame regionale Relevanz und Analyse vor der Wahl der Migrationsstrategie. Der Umfang von Version 1 bleibt unverändert.",
-    "Drie aanvullingen: optionele meldingsvoorkeuren, privacyvriendelijke regionale relevantie en analyse vóór de keuze van een migratiestrategie. De scope van versie 1 blijft ongewijzigd."
-  ],
-  "Related architecture documents": [
-    "Zugehörige Architekturdokumente",
-    "Bijbehorende architectuurdocumenten"
+  "The public feedback board shows published topics and comments, not private chat conversations. The project administrator may review conversations in UserJot. Do not enter sensitive information. UserJot is the sole discussion forum; GitHub stores project documentation and reviewed decisions, not a duplicate topic list.": [
+    "Das öffentliche Feedback-Board zeigt veröffentlichte Themen und Kommentare, keine privaten Chat-Verläufe. Der Projektadministrator kann Unterhaltungen in UserJot einsehen. Gib keine sensiblen Informationen ein. UserJot ist das einzige Diskussionsforum; GitHub enthält die Projektdokumentation und überprüfte Entscheidungen, keine doppelte Themenliste.",
+    "Het openbare feedbackbord toont gepubliceerde onderwerpen en opmerkingen, geen privéchatgesprekken. De projectbeheerder kan gesprekken in UserJot bekijken. Voer geen gevoelige informatie in. UserJot is het enige discussieforum; GitHub bevat projectdocumentatie en beoordeelde besluiten, geen dubbele onderwerpenlijst."
   ]
 }

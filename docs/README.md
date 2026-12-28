@@ -110,7 +110,7 @@ should do, not implementation details.
 | Document | Purpose |
 |----------|---------|
 | [feedback/faq.md](feedback/faq.md) | Public FAQ for prototype reviewers |
-| [feedback/open-topics.md](feedback/open-topics.md) | Public, English feedback topics (published in the prototype) |
+| [feedback/open-topics.md](feedback/open-topics.md) | Entry point to the sole live feature discussion forum (UserJot); no topic mirror |
 | [feedback/harry-architecture.md](feedback/harry-architecture.md) | Direct web architecture and AI processing; comparison with ChatGPT; verified vs planned components |
 | [feedback/harry-agent-policy.md](feedback/harry-agent-policy.md) | Project AI scope, languages, consent, operating rules and release gate |
 

@@ -87,6 +87,12 @@ Workflow: ChatGPT designs → Workspace AI Agent implements → ChatGPT and huma
 
 ---
 
+## Feature discussion and documentation
+
+[UserJot Open Topics](https://hai-platform-feedback.userjot.com/feedback/open-topics) is the authoritative forum for feature proposals and reviewer feedback, including all topic details, comments, votes and statuses. Juno is its AI assistant. The [prototype Open Topics page](docs/feedback/open-topics.md) is only an entry point, not a duplicate list. GitHub remains the authoritative source for specifications, architecture and reviewed decisions; no private chats or discussion threads are copied into Git. See [ADR-0012](docs/adr/0012-userjot-canonical-discussion-forum.md).
+
+---
+
 ## Why HumHub
 
 HumHub provides a mature open-source foundation for community software:
