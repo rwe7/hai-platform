@@ -4058,5 +4058,37 @@
   "Action": [
     "Aktion",
     "Actie"
+  ],
+  "Personal notification preferences and birthday reminders": [
+    "Persönliche Benachrichtigungseinstellungen und Geburtstagserinnerungen",
+    "Persoonlijke meldingsvoorkeuren en verjaardagsherinneringen"
+  ],
+  "Regional Locals and Community Weekends (regional relevance supplement)": [
+    "Regionale Locals und Community Weekends (Ergänzung zur regionalen Relevanz)",
+    "Regionale Locals en Community Weekends (aanvulling over regionale relevantie)"
+  ],
+  "Legacy HAI Integration or Replacement (analysis-first supplement)": [
+    "HAI-Altsystem integrieren oder ersetzen (Ergänzung: Analyse zuerst)",
+    "Oud HAI-systeem integreren of vervangen (aanvulling: eerst analyseren)"
+  ],
+  "Architecture and future design horizons": [
+    "Architektur und zeitliche Planungshorizonte",
+    "Architectuur en toekomstige planningshorizonten"
+  ],
+  "Legacy transition strategy": [
+    "Migrationsstrategie für das Altsystem",
+    "Migratiestrategie voor het oude systeem"
+  ],
+  "Discussion updates (2026-12-28)": [
+    "Ergänzungen zur Diskussion (28.12.2026)",
+    "Aanvullingen op de discussie (28-12-2026)"
+  ],
+  "Three discussion updates: optional notification preferences, privacy-preserving regional relevance and analysis before choosing a legacy transition. No change to Version 1 scope.": [
+    "Drei Diskussionsergänzungen: optionale Benachrichtigungseinstellungen, datensparsame regionale Relevanz und Analyse vor der Wahl der Migrationsstrategie. Der Umfang von Version 1 bleibt unverändert.",
+    "Drie aanvullingen: optionele meldingsvoorkeuren, privacyvriendelijke regionale relevantie en analyse vóór de keuze van een migratiestrategie. De scope van versie 1 blijft ongewijzigd."
+  ],
+  "Related architecture documents": [
+    "Zugehörige Architekturdokumente",
+    "Bijbehorende architectuurdocumenten"
   ]
 }

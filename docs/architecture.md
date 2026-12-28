@@ -138,3 +138,59 @@ temporary failures of external systems.
 The project AI is a separate, direct web feedback service for prototype validation,
 not part of the HumHub application or Version 1. See
 [Project AI architecture and processing](feedback/harry-architecture.md).
+
+## Functional planning horizons
+
+Separate near-term launch requirements (Version 1 pilot), medium-term design
+questions needing stakeholder discussion, and long-term exploration. The
+[public Open Topics](feedback/open-topics.md) are proposals, not commitments.
+[Ralph's personal future development ideas](todo/ralph-future-ideas.md) are
+a publicly readable, separately labelled personal backlog, not stakeholder
+requests or a roadmap. Promotion requires explicit review and prioritization.
+Actual private information must not be stored in this public repository.
+GitHub is the canonical versioned project-document and source repository;
+private non-project documents and restricted working material belong in a
+separate access-controlled store, not Git or Pages.
+
+## Notification and reminder design (future proposal)
+
+Distinguish profile-field visibility, permission to use data for reminders,
+and each recipient's category/channel preferences. An optional birthday may
+contain day and month only; the year is not required. The member independently
+controls visibility and whether their accepted close contacts may receive
+birthday reminders. A proposed default is mutual close-contact relationships,
+explicit recipient email opt-in, morning-of delivery in the recipient's time
+zone, with withdrawal respected before sending. No public birthday mailing
+list or disclosure of hidden fields.
+
+Separate necessary registration messages and time-critical changes to an
+event a member attends from optional announcements (new workshops, nearby
+events), birthday reminders and a configurable weekly summary. Avoid
+duplicate sends, allow category-specific opt-out, avoid sensitive details in
+email, and provide transparent preference controls. Confirm policy and urgency
+with organizers before implementation. Prefer HumHub's existing notification,
+mail and scheduling mechanisms; assess the pinned version, missing capabilities,
+and extension points before adding a module. See
+[ADR-0010](adr/0010-notification-extension-strategy.md). No Version 1 expansion.
+
+## Regional relevance (future proposal)
+
+A voluntarily provided approximate home area (e.g. locality or postal-code
+area) and configurable radius (e.g. 50 km) could make nearby event discovery
+and carpool offers for outbound and return travel more useful. Keep regional
+relevance distinct from personal friendship strength; no automatic relationship
+rating, live GPS or tracking. Assess distance to the event itself for event
+alerts and compatible approximate origins/routes for ride-sharing. Separate
+location visibility, consent to use the area for matching, and notification
+preferences. No reuse of private registration addresses for matching by default;
+do not expose exact addresses, distances that allow inference, or hidden
+locations. Allow disabling matching; assess purpose, retention, access,
+revocation, edge cases and community acceptance before implementation.
+
+## Legacy transition
+
+The existing Version 1 pilot and [Delivery Framework](specs/integration/001-delivery-framework.md)
+remain the baseline. The broader transition is an open decision; compare
+coexistence, staged migration and verified replacement using an authorized
+functional inventory. See [migration strategy](migration-strategy.md) and
+[ADR-0011](adr/0011-analysis-first-legacy-transition.md).

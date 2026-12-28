@@ -24,7 +24,7 @@ docs to one product and blurred accountability between design and code.
    required permanently.
 
 3. Workflow phases: domain → architecture → implementation → verification
-   → review → commit (human).
+   → review → commit (human or explicitly authorized agent; amended 2026-12-28).
 
 4. Agent rules live in **[AGENTS.md](../../AGENTS.md)**; role detail in
    **[docs/workspace-ai-agent.md](../workspace-ai-agent.md)**; process in
@@ -39,7 +39,7 @@ docs to one product and blurred accountability between design and code.
 
 - Documentation survives tool changes.
 - Clear boundary: agents implement approved designs; they do not redefine product.
-- Humans retain commit and infrastructure authority.
+- Humans retain commit and infrastructure authority. An explicit spoken or written commit instruction from the project owner authorizes the agent for the specified scope; no second project-level confirmation is required. Platform permissions and protections remain in force.
 
 **Negative**
 

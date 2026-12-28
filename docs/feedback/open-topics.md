@@ -26,3 +26,16 @@ Open Topics and published discussions are maintained in English. You can ask Jun
 - [Voluntary Community Member Profiles](https://hai-platform-feedback.userjot.com/feedback/p/voluntary-community-member-profiles) — voluntary self-maintained introductions, interests, images and external links, with field-level visibility and separation from private registration data. Future feature proposal, not a Version 1 commitment.
 
 The initial list is a Git checkpoint, not a live mirror. No automatic import of new posts, votes, comments or private conversations exists. Public, relevant feedback can be consolidated into Git on the project owner's explicit request; private chats and personal data are not included. Design decisions belong in the relevant specifications and decision records after review. Version 1 scope remains unchanged.
+
+## Discussion updates (2026-12-28)
+
+Three discussion updates: optional notification preferences, privacy-preserving regional relevance and analysis before choosing a legacy transition. No change to Version 1 scope.
+
+- [Personal notification preferences and birthday reminders](https://hai-platform-feedback.userjot.com/feedback/p/personal-notification-preferences-and-birthday-reminders)
+- [Regional Locals and Community Weekends (regional relevance supplement)](https://hai-platform-feedback.userjot.com/feedback/p/regional-locals-and-community-weekends)
+- [Legacy HAI Integration or Replacement (analysis-first supplement)](https://hai-platform-feedback.userjot.com/feedback/p/legacy-hai-integration-or-replacement)
+
+### Related architecture documents
+
+- [Architecture and future design horizons](https://github.com/rwe7/hai-platform/blob/master/docs/architecture.md)
+- [Legacy transition strategy](https://github.com/rwe7/hai-platform/blob/master/docs/migration-strategy.md)

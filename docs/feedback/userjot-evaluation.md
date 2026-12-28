@@ -52,3 +52,14 @@ The public [Open Topics board](https://hai-platform-feedback.userjot.com/feedbac
 The carpooling entry originated from the guest acceptance test with contributor initials RW. Its illustrative comment and the five new seed entries were published through the project administrator's account, so the service displays its public author name. UserJot assigns an initial vote to new submissions. Guest submissions should continue to use optional pseudonyms rather than full names.
 
 These topics complement the product vision and make current community pain points visible without expanding the production milestone. Keep the public project-feedback system separate from private community discussions in the eventual application.
+
+## Discussion updates (2026-12-28)
+
+Board and existing topics inspected in the signed-in project account before
+publication. A new [notification preferences and birthday reminders](https://hai-platform-feedback.userjot.com/feedback/p/personal-notification-preferences-and-birthday-reminders) topic
+was published with a detail comment. Existing regional and legacy topics
+received one relevant supplement each to avoid duplicates. All three public
+results were visibly verified. No personal future backlog or restricted
+legacy material was posted. No Version 1 commitment. Juno knowledge
+retrieval of these updates remains to be verified separately; administrator
+view does not establish guest chat behavior.

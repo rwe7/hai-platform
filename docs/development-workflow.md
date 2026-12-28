@@ -85,7 +85,7 @@ history.
 
 ## 6. Commit
 
-The human commits after approval.
+The human retains commit authority. An agent may commit the specified changes after an explicit spoken or written instruction from the project owner; no duplicate project-level confirmation is needed. The agent reviews the diff, verifies changes and reports the SHA. Platform authorization and branch protections still apply. See [AGENTS.md](../AGENTS.md).
 
 One logical change per commit.
 

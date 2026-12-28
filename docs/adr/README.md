@@ -43,4 +43,7 @@ Keep ADRs short. Link to detailed docs instead of duplicating them.
 | [0008](0008-hosted-feedback-evaluation.md) | Hosted feedback evaluation |
 | [0009](0009-static-prototype-internationalization.md) | Static prototype internationalization |
 
+| [0010](0010-notification-extension-strategy.md) | Notification extension strategy |
+| [0011](0011-analysis-first-legacy-transition.md) | Analysis-first legacy transition |
+
 New ADRs use the next sequential number. Update this index when adding one.

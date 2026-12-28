@@ -35,7 +35,8 @@ For AI agents, follow the reading order in [AGENTS.md](../AGENTS.md).
 | Document | Purpose |
 |----------|---------|
 | [vision.md](vision.md) | Full product vision and mission |
-| [architecture.md](architecture.md) | Layers, HumHub integration, testing, mobile-first |
+| [architecture.md](architecture.md) | Layers, HumHub integration, testing, mobile-first, future design horizons |
+| [migration-strategy.md](migration-strategy.md) | Analysis-first legacy transition and alternatives |
 | [domain-model.md](domain-model.md) | Core business concepts |
 | [glossary.md](glossary.md) | Term definitions |
 
@@ -120,6 +121,7 @@ should do, not implementation details.
 | Document | Purpose |
 |----------|---------|
 | [todo/inbox.md](todo/inbox.md) | Research notes and open questions |
+| [todo/ralph-future-ideas.md](todo/ralph-future-ideas.md) | Ralph's personal future development ideas (publicly readable, not commitments) |
 
 ---
 

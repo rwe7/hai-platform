@@ -70,7 +70,7 @@ ChatGPT reviews what the agent builds before changes are committed.
 | Architecture & specs | ChatGPT | design, specifications |
 | Implementation | Workspace AI Agent | code, tests, local verification |
 | Review | ChatGPT + human | approval or revision |
-| Commit | Human | one logical change per commit |
+| Commit | Human or explicitly authorized agent | one logical change per commit |
 
 See [development-workflow.md](development-workflow.md) for the full
 step-by-step process and [development.md](development.md) for coding
@@ -90,7 +90,7 @@ The Workspace AI Agent must:
 - never modify Git history without explicit approval
 - document significant decisions as ADRs (see [docs/adr/README.md](adr/README.md))
 - verify changes with automated tests where available
-- wait for review before committing
+- wait for review and commit approval; an explicit spoken or written commit instruction from the project owner suffices (see AGENTS.md)
 
 When end-to-end tests are configured, run them as part of verification
 (for example Playwright). Manual testing is acceptable only when

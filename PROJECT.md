@@ -78,7 +78,7 @@ Development separates **design** from **implementation**:
 | **Design Agent** | ChatGPT | Vision, domain model, architecture, specifications, reviews, decisions |
 | **Workspace AI Agent** | Cursor (recommended) | Implementation, repo analysis, testing, local dev tasks |
 
-Workflow: ChatGPT designs → Workspace AI Agent implements → ChatGPT and human review → human commits.
+Workflow: ChatGPT designs → Workspace AI Agent implements → ChatGPT and human review → human or authorized agent commits.
 
 - Role definitions: [docs/workspace-ai-agent.md](docs/workspace-ai-agent.md)
 - Step-by-step process: [docs/development-workflow.md](docs/development-workflow.md)
@@ -164,7 +164,7 @@ Functional specs: [docs/specs/](docs/specs/) (indexed in [docs/README.md](docs/R
 - **No HumHub core edits** — extend via modules and configuration.
 - **Automated verification** — prefer Playwright end-to-end tests; use `scripts/setup-dev.ps1` validation until test suite exists.
 - **Review every diff** — architecture, readability, maintainability, spec alignment.
-- **One logical commit per completed step** — human commits after approval.
+- **One logical commit per completed step** — human or authorized agent commits after approval (spoken or written explicit instruction; see AGENTS.md).
 - **Document decisions** — significant architecture choices as ADRs in `docs/adr/`.
 - **Production readiness (v1)** — security, GDPR-aware design, backups, and monitoring per [docs/releases/v1.md](docs/releases/v1.md#non-functional-requirements).
 

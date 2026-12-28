@@ -40,7 +40,9 @@ writing code.
 
 ### Git and infrastructure
 
-- **Wait for human approval before committing** unless explicitly told to commit.
+- **Wait for human approval before committing** unless explicitly instructed to commit.
+- An unambiguous spoken or written instruction from the project owner (Ralph) to commit is approval for the specified changes; no separate click or repeat confirmation is required by this project rule. An instruction to publish or push must likewise be clear. Record the scope, review the diff, verify the changes and report the commit SHA. Never treat general discussion as commit approval.
+- Required authentication, platform approvals, branch protections and permissions still apply; never bypass them.
 - **Never modify Git history** (rebase, force-push, amend) without explicit approval.
 - **Never restart Apache** without explicit approval.
 
