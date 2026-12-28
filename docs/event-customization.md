@@ -161,6 +161,16 @@ long-lived profiles implicitly. Organizer views, exports and the Delivery
 Framework must resolve extension values according to the same approved
 contract, and delivery mappings must be explicit, not guessed.
 
+### Worked domain application: resource management
+
+The [Resource Management & Allocation proposal](resource-management.md)
+illustrates how supported Event-specific offerings (accommodation, BackJack
+rental, meals and railway-station pickups) can share the central capacity,
+reservation and manual allocation workflow. Packages configure validated
+options, labels and defaults; live inventory, requests and assignments
+remain controlled application state. Do not add per-workshop algorithms,
+arbitrary executable code or duplicate domain data. Release scope is open.
+
 ## 4. Data and schema evolution
 
 Select the simplest storage design after evaluating the actual needs of

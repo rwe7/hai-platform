@@ -126,3 +126,14 @@ The following concepts require further exploration:
 - Accommodation
 - Recommendation
 - Conversation
+
+### Resource management (proposal)
+
+Explore shared concepts for Resource Type, Resource Offering, Resource Pool,
+optional Resource Unit, Resource Request, Resource Reservation, Resource
+Allocation and Resource Constraint. They support accommodation, rental items,
+catering demand and scheduled services such as railway-station pickups.
+The Registration remains the participant's event-specific record; capacity
+and allocation are managed by the resource service. See the
+[Resource Management & Allocation proposal](resource-management.md).
+The model and release scope remain open for review.

@@ -39,6 +39,7 @@ For AI agents, follow the reading order in [AGENTS.md](../AGENTS.md).
 | [migration-strategy.md](migration-strategy.md) | Analysis-first legacy transition and alternatives |
 | [domain-model.md](domain-model.md) | Core business concepts |
 | [event-customization.md](event-customization.md) | Proposed bounded Event packages, typed form extensions and AI-assisted maintenance |
+| [resource-management.md](resource-management.md) | Proposed resource requests, capacity, manual allocation, accommodation and pickup services |
 | [glossary.md](glossary.md) | Term definitions |
 
 ---

@@ -101,6 +101,17 @@ is a maintenance aid, not a runtime dependency. See the
 [ADR-0013](adr/0013-ai-assisted-event-customization.md). No Version 1
 scope change or implementation commitment.
 
+## Resource management (proposal)
+
+Explore one small common domain service for capacity, reservation and
+manual allocation of Event-specific resources and services. Accommodation,
+BackJack rental, catering demand and railway-station pickups illustrate
+pool-based, identifiable and time-bound capacity. Organizer decisions
+remain manual; deterministic validation protects commitments. Resource
+state is not edited in workshop content packages. See
+[Resource Management & Allocation](resource-management.md). No runtime AI,
+automatic optimizer or change to Version 1 scope is implied.
+
 ## Integration
 
 External systems are integrated through dedicated connectors.
