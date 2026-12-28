@@ -88,6 +88,19 @@ Examples include:
 Modules communicate through well-defined interfaces and domain events
 where appropriate.
 
+## AI-assisted Event customization (proposal)
+
+Prefer documented, version-controlled and validated Event Series packages
+with explicit Event overrides for infrequent structural changes. Keep
+common UI, domain semantics, authorization, registration workflows and
+persistence in the stable module architecture. Supported typed extension
+fields should not require a database schema migration for each Event.
+Provide normal organizer screens for recurring operational tasks; AI
+is a maintenance aid, not a runtime dependency. See the
+[design proposal](event-customization.md) and
+[ADR-0013](adr/0013-ai-assisted-event-customization.md). No Version 1
+scope change or implementation commitment.
+
 ## Integration
 
 External systems are integrated through dedicated connectors.

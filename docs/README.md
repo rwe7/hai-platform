@@ -38,6 +38,7 @@ For AI agents, follow the reading order in [AGENTS.md](../AGENTS.md).
 | [architecture.md](architecture.md) | Layers, HumHub integration, testing, mobile-first, future design horizons |
 | [migration-strategy.md](migration-strategy.md) | Analysis-first legacy transition and alternatives |
 | [domain-model.md](domain-model.md) | Core business concepts |
+| [event-customization.md](event-customization.md) | Proposed bounded Event packages, typed form extensions and AI-assisted maintenance |
 | [glossary.md](glossary.md) | Term definitions |
 
 ---

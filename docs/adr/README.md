@@ -46,5 +46,6 @@ Keep ADRs short. Link to detailed docs instead of duplicating them.
 | [0010](0010-notification-extension-strategy.md) | Notification extension strategy |
 | [0011](0011-analysis-first-legacy-transition.md) | Analysis-first legacy transition |
 | [0012](0012-userjot-canonical-discussion-forum.md) | UserJot as the canonical discussion forum |
+| [0013](0013-ai-assisted-event-customization.md) | AI-assisted, bounded event customization (proposed) |
 
 New ADRs use the next sequential number. Update this index when adding one.
